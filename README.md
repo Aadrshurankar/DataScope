@@ -1,75 +1,94 @@
+<div align="center">
+
 # 📊 DataScope
 
 ### Clear insights from every dataset.
 
-DataScope is a simple dataset explorer. Upload a CSV or Excel file to preview its contents, check data quality, explore basic statistics, create charts, and download reports.
+Upload a CSV or Excel file. Preview it, check its quality, explore the numbers, and build charts—all in one place.
+
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/App-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![CSV · XLSX · XLS](https://img.shields.io/badge/Files-CSV%20%7C%20XLSX%20%7C%20XLS-6C4AB6)
+
+</div>
 
 ---
 
-## ✨ What you can do
+## 🧭 Contents
 
-| Explore | Includes |
+- [What DataScope does](#-what-datascope-does)
+- [Get started on Windows](#-get-started-on-windows)
+- [Try the sample data](#-try-the-sample-data)
+- [Project files](#-project-files)
+- [Analysis and downloads](#-analysis-and-downloads)
+- [Notes](#-notes)
+
+## ✨ What DataScope does
+
+| Section | What you can explore |
 | --- | --- |
-| **Dataset overview** | Row and column counts, missing values, blank cells, duplicate rows, and file details |
-| **Data preview** | Search the dataset, choose how many rows to show, and inspect columns |
-| **Data quality** | Find missing values, whitespace-only cells, duplicates, and column types |
-| **Quick analysis** | View totals, averages, smallest and largest values, and common categories |
-| **Visualizations** | Build charts to compare values and spot patterns |
-| **Correlation** | Compare relationships between numeric columns |
-| **Downloads** | Export the dataset, a quality report, or an Excel workbook |
+| **Dataset overview** | Rows, columns, missing values, blank cells, duplicates, and file details |
+| **Data preview** | Search your data and inspect rows and columns |
+| **Data quality** | Review missing values, blank cells, duplicates, and column-level checks |
+| **Quick analysis** | Summaries for numeric and category columns, plus changes over time |
+| **Visualizations** | Interactive charts for comparing values and spotting patterns |
+| **Correlation** | See how numeric columns move in relation to one another |
+| **Download reports** | Export your dataset, a quality report, or an Excel workbook |
 
-## 🚀 Run the Streamlit app on Windows
+## 🚀 Get started on Windows
 
-### Quick start
+### You’ll need
 
-1. Install [Python 3.10 or newer](https://www.python.org/downloads/). During setup, enable **Add Python to PATH**.
-2. Open the project folder.
-3. Double-click **`START_DATASCOPE.bat`**. The first launch installs the required packages and needs an internet connection.
-4. Open [http://localhost:8501](http://localhost:8501) if the browser does not open automatically.
+- Windows
+- [Python 3.10 or newer](https://www.python.org/downloads/)
+- An internet connection for the first launch, so Python packages can install
 
-### Run it manually
+### Start the app
 
-From the project folder, run:
+1. If you downloaded a ZIP, extract it into a regular folder first.
+2. During Python setup, select **Add python.exe to PATH**.
+3. Open the project folder and double-click **`START_DATASCOPE.bat`**.
+4. DataScope opens at [http://localhost:8501](http://localhost:8501).
+
+Or start it from a terminal in the project folder:
 
 ```bash
 python -m pip install -r requirements.txt
 streamlit run app.py --server.port 8501
 ```
 
-To check the local Python and Streamlit setup, run **`DIAGNOSE.bat`**.
+If the app does not start, double-click **`DIAGNOSE.bat`** to check the Python and Streamlit setup.
 
-## 🧪 Try a sample dataset
+## 🧪 Try the sample data
 
-Upload either sample file from the project folder:
-
-- **`sample_data/sample_sales.csv`** — a small example for a quick walkthrough.
-- **`sample_dataset_for_testing.csv`** — a larger test file with multiple data types and quality cases.
-
-## 🌐 Netlify version
-
-The static web version is in **`netlify/`**. The included **`netlify.toml`** sets that folder as the publish directory. In Netlify, deploy the project with the repository’s base directory left at the project root; Netlify will publish the `netlify/` folder.
-
-The Streamlit app and static web version are separate ways to run DataScope. The Python/Streamlit version runs locally; the Netlify version is the browser-based static site.
+Upload **`sample_data/sample_sales.csv`** to explore a dataset with numeric and text columns. Use it to try the preview, quality checks, charts, correlation view, and downloads.
 
 ## 📁 Project files
 
-| File or folder | Purpose |
+| File | Purpose |
 | --- | --- |
-| `app.py` | Streamlit interface and dataset analysis |
-| `requirements.txt` | Python dependencies |
-| `.streamlit/config.toml` | App theme and upload-size configuration |
-| `START_DATASCOPE.bat` | Installs dependencies and starts the app on Windows |
+| `app.py` | DataScope interface and analysis logic |
+| `requirements.txt` | Python packages used by the app |
+| `START_DATASCOPE.bat` | Installs dependencies and starts DataScope on Windows |
 | `DIAGNOSE.bat` | Checks the local Python/Streamlit setup |
-| `sample_data/` | Small example dataset |
-| `sample_dataset_for_testing.csv` | Larger test dataset |
-| `netlify/` | Static HTML, CSS, and JavaScript site |
-| `netlify.toml` | Netlify publish configuration |
+| `.streamlit/config.toml` | Theme and upload-size settings |
+| `sample_data/sample_sales.csv` | Sample dataset for trying the app |
+
+## 📥 Analysis and downloads
+
+DataScope calculates summaries for numeric columns, shows common category values, and can group a recognized date column into monthly totals. Its charts are interactive, and the correlation view compares numeric columns.
+
+Download options include:
+
+- **Dataset CSV** — the dataset you uploaded
+- **Quality report CSV** — quality details by column
+- **Excel workbook** — Data, Quality Report, and Overview sheets
 
 ## 📝 Notes
 
-- CSV, XLSX, and XLS files are supported. The configured upload limit is **200 MB**.
-- Excel support uses `openpyxl` for XLSX files and `xlrd` for XLS files; both are listed in `requirements.txt`.
-- Empty cells count as missing. Text cells containing only spaces count as blank.
-- Ambiguous text dates in monthly trend analysis are read day-first (`DD/MM`).
-- Excel exports contain **Data**, **Quality Report**, and **Overview** sheets. Excel worksheet size limits can prevent exporting very large datasets; CSV export remains available.
-- Formula-like text is escaped in exports for spreadsheet safety.
+- Supported uploads: **CSV**, **XLSX**, and **XLS**. Maximum file size: **200 MB**.
+- Excel support uses `openpyxl` for `.xlsx` and `xlrd` for `.xls`; these packages are listed in `requirements.txt`.
+- Empty input cells count as **missing**. Text containing only spaces counts as **blank**.
+- Ambiguous text dates in monthly trends are interpreted day-first (`DD/MM`).
+- Excel worksheet limits can prevent exporting very large datasets. CSV downloads remain available.
+- Formula-like text is prefixed with an apostrophe in exports for spreadsheet safety.
