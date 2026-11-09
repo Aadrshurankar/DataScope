@@ -1,0 +1,1009 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Segment,Region,City,Product_Category,Product,Quantity,Unit_Price,Discount_Pct,Revenue,Website_Visitors,Page_Views_per_Visitor,Customer_Rating,Payment_Method,Sales_Channel,Delivery_Days,Returned,Customer_Note
+ORD-00001,2025-02-07,CUS-0235,Business,North,Lucknow,Pantry,Granola Pack,1,231.75,0.0,231.75,17865,6.2,5.0,UPI,Marketplace,3.0,No,Call before delivery
+ORD-00002,2025-09-12,CUS-0270,Business,North,Delhi,Pantry,Wildflower Honey,4,301.51,0.2,964.83,10591,5.89,3.7,Cash,Marketplace,6.0,No,Call before delivery
+ORD-00003,2025-04-10,CUS-0127,New,North,Jaipur,Beverages,Cold Coffee,6,191.61,0.15,977.21,510,8.18,3.7,,Marketplace,9.0,No,Repeat customer
+ORD-00004,2025-05-13,CUS-0314,Loyal,East,Kolkata,Bakery,Sourdough Loaf,6,312.93,0.0,1877.58,17704,8.8,4.6,UPI,Mobile App,2.0,No,Repeat customer
+ORD-00005,2025-09-28,CUS-0064,Business,South,Kochi,Beverages,Hot Chocolate,4,152.5,0.05,579.5,7357,6.59,4.8,UPI,Store,2.0,No,   
+ORD-00006,2025-01-17,CUS-0325,New,North,Lucknow,Beverages,Fresh Lime Soda,4,117.62,0.2,376.38,15436,5.94,4.6,Credit Card,Website,5.0,No,Gift order
+ORD-00007,2025-05-15,CUS-0417,Business,West,Surat,Pantry,Wildflower Honey,3,295.06,0.05,840.92,288,1.63,3.4,Credit Card,Website,8.0,No,Repeat customer
+ORD-00008,2025-12-20,CUS-0236,Loyal,North,Lucknow,Desserts,Fudge Brownie,1,146.78,0.05,139.44,6497,8.05,3.9,Credit Card,Mobile App,1.0,No,Repeat customer
+ORD-00009,2025-02-07,CUS-0246,Returning,South,Bengaluru,Beverages,Masala Chai,2,67.11,0.05,127.51,14938,2.45,3.2,Debit Card,Marketplace,7.0,No,No special request
+ORD-00010,2025-09-12,CUS-0004,Returning,South,Chennai,Desserts,Cheesecake Slice,2,230.47,0.0,460.94,8201,6.81,2.9,UPI,Mobile App,5.0,No,   
+ORD-00011,2025-07-10,CUS-0295,Loyal,South,Kochi,Bakery,Butter Croissant,3,152.69,0.0,458.07,16662,9.78,4.2,Cash,Website,1.0,No,Gift order
+ORD-00012,2025-08-27,CUS-0023,Business,East,Kolkata,Pantry,Granola Pack,1,224.26,0.1,201.83,8285,3.64,4.0,Debit Card,Store,4.0,No,No special request
+ORD-00013,2025-03-28,CUS-0057,Business,South,Kochi,Desserts,Tiramisu Cup,1,252.77,0.0,252.77,271,9.18,4.3,Cash,Website,9.0,No,Call before delivery
+ORD-00014,2025-09-19,CUS-0370,Returning,South,Bengaluru,Beverages,Cold Coffee,4,178.13,0.0,712.52,9311,9.29,4.2,Net Banking,Store,4.0,No,On-time delivery
+ORD-00015,2025-03-24,CUS-0260,Returning,West,Mumbai,Desserts,Tiramisu Cup,4,252.65,0.2,808.48,17742,8.25,3.6,Net Banking,Mobile App,3.0,No,   
+ORD-00016,2025-05-16,CUS-0018,Returning,North,Delhi,Desserts,Fudge Brownie,5,155.31,0.1,698.89,8359,7.91,3.6,UPI,Store,4.0,No,Call before delivery
+ORD-00017,2025-11-14,CUS-0229,Business,West,Mumbai,Beverages,Hot Chocolate,2,177.96,0.1,320.33,3098,9.69,5.0,Credit Card,Website,1.0,No,Gift order
+ORD-00018,2025-04-17,CUS-0024,Business,North,Lucknow,Pantry,Wildflower Honey,4,311.98,0.15,1060.73,4379,7.33,2.4,Credit Card,Website,5.0,No,No special request
+ORD-00019,2025-05-05,CUS-0302,Loyal,South,Hyderabad,Bakery,Chocolate Cake,5,632.8,0.0,3164.0,715,4.49,3.7,UPI,Website,8.0,No,On-time delivery
+ORD-00020,2025-01-29,CUS-0162,Business,East,Bhubaneswar,Bakery,Sourdough Loaf,2,303.56,0.05,576.76,973,8.96,4.6,Credit Card,Mobile App,4.0,No,Call before delivery
+ORD-00021,2025-08-19,CUS-0045,Loyal,South,Chennai,Beverages,Hot Chocolate,7,160.14,0.2,896.78,4403,4.59,3.5,Credit Card,Marketplace,1.0,No,   
+ORD-00022,2025-10-19,CUS-0267,New,South,Kochi,Desserts,Fudge Brownie,1,149.88,0.1,134.89,7462,4.88,3.5,Credit Card,Website,4.0,No,Gift order
+ORD-00023,2025-11-26,CUS-0084,Loyal,East,Ranchi,Bakery,Sourdough Loaf,5,279.85,0.05,1329.29,1222,7.79,4.1,Net Banking,Website,2.0,No,No special request
+ORD-00024,2025-12-24,CUS-0012,Returning,South,Chennai,Pantry,Granola Pack,5,223.71,0.0,1118.55,14287,3.17,5.0,Cash,Mobile App,9.0,No,   
+ORD-00025,2025-02-06,CUS-0062,Returning,East,Patna,Bakery,Blueberry Muffin,3,113.89,0.05,324.59,11867,2.26,4.1,Net Banking,Website,8.0,No,   
+ORD-00026,2025-10-18,CUS-0281,New,West,Surat,Pantry,Almond Butter,2,407.52,0.0,815.04,258,4.52,4.5,Cash,Mobile App,4.0,No,No special request
+ORD-00027,2025-04-01,CUS-0046,New,East,Bhubaneswar,Beverages,Cold Coffee,3,167.56,0.1,452.41,5008,9.73,3.8,Cash,Website,6.0,No,On-time delivery
+ORD-00028,2025-12-02,CUS-0013,New,East,Ranchi,Desserts,Lemon Tart,8,200.26,0.15,1361.77,4306,3.25,3.3,Cash,Store,8.0,No,On-time delivery
+ORD-00029,2025-10-08,CUS-0079,Returning,West,Mumbai,Pantry,Wildflower Honey,3,299.8,0.0,899.4,7756,5.47,3.3,Net Banking,Website,9.0,No,On-time delivery
+ORD-00030,2025-04-05,CUS-0069,Business,East,Kolkata,Pantry,Wildflower Honey,6,329.99,0.2,1583.95,10388,7.96,5.0,UPI,Marketplace,5.0,No,Repeat customer
+ORD-00031,2025-12-23,CUS-0087,Returning,South,Kochi,Desserts,Tiramisu Cup,1,249.62,0.1,224.66,13762,4.22,4.1,Debit Card,Mobile App,8.0,No,No special request
+ORD-00032,2025-02-17,CUS-0039,Loyal,East,Patna,Desserts,Tiramisu Cup,4,,0.2,908.38,2027,8.99,4.5,Net Banking,Website,2.0,No,Call before delivery
+ORD-00033,2025-05-13,CUS-0148,Business,East,Patna,Beverages,Cold Coffee,4,172.96,0.2,553.47,15412,5.79,3.9,Cash,Website,8.0,No,   
+ORD-00034,2025-11-24,CUS-0115,Business,East,Ranchi,Beverages,Fresh Lime Soda,5,115.78,0.05,549.95,2922,4.53,3.5,Debit Card,Mobile App,3.0,No,Call before delivery
+ORD-00035,2025-01-05,CUS-0176,Returning,South,Chennai,Desserts,Tiramisu Cup,6,243.2,0.2,1167.36,8923,7.65,4.0,Debit Card,Website,8.0,No,On-time delivery
+ORD-00036,2025-12-08,CUS-0014,Returning,North,Delhi,Beverages,Cold Coffee,4,188.13,0.0,752.52,17550,6.65,3.9,Debit Card,Mobile App,1.0,No,On-time delivery
+ORD-00037,2025-11-25,CUS-0082,Returning,South,Chennai,Bakery,Sourdough Loaf,8,292.16,0.1,2103.55,5203,1.45,3.9,Cash,Mobile App,8.0,No,   
+ORD-00038,2025-09-29,CUS-0238,Business,South,Hyderabad,Bakery,Chocolate Cake,3,622.88,0.0,1868.64,14648,7.33,4.8,Net Banking,Website,9.0,No,   
+ORD-00039,2025-01-01,CUS-0363,Loyal,North,Delhi,Beverages,Fresh Lime Soda,1,103.63,0.2,82.9,15806,3.61,4.2,UPI,Website,8.0,Yes,Gift order
+ORD-00040,2025-05-29,CUS-0052,New,South,Chennai,Bakery,Chocolate Cake,7,635.14,0.0,4445.98,14010,6.03,4.9,Cash,Store,9.0,No,No special request
+ORD-00041,2025-11-08,CUS-0344,Returning,South,Hyderabad,Pantry,Almond Butter,1,381.58,0.05,362.5,14643,8.7,3.9,UPI,Store,7.0,No,On-time delivery
+ORD-00042,2025-03-11,CUS-0099,Business,South,Kochi,Beverages,Hot Chocolate,7,176.07,0.15,1047.62,293,3.22,3.8,Net Banking,Store,9.0,No,No special request
+ORD-00043,2025-05-05,CUS-0196,Returning,South,Kochi,Pantry,Arabica Coffee Beans,7,533.31,0.15,3173.19,8562,7.52,4.5,Debit Card,Store,1.0,No,On-time delivery
+ORD-00044,2025-08-02,CUS-0103,Loyal,East,Bhubaneswar,Bakery,Blueberry Muffin,8,111.57,0.05,847.93,9681,7.51,5.0,Cash,Store,9.0,No,   
+ORD-00045,2025-01-24,CUS-0152,Loyal,West,Nashik,Pantry,Granola Pack,4,238.84,0.0,955.36,17999,7.02,4.4,Net Banking,Store,2.0,No,No special request
+ORD-00046,2025-11-20,CUS-0308,New,West,Mumbai,Pantry,Arabica Coffee Beans,8,524.53,0.0,4196.24,7875,7.76,2.8,UPI,Marketplace,6.0,No,   
+ORD-00047,2025-04-04,CUS-0359,Loyal,West,Nashik,Bakery,Sourdough Loaf,8,300.01,0.1,2160.07,13903,4.97,4.3,Credit Card,Website,2.0,No,Call before delivery
+ORD-00048,2025-03-14,CUS-0234,New,East,Bhubaneswar,Bakery,Chocolate Cake,7,709.89,0.0,4969.23,7722,6.78,4.9,Cash,Mobile App,3.0,No,On-time delivery
+ORD-00049,2025-02-25,CUS-0106,New,North,Chandigarh,Beverages,Fresh Lime Soda,2,123.12,0.2,196.99,15866,7.79,2.4,Debit Card,Mobile App,7.0,No,   
+ORD-00050,2025-07-14,CUS-0147,New,South,Chennai,Pantry,Granola Pack,1,256.15,0.0,256.15,1417,9.17,3.3,UPI,Store,5.0,No,No special request
+ORD-00051,2025-04-19,CUS-0319,Loyal,West,Surat,Bakery,Butter Croissant,5,144.03,0.05,684.14,11587,6.57,4.3,Debit Card,Marketplace,2.0,No,On-time delivery
+ORD-00052,2025-11-20,CUS-0058,Business,East,Kolkata,Bakery,Sourdough Loaf,2,262.96,0.15,447.03,5119,2.12,3.8,Credit Card,Mobile App,6.0,No,No special request
+ORD-00053,2025-06-03,CUS-0164,Returning,East,Patna,Desserts,Tiramisu Cup,7,241.4,0.0,1689.8,8813,7.39,4.5,Debit Card,Store,5.0,No,On-time delivery
+ORD-00054,2025-05-04,CUS-0384,Business,North,Jaipur,Desserts,Fudge Brownie,4,154.7,0.15,525.98,12883,3.8,3.6,UPI,Mobile App,1.0,No,   
+ORD-00055,2025-10-03,CUS-0162,Returning,East,Kolkata,Desserts,Cheesecake Slice,8,227.55,0.15,1547.34,13681,4.85,3.7,Debit Card,Store,3.0,No,Repeat customer
+ORD-00056,2025-07-01,CUS-0419,Returning,West,Surat,Beverages,Cold Coffee,3,201.49,0.05,574.25,6148,6.35,3.8,Credit Card,Mobile App,3.0,No,On-time delivery
+ORD-00057,2025-07-12,CUS-0309,Returning,West,Nashik,Desserts,Lemon Tart,4,196.88,0.15,669.39,4040,1.36,4.5,Credit Card,Store,5.0,No,Gift order
+ORD-00058,2025-04-11,CUS-0388,Business,South,Bengaluru,Beverages,Fresh Lime Soda,1,106.49,0.05,101.17,13337,8.88,5.0,Net Banking,Mobile App,9.0,No,No special request
+ORD-00059,2025-06-08,CUS-0292,Loyal,South,Bengaluru,Pantry,Granola Pack,3,262.5,0.15,669.38,11305,3.59,3.7,Credit Card,Marketplace,7.0,No,On-time delivery
+ORD-00060,2025-02-01,CUS-0139,Loyal,South,Kochi,Beverages,Hot Chocolate,1,177.57,0.2,142.06,1503,8.06,3.1,UPI,Marketplace,7.0,No,   
+ORD-00061,2025-10-19,CUS-0402,New,East,Bhubaneswar,Beverages,Fresh Lime Soda,3,104.17,0.15,265.63,2429,7.98,4.6,Cash,Marketplace,8.0,Yes,   
+ORD-00062,2025-06-29,CUS-0156,Returning,North,Delhi,Pantry,Wildflower Honey,7,321.61,0.2,1801.02,13438,2.93,3.6,Cash,Website,3.0,No,   
+ORD-00063,2025-06-21,CUS-0054,Business,West,Nashik,Beverages,Masala Chai,5,66.31,0.15,281.82,10557,1.9,4.7,Debit Card,Store,3.0,Yes,Gift order
+ORD-00064,2025-07-30,CUS-0303,New,North,Chandigarh,Beverages,Cold Coffee,8,200.43,0.0,1603.44,12889,4.03,5.0,Debit Card,Store,2.0,No,Gift order
+ORD-00065,2025-06-30,CUS-0265,,East,Kolkata,Beverages,Masala Chai,7,71.91,0.1,453.03,15794,8.78,4.4,Debit Card,Store,7.0,No,   
+ORD-00066,2025-09-10,CUS-0357,Returning,South,Bengaluru,Beverages,Masala Chai,6,65.52,0.0,393.12,16222,7.79,4.4,Net Banking,Marketplace,2.0,No,   
+ORD-00067,2025-03-08,CUS-0226,New,East,Patna,Beverages,Cold Coffee,7,180.74,0.1,1138.66,6501,1.88,4.2,Debit Card,Marketplace,5.0,No,   
+ORD-00068,2025-08-23,CUS-0234,Business,East,Kolkata,Beverages,Masala Chai,6,72.12,0.2,346.18,6575,1.5,4.9,Credit Card,Mobile App,8.0,No,Call before delivery
+ORD-00069,2025-12-13,CUS-0370,Loyal,North,Lucknow,Bakery,Chocolate Cake,7,686.87,0.0,4808.09,12582,3.86,3.6,UPI,Store,9.0,No,Call before delivery
+ORD-00070,2025-08-14,CUS-0220,New,South,Bengaluru,Bakery,Blueberry Muffin,1,129.81,0.1,116.83,9907,8.8,3.6,Cash,Marketplace,3.0,No,   
+ORD-00071,2025-02-15,CUS-0413,Business,South,Chennai,Pantry,Almond Butter,7,384.97,0.1,2425.31,15700,2.31,4.0,Cash,Store,1.0,No,On-time delivery
+ORD-00072,2025-03-06,CUS-0337,Loyal,East,Patna,Pantry,Granola Pack,5,263.97,0.2,1055.88,5458,4.48,4.5,UPI,Store,6.0,No,No special request
+ORD-00073,2025-05-05,CUS-0059,Loyal,South,Chennai,Pantry,Arabica Coffee Beans,6,543.44,0.0,3260.64,5116,3.3,3.9,Debit Card,Marketplace,2.0,No,On-time delivery
+ORD-00074,2025-03-07,CUS-0251,Loyal,South,Chennai,Bakery,Butter Croissant,5,132.89,0.15,564.78,7533,8.85,5.0,Debit Card,Store,8.0,No,Call before delivery
+ORD-00075,2025-01-22,CUS-0347,Business,North,Lucknow,Pantry,Almond Butter,2,427.12,0.15,726.1,7124,4.55,3.1,Credit Card,Mobile App,2.0,No,Repeat customer
+ORD-00076,2025-02-23,CUS-0025,Returning,West,Mumbai,Pantry,Granola Pack,5,252.86,0.05,1201.09,5971,8.03,5.0,UPI,Store,5.0,Yes,   
+ORD-00077,2025-09-01,CUS-0301,Business,East,Ranchi,Beverages,Masala Chai,8,72.16,0.0,577.28,4035,9.79,4.5,UPI,Website,5.0,No,Gift order
+ORD-00078,2025-04-20,CUS-0061,Returning,South,Kochi,Bakery,Butter Croissant,8,138.63,0.0,1109.04,15305,3.7,3.5,Net Banking,Website,3.0,No,On-time delivery
+ORD-00079,2025-01-29,CUS-0217,Business,North,Delhi,Pantry,Wildflower Honey,6,307.27,0.1,1659.26,274,9.74,3.8,Net Banking,Marketplace,7.0,No,On-time delivery
+ORD-00080,2025-12-10,CUS-0009,Loyal,East,Ranchi,Beverages,Masala Chai,4,65.08,0.2,208.26,5238,3.41,3.4,Net Banking,Mobile App,8.0,No,No special request
+ORD-00081,2025-01-15,CUS-0287,Business,South,Hyderabad,Bakery,Butter Croissant,4,153.31,0.05,582.58,13453,1.75,3.8,UPI,Marketplace,6.0,No,   
+ORD-00082,2025-01-19,CUS-0362,New,West,Pune,Bakery,Sourdough Loaf,2,301.77,0.2,482.83,6776,6.11,3.6,Debit Card,Store,2.0,No,No special request
+ORD-00083,2025-05-27,CUS-0196,Business,South,Hyderabad,Pantry,Wildflower Honey,7,349.29,0.15,2078.28,15380,7.92,4.2,Debit Card,Store,3.0,No,Gift order
+ORD-00084,2025-01-03,CUS-0346,Returning,South,Bengaluru,Pantry,Granola Pack,6,230.14,0.1,1242.76,10503,4.72,3.4,Net Banking,Mobile App,7.0,No,Gift order
+ORD-00085,2025-11-25,CUS-0310,Business,North,Lucknow,Bakery,Blueberry Muffin,6,116.7,0.0,700.2,10105,3.87,3.8,Credit Card,Website,5.0,No,   
+ORD-00086,2025-10-27,CUS-0203,Loyal,West,Mumbai,Beverages,Fresh Lime Soda,3,105.04,0.0,315.12,14535,4.4,3.8,Net Banking,Website,5.0,No,Call before delivery
+ORD-00087,2025-10-19,CUS-0198,Business,West,Pune,Pantry,Granola Pack,4,231.0,0.15,785.4,606,8.14,5.0,Cash,Mobile App,3.0,No,Repeat customer
+ORD-00088,2025-09-12,CUS-0166,Returning,West,Surat,Beverages,Fresh Lime Soda,4,121.42,0.15,412.83,12923,4.68,4.2,Credit Card,Mobile App,9.0,No,No special request
+ORD-00089,2025-11-22,CUS-0341,New,West,Mumbai,Bakery,Sourdough Loaf,1,298.69,0.2,238.95,16591,1.82,4.5,Credit Card,Store,2.0,No,Call before delivery
+ORD-00090,2025-12-12,CUS-0072,New,East,Patna,Bakery,Butter Croissant,1,152.41,0.1,137.17,9863,3.11,4.8,Credit Card,Website,6.0,No,On-time delivery
+ORD-00091,2025-06-09,CUS-0246,New,East,Bhubaneswar,Desserts,Tiramisu Cup,2,284.47,0.2,455.15,17603,7.35,4.2,UPI,Marketplace,3.0,No,On-time delivery
+ORD-00092,2025-04-12,CUS-0279,Loyal,East,Bhubaneswar,Bakery,Chocolate Cake,6,668.4,0.15,3408.84,15767,5.69,5.0,Cash,Store,3.0,No,On-time delivery
+ORD-00093,2025-06-05,CUS-0170,New,South,Bengaluru,Beverages,Hot Chocolate,4,160.63,0.0,642.52,3637,7.9,4.3,Net Banking,Marketplace,3.0,No,Repeat customer
+ORD-00094,2025-03-04,CUS-0344,New,West,Surat,Bakery,Sourdough Loaf,5,266.63,0.1,1199.84,7862,2.73,4.4,Net Banking,Marketplace,7.0,No,   
+ORD-00095,2025-08-23,CUS-0292,Business,South,Kochi,Bakery,Chocolate Cake,4,685.37,0.15,2330.26,6004,5.54,3.4,Cash,Marketplace,8.0,No,   
+ORD-00096,2025-07-20,CUS-0131,New,North,Jaipur,Bakery,Chocolate Cake,5,634.0,0.0,3170.0,14415,7.88,3.2,Cash,Website,5.0,No,Gift order
+ORD-00097,2025-03-11,CUS-0120,Business,West,Pune,Desserts,Cheesecake Slice,7,244.59,0.2,1369.7,12729,5.23,3.7,Net Banking,Store,5.0,No,No special request
+ORD-00098,2025-12-16,CUS-0220,Loyal,East,Bhubaneswar,Desserts,Tiramisu Cup,4,255.79,0.2,818.53,8413,6.48,3.9,UPI,Store,1.0,No,   
+ORD-00099,2025-01-17,CUS-0399,New,North,Delhi,Beverages,Masala Chai,5,76.31,0.0,381.55,4373,6.96,3.8,Debit Card,Mobile App,2.0,No,Call before delivery
+ORD-00100,2025-02-07,CUS-0360,Returning,East,Kolkata,Pantry,Almond Butter,8,383.54,0.0,3068.32,2491,8.0,4.4,Cash,Website,2.0,No,Gift order
+ORD-00101,2025-10-04,CUS-0262,Business,East,Patna,Desserts,Fudge Brownie,4,146.97,0.0,587.88,17989,5.31,3.8,Credit Card,Store,7.0,No,No special request
+ORD-00102,2025-02-01,CUS-0376,Business,East,Kolkata,Pantry,Arabica Coffee Beans,6,545.45,0.05,3109.07,1444,1.92,4.4,UPI,Mobile App,9.0,No,   
+ORD-00103,2025-01-26,CUS-0064,Business,West,Pune,Desserts,Lemon Tart,7,230.4,0.0,1612.8,16712,2.55,3.8,UPI,Marketplace,5.0,No,   
+ORD-00104,2025-03-10,CUS-0147,Returning,East,Ranchi,Pantry,Wildflower Honey,1,307.23,0.0,307.23,16987,5.05,3.6,Debit Card,Store,9.0,No,Call before delivery
+ORD-00105,2025-04-21,CUS-0064,New,East,,Bakery,Sourdough Loaf,8,269.04,0.1,1937.09,12776,5.16,4.4,Credit Card,Store,7.0,No,Call before delivery
+ORD-00106,2025-10-28,CUS-0417,Business,South,Hyderabad,Pantry,Granola Pack,7,243.69,0.0,1705.83,12402,3.93,4.0,UPI,Marketplace,8.0,No,Repeat customer
+ORD-00107,2025-06-06,CUS-0395,Business,South,Kochi,Desserts,Tiramisu Cup,6,286.19,0.15,1459.57,12144,4.13,4.5,Cash,Mobile App,7.0,No,   
+ORD-00108,2025-09-02,CUS-0300,New,East,Ranchi,Pantry,Granola Pack,1,248.67,0.05,236.24,2111,3.82,3.1,UPI,Marketplace,7.0,No,Call before delivery
+ORD-00109,2025-08-04,CUS-0120,Loyal,South,Chennai,Beverages,Fresh Lime Soda,6,114.49,0.2,549.55,933,5.13,2.9,UPI,Website,8.0,No,Call before delivery
+ORD-00110,2025-07-01,CUS-0389,New,South,Hyderabad,Bakery,Blueberry Muffin,6,126.41,0.1,682.61,2698,5.92,4.2,Cash,Website,8.0,No,   
+ORD-00111,2025-10-01,CUS-0234,Returning,West,Nashik,Pantry,Almond Butter,3,398.17,0.2,955.61,4666,8.14,4.4,Debit Card,Store,5.0,No,   
+ORD-00112,2025-03-12,CUS-0195,Returning,West,Pune,Bakery,Butter Croissant,1,140.39,0.0,140.39,7197,1.41,2.7,Net Banking,Store,2.0,No,Gift order
+ORD-00113,2025-08-03,CUS-0095,New,East,Ranchi,Bakery,Blueberry Muffin,6,115.68,0.2,555.26,16832,8.78,3.5,Cash,Website,2.0,No,No special request
+ORD-00114,2025-04-29,CUS-0313,Loyal,West,Pune,Pantry,Almond Butter,4,372.5,0.0,1490.0,16248,8.46,4.2,UPI,Marketplace,1.0,No,Call before delivery
+ORD-00115,2025-10-02,CUS-0118,Returning,East,Ranchi,Pantry,Granola Pack,3,260.57,0.05,742.62,1188,2.13,4.9,Debit Card,Mobile App,7.0,No,   
+ORD-00116,2025-11-21,CUS-0363,Business,East,Bhubaneswar,Beverages,Cold Coffee,2,190.63,0.15,324.07,7992,8.26,5.0,Credit Card,Website,7.0,No,On-time delivery
+ORD-00117,2025-12-06,CUS-0291,Returning,South,Kochi,Bakery,Butter Croissant,7,131.12,0.05,871.95,4772,1.65,5.0,Credit Card,Mobile App,4.0,No,   
+ORD-00118,2025-07-05,CUS-0123,Returning,North,Chandigarh,Desserts,Lemon Tart,4,214.22,0.05,814.04,15253,7.94,4.6,UPI,Mobile App,8.0,No,On-time delivery
+ORD-00119,2025-09-27,CUS-0034,Loyal,East,Patna,Bakery,Chocolate Cake,2,706.46,0.0,1412.92,7557,3.02,4.3,UPI,Marketplace,3.0,No,Call before delivery
+ORD-00120,2025-08-18,CUS-0064,Returning,East,Bhubaneswar,Beverages,Masala Chai,5,72.53,0.0,362.65,14682,5.89,3.6,Credit Card,Store,1.0,No,Gift order
+ORD-00121,2025-09-22,CUS-0381,Returning,South,Bengaluru,Beverages,Cold Coffee,8,200.45,0.2,1282.88,9462,8.81,3.8,Net Banking,Website,1.0,No,On-time delivery
+ORD-00122,2025-04-19,CUS-0327,Business,West,Surat,Desserts,Tiramisu Cup,7,241.31,0.1,1520.25,6897,5.75,4.1,Credit Card,Mobile App,6.0,No,   
+ORD-00123,2025-06-29,CUS-0023,Business,North,Delhi,Bakery,Blueberry Muffin,5,117.02,0.0,585.1,11037,7.02,3.5,Net Banking,Mobile App,2.0,No,Gift order
+ORD-00124,2025-04-27,CUS-0325,Business,East,Bhubaneswar,Pantry,Arabica Coffee Beans,2,544.95,0.0,1089.9,3054,4.21,3.9,Credit Card,Mobile App,7.0,No,Call before delivery
+ORD-00125,2025-06-11,CUS-0198,Business,East,Kolkata,Beverages,Fresh Lime Soda,8,121.52,0.15,826.34,17516,6.66,4.5,UPI,Store,5.0,No,   
+ORD-00126,2025-06-25,CUS-0361,Business,West,Nashik,Pantry,Almond Butter,5,392.38,0.2,1569.52,5992,4.1,4.9,Cash,Mobile App,7.0,No,   
+ORD-00127,2025-06-28,CUS-0246,Loyal,West,Mumbai,Pantry,Wildflower Honey,5,295.27,0.1,1328.71,9633,6.61,4.1,Credit Card,Website,2.0,No,Repeat customer
+ORD-00128,2025-04-17,CUS-0009,New,East,Patna,Bakery,Butter Croissant,4,154.07,0.15,523.84,5578,3.55,4.0,Credit Card,Store,4.0,No,   
+ORD-00129,2025-10-09,CUS-0177,Loyal,West,Nashik,Beverages,Hot Chocolate,3,149.15,0.0,447.45,13305,2.0,3.8,Net Banking,Store,1.0,No,Gift order
+ORD-00130,2025-05-08,CUS-0043,Returning,South,Hyderabad,Beverages,Fresh Lime Soda,4,120.58,0.05,458.2,13817,9.21,3.8,Credit Card,Mobile App,8.0,No,   
+ORD-00131,2025-08-28,CUS-0403,Loyal,East,Ranchi,Desserts,Lemon Tart,1,234.07,0.0,234.07,6243,8.45,3.2,UPI,Store,5.0,No,   
+ORD-00132,2025-09-18,CUS-0229,New,East,Bhubaneswar,Pantry,Arabica Coffee Beans,3,533.2,0.15,1359.66,1767,9.72,4.4,Credit Card,Mobile App,7.0,No,Repeat customer
+ORD-00133,2025-10-31,CUS-0205,Loyal,West,Pune,Bakery,Chocolate Cake,2,600.47,0.05,1140.89,4247,7.44,2.7,Net Banking,Website,7.0,No,Repeat customer
+ORD-00134,2025-07-23,CUS-0014,Loyal,East,Ranchi,Desserts,Fudge Brownie,4,140.7,0.05,534.66,14522,1.83,3.9,Cash,Store,9.0,No,   
+ORD-00135,2025-11-26,CUS-0243,Business,East,Patna,Desserts,Fudge Brownie,3,144.06,0.05,410.57,2908,5.7,,Debit Card,Website,4.0,No,No special request
+ORD-00136,2025-03-03,CUS-0350,Business,North,Lucknow,Beverages,Masala Chai,4,70.15,0.2,224.48,7705,9.11,3.8,UPI,Store,8.0,No,On-time delivery
+ORD-00137,2025-09-08,CUS-0315,New,West,Pune,Desserts,Fudge Brownie,4,163.38,0.1,588.17,3292,3.28,3.5,Cash,Website,8.0,Yes,Call before delivery
+ORD-00138,2025-03-23,CUS-0406,New,East,Patna,Pantry,Wildflower Honey,3,305.76,0.1,825.55,8891,6.24,3.7,Cash,Marketplace,9.0,No,No special request
+ORD-00139,2025-09-24,CUS-0183,New,South,Bengaluru,Beverages,Cold Coffee,5,167.7,0.15,712.73,8528,9.26,4.0,Net Banking,Store,4.0,No,Repeat customer
+ORD-00140,2025-10-23,CUS-0034,Loyal,North,Lucknow,Bakery,Blueberry Muffin,2,126.9,0.05,241.11,9836,8.67,5.0,Credit Card,Marketplace,4.0,No,On-time delivery
+ORD-00141,2025-02-10,CUS-0418,New,West,Pune,Beverages,Cold Coffee,8,189.09,0.0,1512.72,8167,2.84,3.6,Cash,Marketplace,2.0,No,No special request
+ORD-00142,2025-12-05,CUS-0176,Loyal,North,Delhi,Bakery,Blueberry Muffin,4,132.67,0.0,530.68,1331,1.57,5.0,Cash,Marketplace,2.0,No,   
+ORD-00143,2025-07-04,CUS-0095,New,South,Bengaluru,Pantry,Almond Butter,4,436.3,0.0,1745.2,15662,4.36,4.3,UPI,Store,8.0,No,Repeat customer
+ORD-00144,2025-03-03,CUS-0044,New,South,Kochi,Desserts,Fudge Brownie,5,149.63,0.2,598.52,8124,3.94,3.4,Debit Card,Website,8.0,No,   
+ORD-00145,2025-08-20,CUS-0112,New,North,Lucknow,Desserts,Fudge Brownie,1,148.03,0.1,133.23,17864,3.87,3.5,Cash,Mobile App,5.0,No,On-time delivery
+ORD-00146,2025-11-05,CUS-0158,Loyal,West,Mumbai,Pantry,Almond Butter,4,417.55,0.1,1503.18,14444,8.71,3.9,Cash,Marketplace,4.0,No,Repeat customer
+ORD-00147,2025-11-12,CUS-0358,Loyal,East,Bhubaneswar,Bakery,Sourdough Loaf,3,296.28,0.0,888.84,9365,1.62,3.5,Cash,Marketplace,4.0,No,Repeat customer
+ORD-00148,2025-09-08,CUS-0333,New,North,Jaipur,Bakery,Butter Croissant,4,130.66,0.1,470.38,17177,3.76,3.6,Credit Card,Store,8.0,No,   
+ORD-00149,2025-06-23,CUS-0067,Returning,North,Jaipur,Beverages,Hot Chocolate,1,152.67,0.15,129.77,4025,4.75,3.9,Credit Card,Website,3.0,No,   
+ORD-00150,2025-05-14,CUS-0262,Loyal,North,Chandigarh,Pantry,Granola Pack,3,265.41,0.0,796.23,5455,9.72,4.1,UPI,Marketplace,6.0,No,No special request
+ORD-00151,2025-11-14,CUS-0033,New,East,Bhubaneswar,Desserts,Cheesecake Slice,3,260.89,0.1,704.4,12751,1.58,4.3,Cash,Website,9.0,No,   
+ORD-00152,2025-11-11,CUS-0115,Returning,North,Jaipur,Desserts,Tiramisu Cup,7,282.4,0.15,1680.28,884,8.42,3.9,Net Banking,Marketplace,8.0,No,   
+ORD-00153,2025-01-08,CUS-0277,Returning,South,Chennai,Bakery,Butter Croissant,1,139.97,0.1,125.97,6904,4.18,5.0,Credit Card,Website,7.0,No,   
+ORD-00154,2025-04-21,CUS-0301,Returning,South,Chennai,Desserts,Lemon Tart,1,231.21,0.0,231.21,13328,8.11,4.9,Net Banking,Website,6.0,No,Gift order
+ORD-00155,2025-02-08,CUS-0064,New,East,Patna,Pantry,Almond Butter,3,369.34,0.05,1052.62,10766,7.58,5.0,Credit Card,Mobile App,9.0,No,Repeat customer
+ORD-00156,2025-01-01,CUS-0148,New,South,Chennai,Beverages,Masala Chai,2,65.21,0.0,130.42,6623,9.4,4.2,UPI,Store,1.0,No,   
+ORD-00157,2025-11-26,CUS-0178,Loyal,South,Hyderabad,Beverages,Cold Coffee,8,177.15,0.05,1346.34,6917,1.76,3.5,Net Banking,Mobile App,4.0,No,   
+ORD-00158,2025-08-07,CUS-0237,Loyal,West,Nashik,Pantry,Almond Butter,7,402.91,0.0,2820.37,8051,8.95,3.7,Net Banking,Website,8.0,No,   
+ORD-00159,2025-06-23,CUS-0315,Business,South,Bengaluru,Beverages,Hot Chocolate,4,152.53,0.2,488.1,5038,7.28,3.7,Net Banking,Mobile App,4.0,Yes,   
+ORD-00160,2025-06-28,CUS-0172,New,East,Ranchi,Desserts,Lemon Tart,5,195.76,0.15,831.98,10054,9.35,4.4,Net Banking,Mobile App,6.0,No,   
+ORD-00161,2025-08-30,CUS-0057,Returning,South,Chennai,Pantry,Arabica Coffee Beans,4,532.15,0.2,1702.88,12377,9.43,5.0,Cash,Website,8.0,No,Call before delivery
+ORD-00162,2025-02-20,CUS-0396,Returning,South,Bengaluru,Pantry,Wildflower Honey,3,306.14,0.0,918.42,10840,9.14,4.3,Debit Card,Store,3.0,No,Gift order
+ORD-00163,2025-11-15,CUS-0418,New,South,Chennai,Pantry,Wildflower Honey,8,298.87,0.05,2271.41,14429,5.14,3.8,Net Banking,Mobile App,4.0,No,Repeat customer
+ORD-00164,2025-01-29,CUS-0289,Returning,North,Delhi,Bakery,Blueberry Muffin,1,112.29,0.2,89.83,8436,8.06,4.8,Credit Card,Website,5.0,Yes,   
+ORD-00165,2025-09-13,CUS-0058,Loyal,West,Nashik,Pantry,Granola Pack,4,234.27,0.15,796.52,9669,7.63,3.7,Cash,Website,7.0,Yes,   
+ORD-00166,2025-10-19,CUS-0204,New,North,Jaipur,Beverages,Hot Chocolate,4,166.94,0.2,534.21,11016,6.11,3.3,UPI,Marketplace,2.0,No,Repeat customer
+ORD-00167,2025-10-13,CUS-0268,New,East,Bhubaneswar,Bakery,Blueberry Muffin,2,117.16,0.15,199.17,8048,8.76,4.2,Cash,Mobile App,4.0,No,No special request
+ORD-00168,2025-02-13,CUS-0166,Returning,West,Nashik,Beverages,Fresh Lime Soda,2,114.42,0.15,194.51,9956,5.27,4.3,Debit Card,Store,1.0,No,Repeat customer
+ORD-00169,2025-12-29,CUS-0406,New,East,Kolkata,Beverages,Fresh Lime Soda,5,104.26,0.15,443.11,5106,6.1,4.1,Credit Card,Mobile App,8.0,No,   
+ORD-00170,2025-07-24,CUS-0229,Loyal,West,Mumbai,Beverages,Fresh Lime Soda,5,119.43,0.15,507.58,15937,3.27,4.3,Debit Card,Website,6.0,No,Gift order
+ORD-00171,2025-08-30,CUS-0237,New,West,Pune,Desserts,Fudge Brownie,2,165.37,0.15,281.13,16090,7.08,5.0,Cash,Store,2.0,No,Gift order
+ORD-00172,2025-12-07,CUS-0096,New,East,Bhubaneswar,Bakery,Butter Croissant,2,134.72,0.05,255.97,1077,8.52,2.7,UPI,Website,2.0,No,   
+ORD-00173,2025-05-04,CUS-0069,Returning,North,Chandigarh,Desserts,Fudge Brownie,6,153.22,0.0,919.32,13406,5.53,5.0,Net Banking,Marketplace,5.0,Yes,No special request
+ORD-00174,2025-02-20,CUS-0377,New,North,Jaipur,Desserts,Cheesecake Slice,3,258.23,0.15,658.49,8091,3.21,4.0,Debit Card,Marketplace,8.0,No,No special request
+ORD-00175,2025-10-10,CUS-0302,Returning,South,Chennai,Pantry,Granola Pack,4,245.7,0.0,982.8,6138,9.39,4.3,Debit Card,Website,1.0,No,Gift order
+ORD-00176,2025-03-07,CUS-0160,Business,South,Chennai,Beverages,Hot Chocolate,4,157.57,0.1,567.25,9047,2.72,4.2,Cash,Store,4.0,No,   
+ORD-00177,2025-09-20,CUS-0418,Business,East,Kolkata,Beverages,Hot Chocolate,2,159.21,0.2,254.74,13010,6.95,4.4,Cash,Marketplace,2.0,No,Call before delivery
+ORD-00178,2025-12-11,CUS-0121,Loyal,East,Ranchi,Pantry,Granola Pack,3,241.05,0.15,614.68,6771,9.0,5.0,Debit Card,Website,5.0,No,No special request
+ORD-00179,2025-01-07,CUS-0166,Returning,West,Surat,Bakery,Sourdough Loaf,5,266.23,0.0,1331.15,5487,9.49,3.0,Cash,Marketplace,6.0,No,On-time delivery
+ORD-00180,2025-09-24,CUS-0074,Loyal,South,Kochi,Bakery,Blueberry Muffin,1,114.95,0.05,109.2,7135,4.68,4.0,Credit Card,Marketplace,1.0,Yes,No special request
+ORD-00181,2025-07-15,CUS-0061,New,West,Mumbai,Pantry,Almond Butter,6,396.31,0.1,2140.07,14995,7.08,3.3,UPI,Mobile App,5.0,No,No special request
+ORD-00182,2025-11-21,CUS-0068,New,East,Bhubaneswar,Bakery,Blueberry Muffin,6,122.29,0.15,623.68,10290,2.04,4.0,Debit Card,Website,2.0,No,Gift order
+ORD-00183,2025-01-29,CUS-0161,Loyal,West,Mumbai,Bakery,Butter Croissant,1,131.54,0.1,118.39,9125,6.81,4.0,Cash,Store,8.0,No,   
+ORD-00184,2025-10-08,CUS-0087,Business,South,Kochi,Pantry,Almond Butter,6,360.47,0.15,1838.4,5781,5.46,3.7,Net Banking,Marketplace,6.0,No,Call before delivery
+ORD-00185,2025-12-25,CUS-0130,Loyal,East,Kolkata,Pantry,Granola Pack,3,239.91,0.0,719.73,5176,1.34,3.4,Net Banking,Mobile App,9.0,No,   
+ORD-00186,2025-07-09,CUS-0373,Loyal,North,Jaipur,Bakery,Chocolate Cake,8,691.16,0.0,5529.28,1045,7.5,3.6,Cash,Mobile App,9.0,Yes,   
+ORD-00187,2025-02-04,CUS-0054,New,West,Nashik,Desserts,Fudge Brownie,1,148.06,0.0,148.06,14501,2.54,3.2,UPI,Mobile App,7.0,No,On-time delivery
+ORD-00188,2025-11-11,CUS-0054,Business,North,Lucknow,Bakery,Sourdough Loaf,8,292.77,0.15,1990.84,16238,8.99,2.8,UPI,Website,1.0,No,On-time delivery
+ORD-00189,2025-04-19,CUS-0245,Loyal,East,Patna,Desserts,Lemon Tart,2,222.34,0.15,377.98,4749,6.54,5.0,Credit Card,Store,1.0,No,On-time delivery
+ORD-00190,2025-04-20,CUS-0113,New,East,Patna,Pantry,Granola Pack,1,231.06,0.2,184.85,818,7.77,4.7,UPI,Mobile App,4.0,No,No special request
+ORD-00191,2025-04-07,CUS-0338,New,East,Bhubaneswar,Pantry,Wildflower Honey,8,323.33,0.05,2457.31,17839,7.35,4.2,UPI,Website,8.0,No,Call before delivery
+ORD-00192,2025-12-04,CUS-0253,Business,North,Delhi,Desserts,Lemon Tart,4,201.91,0.2,646.11,10915,2.98,3.7,Cash,Marketplace,8.0,Yes,   
+ORD-00193,2025-10-16,CUS-0227,Returning,West,Mumbai,Desserts,Fudge Brownie,7,142.27,0.1,896.3,5327,4.17,4.0,UPI,Store,7.0,No,   
+ORD-00194,2025-01-23,CUS-0366,Loyal,North,Chandigarh,Bakery,Sourdough Loaf,5,282.44,0.0,1412.2,7648,1.31,3.9,UPI,Store,4.0,No,Gift order
+ORD-00195,2025-09-06,CUS-0211,Returning,South,Chennai,Desserts,Cheesecake Slice,3,232.59,0.0,697.77,1176,4.35,4.3,Credit Card,Store,6.0,Yes,Gift order
+ORD-00196,2025-07-17,CUS-0298,New,West,Nashik,Bakery,Blueberry Muffin,4,115.17,0.1,414.61,17090,8.79,3.8,Cash,Marketplace,7.0,No,On-time delivery
+ORD-00197,2025-06-17,CUS-0114,Business,East,Bhubaneswar,Beverages,Masala Chai,3,72.51,0.1,195.78,3486,5.15,3.3,UPI,Mobile App,4.0,Yes,   
+ORD-00198,2025-06-06,CUS-0119,Loyal,North,Delhi,Beverages,Masala Chai,1,70.01,0.2,56.01,11932,2.59,4.2,UPI,Store,4.0,No,   
+ORD-00199,2025-04-24,CUS-0272,Business,South,Chennai,Beverages,Cold Coffee,2,182.53,0.2,292.05,3750,1.67,4.3,Credit Card,Mobile App,9.0,No,Repeat customer
+ORD-00200,2025-09-09,CUS-0265,Returning,South,Chennai,Pantry,Granola Pack,2,233.88,0.2,374.21,17745,3.17,5.0,Cash,Website,3.0,No,   
+ORD-00201,2025-10-13,CUS-0246,Loyal,West,Nashik,Bakery,Blueberry Muffin,3,123.56,0.0,370.68,2654,7.16,5.0,Cash,Mobile App,8.0,Yes,On-time delivery
+ORD-00202,2025-06-19,CUS-0272,New,North,Delhi,Pantry,Almond Butter,5,382.54,0.0,1912.7,8207,1.7,4.0,Debit Card,Mobile App,8.0,No,   
+ORD-00203,2025-05-02,CUS-0103,Loyal,West,Nashik,Desserts,Fudge Brownie,7,146.24,0.0,1023.68,3599,1.2,4.7,Net Banking,Store,7.0,No,   
+ORD-00204,2025-02-16,CUS-0408,Returning,South,Chennai,Desserts,Cheesecake Slice,7,236.14,0.2,1322.38,13266,1.57,5.0,Debit Card,Store,1.0,No,Gift order
+ORD-00205,2025-08-23,CUS-0085,Loyal,West,Pune,Beverages,Hot Chocolate,1,160.92,0.2,128.74,1082,5.22,4.1,Cash,Marketplace,6.0,No,Repeat customer
+ORD-00206,2025-07-15,CUS-0037,Business,East,Bhubaneswar,Beverages,Masala Chai,4,69.8,0.0,279.2,4529,2.03,3.7,Net Banking,Marketplace,6.0,No,No special request
+ORD-00207,2025-07-14,CUS-0238,New,West,Surat,Bakery,Sourdough Loaf,8,260.25,0.0,2082.0,5505,6.02,4.1,Debit Card,Mobile App,7.0,No,No special request
+ORD-00208,2025-05-17,CUS-0171,Returning,West,Nashik,Desserts,Lemon Tart,2,207.54,0.0,415.08,5094,9.39,3.8,Net Banking,Store,2.0,No,Gift order
+ORD-00209,2025-08-17,CUS-0018,Loyal,South,Kochi,Beverages,Hot Chocolate,4,161.86,0.15,550.32,7293,8.42,2.7,Credit Card,Website,1.0,No,Call before delivery
+ORD-00210,2025-06-14,CUS-0396,New,East,Patna,Pantry,Almond Butter,4,420.94,0.0,1683.76,4165,8.85,4.0,Net Banking,Marketplace,6.0,No,On-time delivery
+ORD-00211,2025-05-24,CUS-0063,Returning,South,Hyderabad,Bakery,Sourdough Loaf,4,293.58,0.0,1174.32,5818,5.38,4.6,Debit Card,Store,8.0,No,On-time delivery
+ORD-00212,2025-01-27,CUS-0173,New,South,Chennai,Bakery,Sourdough Loaf,6,273.33,0.05,1557.98,4956,9.21,5.0,Net Banking,Mobile App,,No,   
+ORD-00213,2025-10-27,CUS-0181,Loyal,South,Kochi,Bakery,Sourdough Loaf,1,258.18,0.1,232.36,6522,3.83,5.0,Net Banking,Website,4.0,No,Call before delivery
+ORD-00214,2025-04-11,CUS-0072,Business,South,Hyderabad,Bakery,Chocolate Cake,3,708.99,0.1,1914.27,14556,7.51,4.4,Cash,Website,1.0,No,No special request
+ORD-00215,2025-05-11,CUS-0127,New,East,Kolkata,Desserts,Cheesecake Slice,6,249.16,0.05,1420.21,9338,7.31,4.0,Cash,Store,1.0,No,No special request
+ORD-00216,2025-07-25,CUS-0161,Business,East,Ranchi,Pantry,Granola Pack,3,224.01,0.05,638.43,7785,7.36,,Debit Card,Website,7.0,Yes,Call before delivery
+ORD-00217,2025-12-28,CUS-0340,Business,East,Kolkata,Desserts,Cheesecake Slice,6,246.85,0.05,1407.04,12686,9.73,4.4,Net Banking,Mobile App,5.0,No,No special request
+ORD-00218,2025-06-21,CUS-0405,Loyal,West,Surat,Desserts,Cheesecake Slice,3,251.39,0.1,678.75,6513,6.21,4.5,Debit Card,Marketplace,5.0,No,Gift order
+ORD-00219,2025-10-26,CUS-0125,Loyal,South,Bengaluru,Bakery,Sourdough Loaf,6,297.46,0.0,1784.76,5165,7.69,4.6,UPI,Mobile App,3.0,No,No special request
+ORD-00220,2025-05-16,CUS-0202,Returning,South,Kochi,Pantry,Wildflower Honey,2,297.84,0.2,476.54,8877,5.38,4.3,Net Banking,Store,8.0,No,Repeat customer
+ORD-00221,2025-11-17,CUS-0245,Loyal,South,Kochi,Bakery,Sourdough Loaf,2,304.89,0.0,609.78,4199,1.94,3.2,UPI,Mobile App,5.0,No,No special request
+ORD-00222,2025-10-18,CUS-0080,Returning,South,Kochi,Desserts,Cheesecake Slice,7,261.6,0.15,1556.52,13850,8.37,5.0,Cash,Store,1.0,No,On-time delivery
+ORD-00223,2025-03-15,CUS-0348,Business,West,Mumbai,Desserts,Lemon Tart,1,203.57,0.0,203.57,16940,5.94,3.1,Net Banking,Mobile App,1.0,Yes,On-time delivery
+ORD-00224,2025-06-17,CUS-0337,Returning,East,Bhubaneswar,Pantry,Arabica Coffee Beans,1,491.13,0.2,392.9,3168,1.17,5.0,Net Banking,Marketplace,8.0,No,Call before delivery
+ORD-00225,2025-09-11,CUS-0208,Business,North,Jaipur,Desserts,Cheesecake Slice,5,250.96,0.05,1192.06,16887,9.61,4.5,Net Banking,Marketplace,1.0,No,On-time delivery
+ORD-00226,2025-05-23,CUS-0318,New,South,Kochi,Beverages,Hot Chocolate,8,179.13,0.15,1218.08,9471,1.21,3.9,Debit Card,Marketplace,2.0,No,Gift order
+ORD-00227,2025-01-06,CUS-0016,Returning,North,Lucknow,Bakery,Blueberry Muffin,1,111.81,0.0,111.81,7597,8.95,5.0,UPI,Marketplace,2.0,No,Call before delivery
+ORD-00228,2025-07-10,CUS-0142,Business,East,Kolkata,Bakery,Butter Croissant,5,151.71,0.2,606.84,5957,3.47,5.0,UPI,Mobile App,3.0,No,   
+ORD-00229,2025-12-19,CUS-0302,Business,East,Bhubaneswar,Desserts,Tiramisu Cup,2,248.43,0.0,496.86,13137,2.92,5.0,UPI,Mobile App,1.0,No,Call before delivery
+ORD-00230,2025-04-27,CUS-0062,New,North,Lucknow,Pantry,Wildflower Honey,4,302.61,0.0,1210.44,7192,4.4,4.3,Net Banking,Marketplace,4.0,No,Gift order
+ORD-00231,2025-12-16,CUS-0321,New,South,Bengaluru,Beverages,Cold Coffee,7,192.42,0.1,1212.25,9373,8.92,4.4,Credit Card,Website,2.0,No,Repeat customer
+ORD-00232,2025-04-03,CUS-0250,Business,East,Ranchi,Pantry,Arabica Coffee Beans,8,497.73,0.1,3583.66,2201,1.83,3.0,Cash,Mobile App,1.0,No,Repeat customer
+ORD-00233,2025-03-26,CUS-0381,Business,North,Delhi,Beverages,Fresh Lime Soda,7,119.95,0.0,839.65,6287,8.09,4.4,UPI,Website,1.0,No,Call before delivery
+ORD-00234,2025-07-11,CUS-0035,Loyal,North,Delhi,Desserts,Lemon Tart,7,230.88,0.0,1616.16,1419,5.08,4.3,Cash,Store,2.0,No,No special request
+ORD-00235,2025-10-02,CUS-0235,Returning,West,Surat,Desserts,Lemon Tart,2,211.68,0.15,359.86,10725,5.34,4.1,UPI,Website,3.0,No,No special request
+ORD-00236,2025-06-09,CUS-0210,Returning,North,Chandigarh,Bakery,Sourdough Loaf,5,294.47,0.0,1472.35,12499,3.24,3.4,Cash,Mobile App,6.0,No,Call before delivery
+ORD-00237,2025-11-08,CUS-0066,Business,West,Surat,Pantry,Arabica Coffee Beans,1,517.5,0.1,465.75,11644,2.74,4.3,Net Banking,Marketplace,1.0,No,Call before delivery
+ORD-00238,2025-06-29,CUS-0004,Returning,West,Surat,Bakery,Blueberry Muffin,8,127.91,0.15,869.79,9735,2.31,3.5,Credit Card,Website,3.0,No,Call before delivery
+ORD-00239,2025-04-18,CUS-0360,New,West,Mumbai,Desserts,Fudge Brownie,7,167.0,0.1,1052.1,5834,8.95,4.3,Cash,Website,1.0,No,Call before delivery
+ORD-00240,2025-03-30,CUS-0233,New,North,Lucknow,Pantry,Almond Butter,1,424.81,0.05,403.57,2148,6.05,4.2,Net Banking,Website,5.0,No,Gift order
+ORD-00241,2025-02-20,CUS-0193,Loyal,South,Bengaluru,Bakery,Sourdough Loaf,5,308.12,0.1,1386.54,9802,7.57,3.7,Cash,Website,9.0,No,Repeat customer
+ORD-00242,2025-12-11,CUS-0041,New,South,Chennai,Beverages,Fresh Lime Soda,4,111.13,0.15,377.84,10275,8.27,2.7,Cash,Marketplace,5.0,No,Gift order
+ORD-00243,2025-07-20,CUS-0217,Business,North,Chandigarh,Desserts,Lemon Tart,5,195.62,0.1,880.29,5843,6.97,3.9,Net Banking,Marketplace,8.0,No,   
+ORD-00244,2025-09-24,CUS-0221,New,West,Surat,Beverages,Cold Coffee,4,181.77,0.15,618.02,15177,6.23,4.2,UPI,Mobile App,7.0,No,Gift order
+ORD-00245,2025-09-01,CUS-0009,Loyal,South,Bengaluru,Beverages,Hot Chocolate,1,149.5,0.0,149.5,17158,9.53,5.0,Cash,Marketplace,7.0,No,   
+ORD-00246,2025-05-03,CUS-0246,New,South,Hyderabad,Bakery,Chocolate Cake,5,616.67,0.2,2466.68,14233,3.97,4.4,Debit Card,Website,5.0,No,   
+ORD-00247,2025-08-18,CUS-0391,Loyal,East,Kolkata,Desserts,Fudge Brownie,1,149.37,0.2,119.5,10949,3.31,3.1,Debit Card,Website,8.0,No,Call before delivery
+ORD-00248,2025-01-20,CUS-0123,Business,West,Nashik,Pantry,Almond Butter,3,378.09,0.1,1020.84,16197,5.56,3.5,Credit Card,Mobile App,7.0,No,Gift order
+ORD-00249,2025-12-02,CUS-0087,Business,North,Lucknow,Beverages,Hot Chocolate,8,164.35,0.0,1314.8,14073,3.77,4.8,Net Banking,Mobile App,9.0,No,Gift order
+ORD-00250,2025-02-20,CUS-0358,Returning,South,Chennai,Desserts,Lemon Tart,4,223.71,0.15,760.61,3494,2.95,3.3,Cash,Mobile App,6.0,No,   
+ORD-00251,2025-09-28,CUS-0287,New,East,Ranchi,Pantry,Granola Pack,8,263.77,0.1,1899.14,7042,7.44,4.3,UPI,Store,1.0,No,No special request
+ORD-00252,2025-03-13,CUS-0106,New,West,Nashik,Bakery,Sourdough Loaf,4,265.89,0.2,850.85,4352,9.61,4.6,Cash,Mobile App,6.0,No,Call before delivery
+ORD-00253,2025-07-05,CUS-0010,Loyal,North,Jaipur,Bakery,Blueberry Muffin,2,126.75,0.0,253.5,5763,9.15,4.6,UPI,Store,3.0,No,On-time delivery
+ORD-00254,2025-05-24,CUS-0115,Loyal,South,Chennai,Beverages,Cold Coffee,4,176.47,0.05,670.59,2763,2.41,2.7,Net Banking,Marketplace,2.0,No,   
+ORD-00255,2025-06-25,CUS-0003,Business,North,Jaipur,Pantry,Wildflower Honey,8,330.35,0.15,2246.38,2038,8.09,4.5,Credit Card,Marketplace,3.0,No,Gift order
+ORD-00256,2025-09-19,CUS-0089,Business,East,Ranchi,Beverages,Cold Coffee,1,198.9,0.0,198.9,14520,7.05,4.3,Debit Card,Marketplace,9.0,No,Repeat customer
+ORD-00257,2025-11-02,CUS-0020,Loyal,East,Ranchi,Bakery,Chocolate Cake,8,634.26,0.05,4820.38,5030,9.11,4.2,Net Banking,Store,5.0,No,On-time delivery
+ORD-00258,2025-02-16,CUS-0266,Returning,East,Ranchi,Desserts,Cheesecake Slice,3,238.25,0.1,643.27,4382,2.02,4.6,UPI,Website,8.0,Yes,Repeat customer
+ORD-00259,2025-09-12,CUS-0317,Business,West,Mumbai,Pantry,Granola Pack,2,240.12,0.0,480.24,1606,4.32,3.8,Net Banking,Website,7.0,No,On-time delivery
+ORD-00260,2025-01-02,CUS-0054,New,North,Delhi,Beverages,Cold Coffee,6,183.94,0.05,1048.46,14848,3.65,4.2,Net Banking,Store,5.0,No,Repeat customer
+ORD-00261,2025-10-17,CUS-0303,,East,Bhubaneswar,Beverages,Masala Chai,5,67.85,0.0,339.25,8895,7.06,3.4,Credit Card,Mobile App,9.0,Yes,   
+ORD-00262,2025-07-05,CUS-0335,New,East,Patna,Beverages,Hot Chocolate,2,157.69,0.1,283.84,4756,6.11,4.3,Debit Card,Mobile App,7.0,No,Repeat customer
+ORD-00263,2025-10-07,CUS-0170,Business,South,Hyderabad,Beverages,Masala Chai,1,77.95,0.1,70.16,16375,9.24,4.3,Credit Card,Website,2.0,No,Gift order
+ORD-00264,2025-03-01,CUS-0155,Business,North,Lucknow,Desserts,Cheesecake Slice,3,266.89,0.05,760.64,1149,6.61,4.9,Cash,Marketplace,7.0,No,On-time delivery
+ORD-00265,2025-03-26,CUS-0053,Business,East,Kolkata,Bakery,Chocolate Cake,5,644.79,0.2,2579.16,7026,4.58,3.2,UPI,Marketplace,4.0,No,No special request
+ORD-00266,2025-03-28,CUS-0163,Loyal,South,Chennai,Bakery,Sourdough Loaf,2,305.29,0.2,488.46,11552,7.48,3.3,Credit Card,Mobile App,6.0,No,On-time delivery
+ORD-00267,2025-09-25,CUS-0118,Loyal,North,Delhi,Beverages,Cold Coffee,6,193.99,0.1,1047.55,12212,9.42,4.0,Debit Card,Website,1.0,No,   
+ORD-00268,2025-12-12,CUS-0358,Returning,East,Ranchi,Bakery,Butter Croissant,1,151.29,0.0,151.29,9385,3.56,5.0,UPI,Mobile App,1.0,No,Call before delivery
+ORD-00269,2025-07-21,CUS-0417,New,East,Patna,Pantry,Wildflower Honey,7,302.56,0.2,1694.34,3697,6.42,4.7,Debit Card,Marketplace,2.0,No,Repeat customer
+ORD-00270,2025-02-13,CUS-0183,Loyal,East,Patna,Desserts,Tiramisu Cup,7,286.58,0.0,2006.06,1690,6.9,4.5,Debit Card,Mobile App,2.0,No,No special request
+ORD-00271,2025-05-20,CUS-0115,Business,West,Nashik,Desserts,Fudge Brownie,3,158.63,0.05,452.1,16541,5.08,4.8,Cash,Mobile App,8.0,No,On-time delivery
+ORD-00272,2025-06-20,CUS-0357,Loyal,South,Bengaluru,Desserts,Fudge Brownie,6,153.73,0.1,830.14,16921,8.5,3.5,Debit Card,Website,7.0,No,No special request
+ORD-00273,2025-12-10,CUS-0304,New,East,Bhubaneswar,Beverages,Hot Chocolate,7,165.52,0.1,1042.78,15225,8.66,,Net Banking,Mobile App,4.0,No,No special request
+ORD-00274,2025-04-10,CUS-0271,Returning,East,Kolkata,Desserts,Tiramisu Cup,8,264.35,0.2,1691.84,6050,8.58,4.7,Cash,Store,5.0,No,   
+ORD-00275,2025-02-12,CUS-0348,Business,East,Bhubaneswar,Beverages,Masala Chai,3,67.28,0.15,171.56,12459,4.93,3.2,Net Banking,Website,1.0,No,No special request
+ORD-00276,2025-01-03,CUS-0415,Business,West,Surat,Pantry,Granola Pack,1,227.36,0.0,227.36,1699,6.08,3.6,Credit Card,Store,8.0,No,No special request
+ORD-00277,2025-01-27,CUS-0011,Business,North,Lucknow,Desserts,Tiramisu Cup,2,258.26,0.05,490.69,382,4.15,5.0,Debit Card,Mobile App,9.0,No,No special request
+ORD-00278,2025-10-02,CUS-0374,New,East,Kolkata,Beverages,Cold Coffee,5,194.38,0.0,971.9,17891,7.32,3.8,Net Banking,Mobile App,9.0,No,On-time delivery
+ORD-00279,2025-05-03,CUS-0016,New,East,Ranchi,Desserts,Fudge Brownie,6,167.37,0.0,1004.22,1486,7.86,3.3,Debit Card,Marketplace,9.0,No,Repeat customer
+ORD-00280,2025-04-04,CUS-0024,Business,West,Pune,Bakery,Butter Croissant,4,149.4,0.15,507.96,17536,9.79,4.5,Credit Card,Store,4.0,No,Gift order
+ORD-00281,2025-10-25,CUS-0403,Loyal,South,Chennai,Bakery,Blueberry Muffin,5,124.13,0.15,527.55,10148,7.26,2.9,Credit Card,Website,6.0,No,   
+ORD-00282,2025-11-12,CUS-0016,Loyal,North,Chandigarh,Pantry,Wildflower Honey,7,320.49,0.0,2243.43,9655,5.87,4.5,Net Banking,Marketplace,7.0,No,Gift order
+ORD-00283,2025-01-08,CUS-0140,Loyal,West,Surat,Desserts,Lemon Tart,5,204.41,0.2,817.64,7394,2.91,3.8,UPI,Marketplace,6.0,No,Gift order
+ORD-00284,2025-06-22,CUS-0050,Returning,South,Hyderabad,Beverages,Masala Chai,7,75.46,0.0,528.22,6773,8.66,4.1,Net Banking,Marketplace,2.0,No,Call before delivery
+ORD-00285,2025-07-31,CUS-0263,Returning,South,Hyderabad,Pantry,Wildflower Honey,8,319.69,0.1,2301.77,6969,3.7,3.7,Debit Card,Marketplace,3.0,No,Gift order
+ORD-00286,2025-08-08,CUS-0133,Returning,East,Ranchi,Beverages,Masala Chai,2,74.48,0.05,141.51,4490,2.16,4.8,Debit Card,Mobile App,3.0,No,Call before delivery
+ORD-00287,2025-06-02,CUS-0129,New,East,Kolkata,Pantry,Wildflower Honey,5,338.01,0.1,1521.05,7803,6.61,4.6,UPI,Website,9.0,Yes,Call before delivery
+ORD-00288,2025-03-20,CUS-0399,Business,North,Jaipur,Beverages,Fresh Lime Soda,2,113.29,0.0,226.58,5575,6.64,4.6,Cash,Store,4.0,No,Repeat customer
+ORD-00289,2025-08-24,CUS-0149,Business,West,Nashik,Beverages,Hot Chocolate,4,170.64,0.0,682.56,509,5.41,3.6,Debit Card,Marketplace,7.0,No,   
+ORD-00290,2025-10-14,CUS-0002,Loyal,North,Lucknow,Desserts,Lemon Tart,6,229.21,0.0,1375.26,2528,5.27,3.6,UPI,Marketplace,6.0,No,Gift order
+ORD-00291,2025-01-05,CUS-0361,Loyal,East,Bhubaneswar,Bakery,Sourdough Loaf,1,265.14,0.15,225.37,2974,1.35,3.3,Cash,Website,1.0,No,No special request
+ORD-00292,2025-05-19,CUS-0072,New,West,Mumbai,Desserts,Lemon Tart,6,206.61,0.05,1177.68,6649,3.83,3.1,UPI,Mobile App,4.0,No,Call before delivery
+ORD-00293,2025-02-22,CUS-0290,New,North,Chandigarh,Bakery,Blueberry Muffin,4,121.28,0.15,412.35,13218,6.71,3.3,Net Banking,Marketplace,1.0,No,   
+ORD-00294,2025-01-09,CUS-0244,Returning,South,Chennai,Beverages,Cold Coffee,3,174.14,0.15,444.06,4352,4.01,3.1,Credit Card,Marketplace,2.0,No,Call before delivery
+ORD-00295,2025-06-22,CUS-0162,Loyal,South,Hyderabad,Pantry,Arabica Coffee Beans,2,493.12,0.15,838.3,9396,1.63,3.5,Debit Card,Marketplace,1.0,No,Gift order
+ORD-00296,2025-05-12,CUS-0167,Business,East,Kolkata,Beverages,Cold Coffee,4,199.04,0.1,716.54,2781,5.32,3.9,UPI,Website,2.0,No,On-time delivery
+ORD-00297,2025-09-23,CUS-0174,Business,North,Jaipur,Beverages,Cold Coffee,8,193.9,0.05,1473.64,16789,8.84,3.8,Net Banking,Website,5.0,No,No special request
+ORD-00298,2025-02-08,CUS-0057,Loyal,West,Mumbai,Pantry,Granola Pack,1,228.05,0.05,216.65,9859,7.02,3.1,Cash,Mobile App,5.0,No,   
+ORD-00299,2025-11-29,CUS-0083,Business,East,Kolkata,Desserts,Lemon Tart,4,196.66,0.0,786.64,1804,1.67,4.0,UPI,Website,8.0,No,No special request
+ORD-00300,2025-01-11,CUS-0091,Returning,East,Kolkata,Bakery,Butter Croissant,1,152.44,0.1,137.2,13494,9.45,3.2,Net Banking,Website,4.0,No,Call before delivery
+ORD-00301,2025-02-12,CUS-0254,Business,East,Bhubaneswar,Desserts,Lemon Tart,6,224.11,0.05,1277.43,1257,8.08,2.8,Credit Card,Website,6.0,No,No special request
+ORD-00302,2025-07-05,CUS-0115,Business,West,Mumbai,Beverages,Masala Chai,4,78.39,0.0,313.56,15563,7.29,3.5,Credit Card,Website,5.0,No,No special request
+ORD-00303,2025-11-26,CUS-0275,Loyal,North,Chandigarh,Desserts,Cheesecake Slice,3,224.24,0.2,538.18,10335,4.89,5.0,Cash,Marketplace,4.0,No,On-time delivery
+ORD-00304,2025-09-17,CUS-0384,Business,West,Nashik,Desserts,Cheesecake Slice,3,252.53,0.1,681.83,14766,8.2,5.0,Net Banking,Marketplace,4.0,No,Repeat customer
+ORD-00305,2025-12-10,CUS-0249,Returning,East,Ranchi,Bakery,Sourdough Loaf,7,283.38,0.15,1686.11,14307,8.08,5.0,UPI,Marketplace,1.0,No,No special request
+ORD-00306,2025-07-31,CUS-0021,Loyal,East,Ranchi,Bakery,Blueberry Muffin,5,132.0,0.1,594.0,3382,7.92,4.7,Credit Card,Mobile App,6.0,No,Gift order
+ORD-00307,2025-05-22,CUS-0254,New,North,Chandigarh,Bakery,Blueberry Muffin,1,120.6,0.15,102.51,8001,4.66,3.3,Cash,Store,3.0,No,Repeat customer
+ORD-00308,2025-11-11,CUS-0024,New,North,Lucknow,Bakery,Butter Croissant,7,156.02,0.05,1037.53,5495,9.27,4.4,Debit Card,Website,8.0,No,Gift order
+ORD-00309,2025-03-19,CUS-0214,Loyal,South,Chennai,Desserts,Fudge Brownie,2,152.21,0.2,243.54,2527,5.55,4.6,Debit Card,Website,6.0,No,   
+ORD-00310,2025-10-14,CUS-0101,Business,North,Chandigarh,Desserts,Lemon Tart,1,202.95,0.15,172.51,7357,2.72,5.0,UPI,Website,9.0,No,On-time delivery
+ORD-00311,2025-12-07,CUS-0180,Loyal,South,Hyderabad,Beverages,Fresh Lime Soda,6,118.64,0.15,605.06,4982,2.46,3.6,Debit Card,Store,6.0,No,   
+ORD-00312,2025-03-03,CUS-0086,Returning,West,Pune,Desserts,Lemon Tart,6,210.15,0.0,1260.9,2391,1.39,3.3,Net Banking,Marketplace,7.0,No,Repeat customer
+ORD-00313,2025-09-05,CUS-0324,Returning,East,Ranchi,Beverages,Fresh Lime Soda,3,107.56,0.0,322.68,1202,9.67,4.3,Credit Card,Mobile App,3.0,No,Gift order
+ORD-00314,2025-07-14,CUS-0084,New,South,Bengaluru,Pantry,Arabica Coffee Beans,8,485.61,0.1,3496.39,13141,4.2,2.4,Cash,Marketplace,5.0,No,Call before delivery
+ORD-00315,2025-09-29,CUS-0339,Business,East,Bhubaneswar,Desserts,Lemon Tart,5,200.9,0.1,904.05,14851,4.4,4.2,Debit Card,Marketplace,9.0,No,Gift order
+ORD-00316,2025-04-10,CUS-0063,New,North,Delhi,Desserts,Fudge Brownie,3,143.55,0.1,387.59,13637,3.03,4.2,Cash,Store,1.0,No,   
+ORD-00317,2025-08-20,CUS-0172,New,West,Nashik,Beverages,Hot Chocolate,8,167.63,0.05,1273.99,9659,7.4,4.1,UPI,Mobile App,3.0,No,Gift order
+ORD-00318,2025-01-31,CUS-0359,Loyal,West,Pune,Beverages,Cold Coffee,8,188.12,0.0,1504.96,472,8.33,4.8,Cash,Marketplace,5.0,Yes,   
+ORD-00319,2025-05-18,CUS-0011,Returning,South,Kochi,Beverages,Hot Chocolate,8,169.53,0.2,1084.99,8640,7.9,3.8,Net Banking,Marketplace,1.0,No,   
+ORD-00320,2025-03-17,CUS-0273,Loyal,East,Kolkata,Beverages,Masala Chai,7,66.72,0.0,467.04,17358,3.77,5.0,UPI,Store,6.0,No,No special request
+ORD-00321,2025-12-31,CUS-0416,Returning,West,Nashik,Pantry,Almond Butter,5,426.2,0.0,2131.0,14821,5.73,3.8,Credit Card,Mobile App,8.0,No,On-time delivery
+ORD-00322,2025-02-16,CUS-0388,Business,South,Bengaluru,Desserts,Lemon Tart,5,203.23,0.2,812.92,9598,9.3,3.5,Debit Card,Mobile App,6.0,No,No special request
+ORD-00323,2025-03-10,CUS-0256,New,North,Jaipur,Desserts,Lemon Tart,7,228.15,0.2,1277.64,13624,7.86,4.4,Debit Card,Store,5.0,No,   
+ORD-00324,2025-06-04,CUS-0118,New,West,Surat,Desserts,Lemon Tart,6,194.21,0.0,1165.26,15032,5.66,5.0,Credit Card,Store,6.0,No,On-time delivery
+ORD-00325,2025-04-29,CUS-0161,New,West,Mumbai,Beverages,Masala Chai,6,75.47,0.0,452.82,1872,1.15,3.8,Credit Card,Mobile App,9.0,No,   
+ORD-00326,2025-10-30,CUS-0077,Business,South,Chennai,Pantry,Wildflower Honey,8,326.59,0.15,2220.81,6024,2.14,3.8,UPI,Website,4.0,No,No special request
+ORD-00327,2025-02-27,CUS-0376,Loyal,North,Lucknow,Desserts,Fudge Brownie,5,148.48,0.15,631.04,3202,5.16,4.7,Credit Card,Marketplace,7.0,No,Call before delivery
+ORD-00328,2025-02-23,CUS-0270,Returning,East,Kolkata,Bakery,Butter Croissant,8,147.74,0.05,1122.82,14336,2.66,3.2,Net Banking,Website,6.0,No,   
+ORD-00329,2025-11-29,CUS-0203,Business,East,Bhubaneswar,Beverages,Hot Chocolate,7,172.81,0.1,1088.7,17842,5.47,3.5,UPI,Store,6.0,No,On-time delivery
+ORD-00330,2025-10-12,CUS-0062,Returning,East,Ranchi,Pantry,Wildflower Honey,3,344.96,0.0,1034.88,11038,6.81,4.7,Credit Card,Store,5.0,No,   
+ORD-00331,2025-03-02,CUS-0104,Returning,South,Chennai,Pantry,Arabica Coffee Beans,7,518.93,0.15,3087.63,6277,4.4,4.6,Net Banking,Store,4.0,No,   
+ORD-00332,2025-02-26,CUS-0290,Business,East,Bhubaneswar,Pantry,Granola Pack,3,226.44,0.15,577.42,11570,7.0,3.3,Net Banking,Store,1.0,No,Gift order
+ORD-00333,2025-09-12,CUS-0169,Business,North,Chandigarh,Desserts,Cheesecake Slice,5,230.9,0.0,1154.5,11996,7.24,5.0,Net Banking,Mobile App,9.0,No,On-time delivery
+ORD-00334,2025-07-31,CUS-0184,Business,East,Bhubaneswar,Pantry,Almond Butter,1,361.93,0.0,361.93,7159,1.95,4.3,Debit Card,Marketplace,4.0,No,Gift order
+ORD-00335,2025-03-01,CUS-0350,Business,West,Surat,Bakery,Sourdough Loaf,7,263.35,0.0,1843.45,2436,7.58,3.0,Cash,Store,7.0,No,Repeat customer
+ORD-00336,2025-12-17,CUS-0400,Business,West,Nashik,Desserts,Cheesecake Slice,6,250.99,0.05,1430.64,12493,2.41,4.1,UPI,Marketplace,1.0,No,Gift order
+ORD-00337,2025-02-26,CUS-0199,Loyal,South,Hyderabad,Bakery,Sourdough Loaf,7,265.07,0.05,1762.72,15138,5.69,4.1,Credit Card,Website,8.0,No,Gift order
+ORD-00338,2025-06-18,CUS-0124,Business,West,Mumbai,Bakery,Blueberry Muffin,2,121.61,0.1,218.9,470,8.63,5.0,Debit Card,Store,9.0,No,   
+ORD-00339,2025-09-19,CUS-0120,Business,North,Delhi,Beverages,Masala Chai,2,76.84,0.0,153.68,13084,3.63,4.0,Cash,Marketplace,9.0,No,   
+ORD-00340,2025-01-08,CUS-0212,Business,East,Ranchi,Pantry,Almond Butter,6,382.44,0.0,2294.64,2162,6.43,3.8,Net Banking,Mobile App,6.0,No,On-time delivery
+ORD-00341,2025-12-31,CUS-0189,Business,North,Chandigarh,Bakery,Sourdough Loaf,7,270.51,0.05,1798.89,14165,7.89,3.4,Net Banking,Mobile App,8.0,No,   
+ORD-00342,2025-11-16,CUS-0315,Returning,West,Pune,Beverages,Masala Chai,2,76.01,0.1,136.82,2291,3.49,5.0,Cash,Mobile App,2.0,No,   
+ORD-00343,2025-06-23,CUS-0242,Business,West,Mumbai,Beverages,Cold Coffee,6,190.33,0.15,970.68,14605,9.8,4.1,Credit Card,Mobile App,8.0,No,   
+ORD-00344,2025-04-14,CUS-0344,Business,West,Surat,Pantry,Granola Pack,5,258.16,0.15,1097.18,17300,9.77,4.2,Cash,Mobile App,6.0,No,On-time delivery
+ORD-00345,2025-02-11,CUS-0112,Loyal,North,Lucknow,Desserts,Cheesecake Slice,8,248.97,0.05,1892.17,3991,3.66,3.6,Debit Card,Mobile App,9.0,No,No special request
+ORD-00346,2025-12-23,CUS-0395,Returning,South,Hyderabad,Beverages,Cold Coffee,6,188.5,0.0,1131.0,1638,1.81,4.2,Cash,Website,9.0,No,On-time delivery
+ORD-00347,2025-03-17,CUS-0212,Loyal,South,Bengaluru,Pantry,Almond Butter,1,394.91,0.0,394.91,7732,3.24,5.0,Net Banking,Marketplace,2.0,No,Gift order
+ORD-00348,2025-11-19,CUS-0316,Business,East,Kolkata,Pantry,Wildflower Honey,2,318.16,0.0,636.32,15478,2.48,4.5,UPI,Mobile App,6.0,Yes,   
+ORD-00349,2025-06-20,CUS-0406,Loyal,South,Hyderabad,Pantry,Granola Pack,6,226.72,0.2,1088.26,2047,3.4,3.6,UPI,Marketplace,3.0,No,On-time delivery
+ORD-00350,2025-11-10,CUS-0217,Business,East,Kolkata,Beverages,Hot Chocolate,2,163.48,0.15,277.92,7541,9.79,4.8,Credit Card,Mobile App,8.0,No,Gift order
+ORD-00351,2025-06-09,CUS-0010,Returning,South,Bengaluru,Pantry,Almond Butter,4,366.71,0.05,1393.5,11527,8.61,4.6,Debit Card,Marketplace,2.0,Yes,Call before delivery
+ORD-00352,2025-04-07,CUS-0003,Business,South,Hyderabad,Desserts,Lemon Tart,6,204.7,0.05,1166.79,11920,2.53,4.1,Net Banking,Store,5.0,No,No special request
+ORD-00353,2025-04-26,CUS-0139,New,East,,Pantry,Almond Butter,1,422.32,0.1,380.09,7901,1.15,3.7,Debit Card,Store,8.0,No,On-time delivery
+ORD-00354,2025-03-17,CUS-0187,Returning,South,Hyderabad,Beverages,Fresh Lime Soda,2,111.8,0.2,178.88,8587,5.28,5.0,Debit Card,Mobile App,5.0,No,Call before delivery
+ORD-00355,2025-02-04,CUS-0056,Loyal,South,,Desserts,Lemon Tart,3,214.41,0.0,643.23,16745,8.0,3.5,Net Banking,Store,7.0,No,   
+ORD-00356,2025-12-28,CUS-0044,Business,North,Chandigarh,Pantry,Granola Pack,5,241.74,0.05,1148.27,4050,6.1,4.8,Cash,Mobile App,4.0,No,No special request
+ORD-00357,2025-02-24,CUS-0038,Business,South,Chennai,Bakery,Butter Croissant,1,151.21,0.2,120.97,2564,9.04,3.7,Debit Card,Mobile App,6.0,No,   
+ORD-00358,2025-10-01,CUS-0006,New,North,Chandigarh,Pantry,Arabica Coffee Beans,8,508.82,0.0,4070.56,16841,8.2,5.0,UPI,Store,8.0,No,Call before delivery
+ORD-00359,2025-01-08,CUS-0199,Returning,West,Surat,Desserts,Cheesecake Slice,8,232.13,0.1,1671.34,14010,2.63,4.5,Debit Card,Marketplace,7.0,No,   
+ORD-00360,2025-12-15,CUS-0283,Business,West,Nashik,Beverages,Masala Chai,1,72.85,0.2,58.28,233,3.14,4.1,UPI,Website,5.0,No,Gift order
+ORD-00361,2025-12-08,CUS-0227,Business,East,Patna,Desserts,Fudge Brownie,1,149.21,0.0,149.21,4443,2.35,3.7,Cash,Mobile App,7.0,No,Call before delivery
+ORD-00362,2025-10-20,CUS-0007,Returning,East,Patna,Desserts,Tiramisu Cup,8,240.54,0.1,1731.89,7685,6.51,3.0,Debit Card,Marketplace,1.0,No,Gift order
+ORD-00363,2025-12-16,CUS-0175,Business,South,Kochi,Desserts,Fudge Brownie,6,162.03,0.1,874.96,1827,1.34,4.2,Cash,Marketplace,5.0,No,Call before delivery
+ORD-00364,2025-05-12,CUS-0327,Loyal,South,Hyderabad,Desserts,Cheesecake Slice,2,237.12,0.0,474.24,6214,6.74,4.3,UPI,Marketplace,6.0,No,No special request
+ORD-00365,2025-10-02,CUS-0097,Returning,West,Mumbai,Beverages,Cold Coffee,8,177.57,0.1,1278.5,1957,3.93,3.5,Credit Card,Marketplace,5.0,Yes,   
+ORD-00366,2025-02-12,CUS-0326,Business,East,Patna,Pantry,Almond Butter,6,382.48,0.0,2294.88,14017,6.42,4.3,Cash,Website,2.0,No,No special request
+ORD-00367,2025-03-11,CUS-0194,Returning,North,Delhi,Desserts,Fudge Brownie,3,138.16,0.0,414.48,14561,9.78,2.7,Cash,Marketplace,7.0,No,Gift order
+ORD-00368,2025-07-18,CUS-0305,Returning,North,Jaipur,Pantry,Wildflower Honey,2,294.84,0.0,589.68,6723,4.04,3.6,Credit Card,Marketplace,6.0,No,   
+ORD-00369,2025-03-04,CUS-0363,Returning,North,Jaipur,Desserts,Lemon Tart,3,225.08,0.0,675.24,8042,8.26,2.2,Cash,Website,7.0,Yes,   
+ORD-00370,2025-03-27,CUS-0170,Loyal,South,Hyderabad,Pantry,Arabica Coffee Beans,6,571.33,0.0,3427.98,5128,7.97,2.3,Credit Card,Marketplace,1.0,No,No special request
+ORD-00371,2025-12-28,CUS-0041,Loyal,South,Hyderabad,Pantry,Wildflower Honey,8,338.59,0.0,2708.72,6993,7.51,4.3,UPI,Marketplace,1.0,Yes,Repeat customer
+ORD-00372,2025-11-06,CUS-0309,Business,North,Lucknow,Desserts,Tiramisu Cup,4,244.99,0.0,979.96,5325,1.67,3.6,Net Banking,Marketplace,7.0,No,Call before delivery
+ORD-00373,2025-04-13,CUS-0121,Loyal,North,Delhi,Beverages,Fresh Lime Soda,7,111.85,0.15,665.51,3582,8.12,4.2,Debit Card,Mobile App,5.0,No,   
+ORD-00374,2025-07-11,CUS-0031,Business,East,Kolkata,Bakery,Butter Croissant,1,141.97,0.0,141.97,13105,6.35,4.5,Cash,Mobile App,7.0,No,No special request
+ORD-00375,2025-11-02,CUS-0183,New,South,Bengaluru,Desserts,Lemon Tart,6,201.89,0.1,1090.21,685,5.6,3.8,Credit Card,Mobile App,4.0,No,   
+ORD-00376,2025-12-29,CUS-0014,Loyal,East,Kolkata,Bakery,Sourdough Loaf,5,307.25,0.2,1229.0,11548,1.63,3.8,Credit Card,Marketplace,7.0,No,Repeat customer
+ORD-00377,2025-01-10,CUS-0221,New,East,Kolkata,Bakery,Chocolate Cake,4,612.16,0.15,2081.34,10651,4.92,4.8,Debit Card,Mobile App,1.0,No,On-time delivery
+ORD-00378,2025-08-18,CUS-0290,Loyal,North,Delhi,Desserts,Fudge Brownie,6,163.98,0.0,983.88,13474,6.17,5.0,Credit Card,Website,5.0,No,Gift order
+ORD-00379,2025-05-16,CUS-0177,Loyal,South,Chennai,Bakery,Butter Croissant,8,145.06,0.1,1044.43,7711,8.78,4.3,Debit Card,Store,9.0,No,   
+ORD-00380,2025-12-01,CUS-0163,Business,South,Kochi,Pantry,Almond Butter,7,384.93,0.0,2694.51,16986,9.01,4.1,UPI,Mobile App,6.0,Yes,Call before delivery
+ORD-00381,2025-01-24,CUS-0363,Loyal,West,Surat,Pantry,Arabica Coffee Beans,4,505.9,0.15,1720.06,12791,1.54,5.0,Cash,Mobile App,4.0,No,Call before delivery
+ORD-00382,2025-10-11,CUS-0238,New,North,Jaipur,Desserts,Tiramisu Cup,6,286.93,0.05,1635.5,4184,8.68,3.9,Credit Card,Website,8.0,No,Repeat customer
+ORD-00383,2025-11-28,CUS-0298,Returning,West,Nashik,Pantry,Wildflower Honey,1,305.94,0.0,305.94,8847,1.21,3.5,Net Banking,Marketplace,3.0,No,Gift order
+ORD-00384,2025-09-04,CUS-0270,New,North,Jaipur,Pantry,Arabica Coffee Beans,7,564.61,0.2,3161.82,7402,7.32,2.8,Net Banking,Store,8.0,No,   
+ORD-00385,2025-01-15,CUS-0089,Loyal,East,Patna,Bakery,Chocolate Cake,3,697.01,0.0,2091.03,5342,2.54,4.2,Net Banking,Website,7.0,No,Repeat customer
+ORD-00386,2025-02-01,CUS-0230,Returning,East,Patna,Desserts,Tiramisu Cup,3,285.2,0.0,855.6,16233,2.24,4.8,Credit Card,Website,6.0,No,On-time delivery
+ORD-00387,2025-05-10,CUS-0157,Loyal,North,Lucknow,Pantry,Granola Pack,5,255.91,0.1,1151.6,17566,1.22,4.7,Cash,Website,9.0,No,Repeat customer
+ORD-00388,2025-05-12,CUS-0124,Loyal,East,Patna,Desserts,Tiramisu Cup,3,282.03,0.2,676.87,10891,7.01,3.0,UPI,Website,7.0,No,On-time delivery
+ORD-00389,2025-01-24,CUS-0234,Returning,East,Patna,Pantry,Wildflower Honey,7,338.86,0.15,2016.22,12368,9.45,3.3,Cash,Store,8.0,No,Gift order
+ORD-00390,2025-05-31,CUS-0154,Loyal,South,Bengaluru,Desserts,Lemon Tart,5,222.84,0.0,1114.2,15874,5.62,4.1,Cash,Store,9.0,No,Repeat customer
+ORD-00391,2025-09-05,CUS-0360,New,West,Nashik,Desserts,Fudge Brownie,1,161.57,0.05,153.49,4305,7.7,4.5,Credit Card,Store,2.0,No,   
+ORD-00392,2025-05-26,CUS-0215,New,East,Kolkata,Bakery,Blueberry Muffin,7,119.62,0.15,711.74,12516,2.01,4.0,Net Banking,Mobile App,7.0,No,Repeat customer
+ORD-00393,2025-05-29,CUS-0052,New,North,Delhi,Bakery,Blueberry Muffin,6,117.65,0.2,564.72,6436,7.14,4.6,Net Banking,Mobile App,7.0,No,Repeat customer
+ORD-00394,2025-07-23,CUS-0275,Business,West,Mumbai,Beverages,Masala Chai,1,71.41,0.15,60.7,14568,2.15,4.1,Cash,Store,,No,Repeat customer
+ORD-00395,2025-12-22,CUS-0401,Business,East,Ranchi,Bakery,Chocolate Cake,8,690.04,0.0,5520.32,2372,2.9,4.3,Credit Card,Website,3.0,No,Call before delivery
+ORD-00396,2025-11-12,CUS-0074,New,East,Patna,Desserts,Tiramisu Cup,5,278.22,0.05,1321.55,16527,2.67,4.9,Cash,Store,3.0,No,   
+ORD-00397,2025-12-27,CUS-0271,Returning,West,Surat,Beverages,Fresh Lime Soda,3,118.5,0.15,302.18,8973,3.1,4.1,UPI,Website,8.0,No,Repeat customer
+ORD-00398,2025-04-24,CUS-0403,Business,South,Bengaluru,Desserts,Lemon Tart,4,213.05,0.0,852.2,7426,2.65,4.2,Credit Card,Store,9.0,No,Call before delivery
+ORD-00399,2025-10-16,CUS-0036,Returning,North,Jaipur,Desserts,Fudge Brownie,6,152.2,0.0,913.2,1302,4.38,5.0,Credit Card,Marketplace,3.0,No,Call before delivery
+ORD-00400,2025-07-14,CUS-0215,Loyal,West,Surat,Bakery,Sourdough Loaf,6,292.13,0.0,1752.78,6200,8.94,4.3,Cash,Website,4.0,No,   
+ORD-00401,2025-06-22,CUS-0260,Loyal,North,Jaipur,Bakery,Chocolate Cake,2,626.09,0.0,1252.18,10230,3.19,3.4,Net Banking,Website,6.0,No,   
+ORD-00402,2025-03-19,CUS-0028,Returning,North,Chandigarh,Beverages,Cold Coffee,2,193.03,0.05,366.76,155,4.17,4.5,Net Banking,Marketplace,9.0,No,No special request
+ORD-00403,2025-12-19,CUS-0012,Returning,North,Jaipur,Desserts,Fudge Brownie,3,161.28,0.15,411.26,15023,6.93,4.3,UPI,Store,4.0,No,Gift order
+ORD-00404,2025-08-01,CUS-0156,Returning,South,Bengaluru,Desserts,Tiramisu Cup,2,282.87,0.2,452.59,11554,7.91,4.8,Cash,Website,5.0,No,   
+ORD-00405,2025-10-08,CUS-0336,New,West,Mumbai,Beverages,Hot Chocolate,5,153.33,0.2,613.32,17165,2.37,4.3,Debit Card,Website,4.0,No,No special request
+ORD-00406,2025-06-03,CUS-0083,Business,West,Surat,Bakery,Sourdough Loaf,6,290.25,0.15,1480.27,14243,2.97,3.5,Net Banking,Mobile App,9.0,No,   
+ORD-00407,2025-01-21,CUS-0193,New,West,Nashik,Desserts,Lemon Tart,2,212.6,0.15,361.42,1309,9.48,4.4,Net Banking,Mobile App,1.0,No,Gift order
+ORD-00408,2025-09-07,CUS-0036,Business,East,Kolkata,Desserts,Lemon Tart,8,211.11,0.1,1519.99,6856,2.17,4.1,Net Banking,Mobile App,3.0,No,   
+ORD-00409,2025-01-13,CUS-0297,Returning,North,Chandigarh,Desserts,Cheesecake Slice,5,244.1,0.0,1220.5,9257,2.89,4.1,Net Banking,Website,6.0,No,Repeat customer
+ORD-00410,2025-11-14,CUS-0236,New,North,Lucknow,Desserts,Cheesecake Slice,2,262.53,0.2,420.05,6748,9.26,3.2,Cash,Marketplace,7.0,No,Call before delivery
+ORD-00411,2025-05-01,CUS-0191,Business,West,Surat,Beverages,Cold Coffee,7,181.46,0.2,1016.18,16483,2.18,3.2,Net Banking,Mobile App,8.0,Yes,No special request
+ORD-00412,2025-02-06,CUS-0295,New,West,Nashik,Pantry,Almond Butter,2,429.4,0.15,729.98,6002,1.25,3.6,Net Banking,Store,5.0,No,   
+ORD-00413,2025-11-07,CUS-0305,Returning,North,Chandigarh,Beverages,Fresh Lime Soda,3,108.9,0.1,294.03,14709,6.69,3.4,Cash,Mobile App,3.0,No,   
+ORD-00414,2025-09-23,CUS-0300,Business,West,Surat,Desserts,Cheesecake Slice,3,242.46,0.1,654.64,14523,9.26,2.4,Cash,Store,3.0,No,   
+ORD-00415,2025-10-28,CUS-0057,Returning,West,Nashik,Bakery,Sourdough Loaf,8,272.87,0.15,1855.52,4949,8.7,3.8,Cash,Mobile App,5.0,No,   
+ORD-00416,2025-01-26,CUS-0162,New,North,Chandigarh,Pantry,Wildflower Honey,5,356.48,0.15,1515.04,15650,1.8,5.0,UPI,Mobile App,3.0,No,Repeat customer
+ORD-00417,2025-06-07,CUS-0259,Returning,South,Kochi,Beverages,Cold Coffee,4,172.29,0.2,551.33,5328,5.14,3.9,Credit Card,Marketplace,8.0,No,Gift order
+ORD-00418,2025-02-16,CUS-0297,New,West,Nashik,Bakery,Chocolate Cake,4,616.63,0.2,1973.22,6397,5.76,4.6,Debit Card,Website,2.0,No,On-time delivery
+ORD-00419,2025-11-28,CUS-0127,New,North,Chandigarh,Beverages,Cold Coffee,8,173.48,0.15,1179.66,16178,2.28,2.9,Debit Card,Website,1.0,No,   
+ORD-00420,2025-08-25,CUS-0214,Loyal,North,Jaipur,Desserts,Lemon Tart,7,207.22,0.05,1378.01,6236,7.46,4.6,Cash,Marketplace,4.0,No,Gift order
+ORD-00421,2025-05-11,CUS-0191,Loyal,South,Chennai,Beverages,Hot Chocolate,4,147.45,0.2,471.84,7513,8.76,3.6,Debit Card,Mobile App,5.0,No,No special request
+ORD-00422,2025-11-01,CUS-0110,Business,South,Hyderabad,Beverages,Hot Chocolate,4,164.34,0.15,558.76,5076,6.73,3.9,Net Banking,Store,1.0,No,On-time delivery
+ORD-00423,2025-03-21,CUS-0084,New,East,Kolkata,Desserts,Cheesecake Slice,5,238.89,0.05,1134.73,8724,7.89,4.1,Cash,Marketplace,4.0,No,   
+ORD-00424,2025-06-24,CUS-0220,Business,North,Delhi,Pantry,Arabica Coffee Beans,4,520.95,0.15,1771.23,7595,8.67,5.0,Credit Card,Store,5.0,No,Call before delivery
+ORD-00425,2025-03-09,CUS-0259,,East,Ranchi,Pantry,Almond Butter,7,370.71,0.05,2465.22,5749,4.99,4.4,Cash,Mobile App,2.0,No,Repeat customer
+ORD-00426,2025-08-27,CUS-0254,Loyal,South,Bengaluru,Pantry,Almond Butter,6,411.35,0.0,2468.1,3595,8.88,3.8,Credit Card,Mobile App,8.0,No,Repeat customer
+ORD-00427,2025-09-11,CUS-0195,,North,Lucknow,Pantry,Arabica Coffee Beans,6,487.79,0.05,2780.4,8111,4.87,4.3,UPI,Marketplace,7.0,Yes,No special request
+ORD-00428,2025-04-12,CUS-0031,Returning,West,Mumbai,Beverages,Fresh Lime Soda,6,102.3,0.0,613.8,2187,6.46,3.5,UPI,Website,1.0,No,   
+ORD-00429,2025-02-27,CUS-0398,Returning,South,Bengaluru,Pantry,Granola Pack,6,268.32,0.05,1529.42,14346,1.9,4.7,Debit Card,Mobile App,5.0,No,Repeat customer
+ORD-00430,2025-03-22,CUS-0389,Returning,East,Patna,Pantry,Granola Pack,5,241.81,0.15,1027.69,3775,9.69,2.9,Cash,Store,8.0,No,Gift order
+ORD-00431,2025-11-06,CUS-0310,Returning,West,Pune,Desserts,Cheesecake Slice,2,267.71,0.2,428.34,8625,1.2,4.3,Net Banking,Mobile App,9.0,No,Repeat customer
+ORD-00432,2025-08-11,CUS-0138,New,South,Bengaluru,Pantry,Almond Butter,2,416.52,0.15,708.08,17437,9.2,3.9,UPI,Mobile App,4.0,No,No special request
+ORD-00433,2025-04-28,CUS-0284,Returning,South,Kochi,Bakery,Chocolate Cake,8,684.9,0.2,4383.36,7328,1.12,3.2,Credit Card,Marketplace,2.0,No,On-time delivery
+ORD-00434,2025-03-14,CUS-0418,Business,North,Delhi,Desserts,Lemon Tart,7,232.02,0.05,1542.93,3066,1.81,3.3,UPI,Marketplace,5.0,No,Gift order
+ORD-00435,2025-01-31,CUS-0130,Business,East,Kolkata,Bakery,Blueberry Muffin,6,124.99,0.0,749.94,10292,9.57,3.8,Net Banking,Website,4.0,No,   
+ORD-00436,2025-01-22,CUS-0354,New,East,Bhubaneswar,Desserts,Lemon Tart,1,202.68,0.05,192.55,3971,6.87,3.9,UPI,Mobile App,5.0,No,On-time delivery
+ORD-00437,2025-01-26,CUS-0261,New,East,Kolkata,Beverages,Masala Chai,8,67.78,0.0,542.24,17862,2.12,3.5,Debit Card,Website,7.0,No,   
+ORD-00438,2025-03-29,CUS-0323,New,East,Kolkata,Desserts,Lemon Tart,5,197.43,0.15,839.08,11313,4.69,4.5,Debit Card,Website,6.0,No,Gift order
+ORD-00439,2025-03-27,CUS-0233,Returning,East,Bhubaneswar,Bakery,Sourdough Loaf,2,280.34,0.0,560.68,6469,8.32,4.3,Debit Card,Marketplace,7.0,No,Repeat customer
+ORD-00440,2025-08-17,CUS-0059,Business,East,Kolkata,Bakery,Butter Croissant,1,140.82,0.15,119.7,9115,8.78,4.1,Cash,Mobile App,7.0,No,Call before delivery
+ORD-00441,2025-06-29,CUS-0162,Loyal,North,Chandigarh,Beverages,Fresh Lime Soda,2,114.76,0.0,229.52,16080,4.57,2.5,Debit Card,Mobile App,1.0,No,No special request
+ORD-00442,2025-04-12,CUS-0298,Loyal,West,Nashik,Pantry,Almond Butter,8,398.54,0.15,2710.07,14416,8.46,3.9,UPI,Mobile App,1.0,No,   
+ORD-00443,2025-01-05,CUS-0177,New,North,Lucknow,Beverages,Hot Chocolate,1,173.48,0.05,164.81,13485,3.39,3.8,Debit Card,Mobile App,9.0,No,Repeat customer
+ORD-00444,2025-08-23,CUS-0238,Business,East,Kolkata,Pantry,Granola Pack,1,220.81,0.05,209.77,3178,2.49,4.3,Cash,Mobile App,3.0,No,No special request
+ORD-00445,2025-01-09,CUS-0155,Business,North,Lucknow,Bakery,Butter Croissant,1,142.95,0.15,121.51,17798,4.29,2.8,UPI,Marketplace,6.0,No,   
+ORD-00446,2025-11-08,CUS-0331,Business,South,Bengaluru,Pantry,Granola Pack,4,259.16,0.0,1036.64,13273,7.02,5.0,UPI,Store,8.0,No,Gift order
+ORD-00447,2025-04-23,CUS-0385,Returning,East,Bhubaneswar,Bakery,Blueberry Muffin,4,128.96,0.0,515.84,12359,9.04,3.8,Credit Card,Mobile App,2.0,No,Repeat customer
+ORD-00448,2025-01-15,CUS-0279,Loyal,South,Kochi,Desserts,Cheesecake Slice,5,226.66,0.2,906.64,591,3.06,4.6,Debit Card,Mobile App,4.0,No,Repeat customer
+ORD-00449,2025-03-21,CUS-0105,Loyal,South,Kochi,Bakery,Blueberry Muffin,5,123.65,0.0,618.25,14047,6.73,4.6,Debit Card,Mobile App,2.0,No,   
+ORD-00450,2025-04-03,CUS-0132,Business,South,Chennai,Beverages,Fresh Lime Soda,3,102.34,0.15,260.97,10421,9.65,4.2,Credit Card,Marketplace,5.0,No,   
+ORD-00451,2025-08-12,CUS-0079,Loyal,South,Chennai,Pantry,Almond Butter,7,431.88,0.1,2720.84,9679,4.54,4.2,Net Banking,Marketplace,4.0,No,On-time delivery
+ORD-00452,2025-01-05,CUS-0338,Business,West,Nashik,Desserts,Lemon Tart,1,211.52,0.2,169.22,6153,5.55,4.3,Debit Card,Store,6.0,No,On-time delivery
+ORD-00453,2025-03-14,CUS-0130,Business,South,Chennai,Pantry,Granola Pack,6,236.76,0.2,1136.45,14433,4.2,3.3,Cash,Mobile App,4.0,No,Call before delivery
+ORD-00454,2025-10-13,CUS-0306,Business,West,Nashik,Pantry,Almond Butter,4,434.34,0.2,1389.89,797,1.73,4.2,Cash,Store,8.0,Yes,No special request
+ORD-00455,2025-12-24,CUS-0388,Loyal,North,Jaipur,Pantry,Wildflower Honey,1,326.33,0.0,326.33,3491,6.48,4.8,Cash,Marketplace,4.0,No,Gift order
+ORD-00456,2025-03-22,CUS-0248,Returning,South,Chennai,Bakery,Butter Croissant,4,144.03,0.15,489.7,13633,1.82,4.4,Cash,Marketplace,4.0,No,   
+ORD-00457,2025-07-08,CUS-0155,New,North,Chandigarh,Pantry,Wildflower Honey,2,309.69,0.15,526.47,13237,3.3,5.0,Net Banking,Website,3.0,No,Call before delivery
+ORD-00458,2025-05-16,CUS-0100,New,East,Ranchi,Beverages,Hot Chocolate,8,172.06,0.15,1170.01,7262,4.78,3.6,Net Banking,Store,5.0,No,   
+ORD-00459,2025-06-12,CUS-0370,New,West,Surat,Desserts,Tiramisu Cup,4,252.7,0.1,909.72,14549,2.66,4.6,Cash,Store,6.0,Yes,On-time delivery
+ORD-00460,2025-04-20,CUS-0267,Business,South,Bengaluru,Desserts,Fudge Brownie,3,163.28,0.2,391.87,10830,4.52,4.5,Cash,Mobile App,6.0,No,On-time delivery
+ORD-00461,2025-02-20,CUS-0042,Loyal,East,Patna,Desserts,Tiramisu Cup,7,288.05,0.0,2016.35,2820,1.97,3.9,UPI,Website,9.0,No,   
+ORD-00462,2025-07-06,CUS-0048,Business,North,Jaipur,Bakery,Sourdough Loaf,6,298.98,0.0,1793.88,12712,5.75,3.3,UPI,Mobile App,8.0,No,On-time delivery
+ORD-00463,2025-05-22,CUS-0258,New,East,Ranchi,Pantry,Granola Pack,8,248.6,0.0,1988.8,3438,6.8,5.0,Cash,Mobile App,5.0,No,   
+ORD-00464,2025-06-15,CUS-0279,Business,South,Bengaluru,Desserts,Tiramisu Cup,5,285.68,0.05,1356.98,8445,4.8,2.7,Cash,Store,1.0,Yes,   
+ORD-00465,2025-05-25,CUS-0348,Loyal,East,Bhubaneswar,Pantry,Granola Pack,7,243.58,0.0,1705.06,8508,3.35,4.4,Net Banking,Store,4.0,No,   
+ORD-00466,2025-08-31,CUS-0171,Returning,East,Patna,Pantry,Wildflower Honey,8,309.65,0.2,1981.76,13060,4.31,4.0,UPI,Mobile App,2.0,No,No special request
+ORD-00467,2025-07-16,CUS-0390,Returning,North,Jaipur,Bakery,Sourdough Loaf,6,274.14,0.0,1644.84,2644,2.77,3.1,Debit Card,Store,7.0,No,Call before delivery
+ORD-00468,2025-02-23,CUS-0188,Business,South,Hyderabad,Bakery,Blueberry Muffin,2,111.03,0.0,222.06,988,5.25,3.4,Credit Card,Marketplace,6.0,No,   
+ORD-00469,2025-08-01,CUS-0098,New,South,Hyderabad,Beverages,Fresh Lime Soda,6,105.93,0.0,635.58,9057,1.73,3.1,Debit Card,Website,7.0,No,   
+ORD-00470,2025-05-03,CUS-0037,Business,West,Pune,Bakery,Butter Croissant,8,154.48,0.15,1050.46,3833,5.72,4.3,Debit Card,Store,5.0,No,Gift order
+ORD-00471,2025-01-06,CUS-0022,New,East,Ranchi,Bakery,Sourdough Loaf,5,288.74,0.0,1443.7,13297,4.83,5.0,Credit Card,Website,2.0,No,   
+ORD-00472,2025-06-11,CUS-0029,Returning,West,Nashik,Pantry,Wildflower Honey,7,337.62,0.1,2127.01,4749,2.66,4.2,Cash,Website,1.0,No,Gift order
+ORD-00473,2025-10-01,CUS-0386,New,South,Hyderabad,Desserts,Lemon Tart,7,219.49,0.05,1459.61,7439,2.53,5.0,Credit Card,Marketplace,9.0,No,No special request
+ORD-00474,2025-01-14,CUS-0340,Loyal,South,Kochi,Desserts,Tiramisu Cup,7,281.98,0.05,1875.17,8906,7.46,4.2,Net Banking,Store,3.0,No,Gift order
+ORD-00475,2025-02-11,CUS-0307,Business,East,Patna,Desserts,Tiramisu Cup,8,242.82,0.2,1554.05,15312,5.64,3.4,Net Banking,Website,7.0,No,Repeat customer
+ORD-00476,2025-03-15,CUS-0401,New,North,Chandigarh,Bakery,Blueberry Muffin,7,115.42,0.1,727.15,6568,8.67,4.2,Cash,Marketplace,7.0,No,On-time delivery
+ORD-00477,2025-07-29,CUS-0327,Business,East,Bhubaneswar,Bakery,Blueberry Muffin,7,122.64,0.1,772.63,10699,5.53,4.5,UPI,Website,4.0,No,Repeat customer
+ORD-00478,2025-12-09,CUS-0373,Returning,East,Patna,Pantry,Wildflower Honey,5,330.99,0.15,1406.71,8852,3.31,5.0,Debit Card,Website,4.0,No,No special request
+ORD-00479,2025-07-10,CUS-0313,Returning,North,Chandigarh,Beverages,Masala Chai,4,76.32,0.1,274.75,5433,8.1,3.6,UPI,Mobile App,4.0,No,Gift order
+ORD-00480,2025-06-14,CUS-0360,Loyal,West,Surat,Pantry,Almond Butter,6,428.29,0.0,2569.74,13084,5.42,3.8,UPI,Store,1.0,No,   
+ORD-00481,2025-10-14,CUS-0089,Loyal,South,Chennai,Pantry,Arabica Coffee Beans,8,485.51,0.15,3301.47,7048,7.27,4.3,Cash,Website,2.0,No,Gift order
+ORD-00482,2025-10-31,CUS-0357,Business,North,Jaipur,Desserts,Tiramisu Cup,8,241.86,0.05,1838.14,15726,7.11,3.5,Debit Card,Website,4.0,No,Call before delivery
+ORD-00483,2025-07-27,CUS-0249,Business,West,Nashik,Beverages,Hot Chocolate,8,155.28,0.15,1055.9,15802,5.2,4.0,Credit Card,Mobile App,9.0,No,No special request
+ORD-00484,2025-09-10,CUS-0419,Loyal,South,Hyderabad,Desserts,Fudge Brownie,5,146.04,0.05,693.69,8853,5.71,3.7,Debit Card,Mobile App,7.0,No,On-time delivery
+ORD-00485,2025-06-11,CUS-0278,Loyal,North,Chandigarh,Beverages,Masala Chai,7,70.55,0.05,469.16,2013,3.88,4.2,UPI,Mobile App,5.0,No,Repeat customer
+ORD-00486,2025-10-06,CUS-0050,Returning,South,Hyderabad,Beverages,Masala Chai,1,77.54,0.1,69.79,3418,6.66,4.4,Net Banking,Website,9.0,No,No special request
+ORD-00487,2025-07-12,CUS-0056,Loyal,West,Surat,Desserts,Cheesecake Slice,5,235.13,0.1,1058.09,6990,2.95,3.8,UPI,Mobile App,5.0,No,   
+ORD-00488,2025-09-26,CUS-0142,Business,North,Jaipur,Beverages,Masala Chai,8,70.35,0.0,562.8,11379,7.43,4.2,Net Banking,Website,1.0,No,   
+ORD-00489,2025-02-23,CUS-0168,Returning,West,Pune,Bakery,Blueberry Muffin,8,126.6,0.15,860.88,912,7.58,4.1,Credit Card,Marketplace,5.0,No,Call before delivery
+ORD-00490,2025-01-15,CUS-0213,Returning,North,Chandigarh,Bakery,Butter Croissant,6,149.13,0.0,894.78,9611,4.4,4.6,Cash,Store,9.0,No,   
+ORD-00491,2025-01-26,CUS-0089,New,West,Pune,Beverages,Cold Coffee,5,190.83,0.1,858.74,1389,4.52,5.0,Cash,Store,2.0,No,Gift order
+ORD-00492,2025-05-08,CUS-0390,Loyal,West,Nashik,Beverages,Cold Coffee,5,193.28,0.0,966.4,14685,9.5,4.3,Credit Card,Website,5.0,No,No special request
+ORD-00493,2025-11-12,CUS-0345,,North,Delhi,Bakery,Blueberry Muffin,7,124.71,0.15,742.02,14434,9.35,4.0,Credit Card,Website,8.0,No,   
+ORD-00494,2025-04-05,CUS-0033,Loyal,North,Chandigarh,Beverages,Fresh Lime Soda,3,106.48,0.2,255.55,6554,4.91,4.0,Net Banking,Store,2.0,No,Gift order
+ORD-00495,2025-02-03,CUS-0381,New,South,Hyderabad,Beverages,Fresh Lime Soda,1,111.97,0.0,111.97,13038,2.62,4.6,Net Banking,Marketplace,7.0,No,No special request
+ORD-00496,2025-07-25,CUS-0410,Returning,West,Pune,Desserts,Fudge Brownie,8,155.74,0.1,1121.33,12634,9.64,4.6,Credit Card,Marketplace,8.0,No,Call before delivery
+ORD-00497,2025-10-05,CUS-0179,Business,North,Jaipur,Bakery,Sourdough Loaf,2,294.88,0.05,560.27,4933,9.74,5.0,Net Banking,Store,2.0,No,   
+ORD-00498,2025-12-06,CUS-0379,Returning,West,Mumbai,Beverages,Fresh Lime Soda,4,109.76,0.15,373.18,12123,1.75,4.3,Debit Card,Marketplace,7.0,No,On-time delivery
+ORD-00499,2025-02-11,CUS-0358,Returning,South,Kochi,Beverages,Cold Coffee,2,173.58,0.0,347.16,2386,8.1,4.8,Net Banking,Website,2.0,No,On-time delivery
+ORD-00500,2025-09-09,CUS-0026,Returning,West,Surat,Desserts,Lemon Tart,5,228.29,0.2,913.16,2371,1.5,4.5,Debit Card,Mobile App,4.0,No,Call before delivery
+ORD-00501,2025-04-16,CUS-0265,Returning,West,Surat,Pantry,Arabica Coffee Beans,8,514.68,0.0,4117.44,1908,2.18,4.1,Net Banking,Mobile App,3.0,No,On-time delivery
+ORD-00502,2025-06-13,CUS-0153,Returning,North,Jaipur,Desserts,Lemon Tart,3,230.17,0.15,586.93,657,3.05,4.4,Net Banking,Marketplace,7.0,No,Gift order
+ORD-00503,2025-02-23,CUS-0239,Loyal,East,Ranchi,Bakery,Sourdough Loaf,2,312.68,0.1,562.82,12882,6.6,2.9,Credit Card,Website,6.0,No,Call before delivery
+ORD-00504,2025-11-11,CUS-0404,Business,West,Nashik,Desserts,Lemon Tart,4,222.72,0.05,846.34,16404,2.85,4.1,Credit Card,Mobile App,1.0,No,On-time delivery
+ORD-00505,2025-11-20,CUS-0131,Business,North,Chandigarh,Desserts,Fudge Brownie,1,138.78,0.15,117.96,4312,7.86,3.3,UPI,Store,8.0,No,No special request
+ORD-00506,2025-09-28,CUS-0051,Returning,South,Bengaluru,Desserts,Fudge Brownie,5,144.19,0.0,720.95,17130,8.7,5.0,Credit Card,Marketplace,8.0,No,   
+ORD-00507,2025-06-10,CUS-0086,Returning,North,Chandigarh,Bakery,Chocolate Cake,7,727.52,0.0,5092.64,15779,7.35,3.7,Cash,Store,8.0,No,   
+ORD-00508,2025-10-03,CUS-0001,Business,West,Nashik,Pantry,Almond Butter,3,400.55,0.15,1021.4,15443,7.59,3.9,Net Banking,Mobile App,8.0,No,On-time delivery
+ORD-00509,2025-02-13,CUS-0101,Loyal,South,Kochi,Beverages,Fresh Lime Soda,4,123.07,0.05,467.67,16122,4.48,,Cash,Website,9.0,No,Gift order
+ORD-00510,2025-11-28,CUS-0397,Business,South,Chennai,Bakery,Blueberry Muffin,7,127.04,0.2,711.42,12249,2.5,4.7,Net Banking,Website,1.0,No,On-time delivery
+ORD-00511,2025-01-20,CUS-0025,Business,South,Bengaluru,Beverages,Hot Chocolate,8,150.9,0.0,1207.2,17403,2.03,4.2,Net Banking,Mobile App,6.0,No,   
+ORD-00512,2025-08-07,CUS-0212,Business,South,Chennai,Desserts,Tiramisu Cup,1,253.96,0.05,241.26,15994,4.79,4.9,Net Banking,Website,9.0,No,Gift order
+ORD-00513,2025-03-11,CUS-0289,New,North,Chandigarh,Desserts,Fudge Brownie,6,160.76,0.0,964.56,12342,9.71,4.0,Net Banking,Store,1.0,No,Call before delivery
+ORD-00514,2025-02-08,CUS-0007,New,West,Mumbai,Pantry,Arabica Coffee Beans,3,529.32,0.1,1429.16,11028,8.95,3.2,UPI,Marketplace,7.0,No,   
+ORD-00515,2025-06-19,CUS-0117,Loyal,North,Chandigarh,Bakery,Butter Croissant,1,152.69,0.2,122.15,4402,8.37,4.5,Credit Card,Marketplace,9.0,No,Gift order
+ORD-00516,2025-05-07,CUS-0391,Returning,North,Jaipur,Pantry,Granola Pack,1,252.81,0.05,240.17,12543,5.33,4.4,Debit Card,Store,7.0,No,Call before delivery
+ORD-00517,2025-08-23,CUS-0293,Business,South,Hyderabad,Bakery,Sourdough Loaf,8,297.7,0.05,2262.52,6333,1.19,4.3,Cash,Marketplace,9.0,No,   
+ORD-00518,2025-11-23,CUS-0098,Loyal,North,Delhi,Bakery,Chocolate Cake,2,696.63,0.0,1393.26,2362,7.8,4.6,Credit Card,Store,3.0,No,   
+ORD-00519,2025-11-15,CUS-0087,Returning,North,Chandigarh,Beverages,Fresh Lime Soda,1,121.48,0.2,97.18,16978,3.93,2.8,Credit Card,Marketplace,1.0,No,Gift order
+ORD-00520,2025-01-31,CUS-0042,New,North,Lucknow,Pantry,Almond Butter,3,361.38,0.2,867.31,17742,6.66,4.6,Net Banking,Mobile App,5.0,No,Repeat customer
+ORD-00521,2025-01-01,CUS-0319,Business,East,Patna,Desserts,Fudge Brownie,7,149.71,0.05,995.57,8711,9.65,3.4,Debit Card,Website,5.0,No,Call before delivery
+ORD-00522,2025-03-13,CUS-0325,Business,North,Delhi,Pantry,Granola Pack,2,251.44,0.15,427.45,2593,4.76,4.4,Net Banking,Website,4.0,No,   
+ORD-00523,2025-10-30,CUS-0023,New,East,Ranchi,Beverages,Masala Chai,2,77.96,0.0,155.92,15560,9.26,2.8,Debit Card,Website,9.0,No,   
+ORD-00524,2025-03-15,CUS-0030,Returning,East,Patna,Beverages,Fresh Lime Soda,6,115.45,0.2,554.16,9419,3.94,3.7,UPI,Mobile App,6.0,No,   
+ORD-00525,2025-01-11,CUS-0418,Business,North,Jaipur,Beverages,Cold Coffee,4,188.85,0.0,755.4,1631,1.22,4.0,Net Banking,Website,3.0,No,   
+ORD-00526,2025-02-25,CUS-0241,Loyal,East,Kolkata,Pantry,Arabica Coffee Beans,1,507.23,0.2,405.78,11290,6.82,3.8,Credit Card,Store,5.0,No,No special request
+ORD-00527,2025-10-12,CUS-0068,Returning,North,Delhi,Pantry,Almond Butter,4,372.02,0.05,1413.68,16897,2.01,4.6,Debit Card,Website,4.0,No,On-time delivery
+ORD-00528,2025-09-10,CUS-0129,Business,North,Jaipur,Desserts,Cheesecake Slice,6,267.37,0.0,1604.22,298,2.92,3.8,UPI,Marketplace,8.0,No,No special request
+ORD-00529,2025-09-06,CUS-0283,Business,South,Kochi,Desserts,Lemon Tart,3,223.69,0.05,637.52,10701,5.57,3.9,Debit Card,Store,6.0,No,   
+ORD-00530,2025-02-13,CUS-0379,Business,South,Bengaluru,Pantry,Arabica Coffee Beans,2,514.86,0.2,823.78,5226,6.78,4.4,UPI,Marketplace,5.0,No,On-time delivery
+ORD-00531,2025-04-23,CUS-0373,Returning,West,Mumbai,Desserts,Lemon Tart,7,218.35,0.0,1528.45,15902,3.95,4.3,Credit Card,Website,4.0,Yes,Gift order
+ORD-00532,2025-12-17,CUS-0098,New,North,Jaipur,Beverages,Cold Coffee,6,170.28,0.05,970.6,4374,8.94,4.1,Cash,Marketplace,7.0,No,Call before delivery
+ORD-00533,2025-04-07,CUS-0257,New,North,Chandigarh,Beverages,Hot Chocolate,2,161.48,0.0,322.96,5530,2.17,4.6,Credit Card,Mobile App,8.0,No,Call before delivery
+ORD-00534,2025-05-28,CUS-0180,Business,East,Kolkata,Desserts,Fudge Brownie,3,166.08,0.1,448.42,7320,1.87,2.9,UPI,Website,2.0,No,Call before delivery
+ORD-00535,2025-09-23,CUS-0303,New,North,Delhi,Beverages,Cold Coffee,4,183.16,0.2,586.11,17889,2.68,4.6,Cash,Mobile App,5.0,No,Repeat customer
+ORD-00536,2025-07-29,CUS-0263,New,South,Bengaluru,Desserts,Cheesecake Slice,5,243.12,0.2,972.48,8641,6.71,3.2,Debit Card,Store,7.0,No,   
+ORD-00537,2025-01-24,CUS-0367,Business,North,Lucknow,Desserts,Cheesecake Slice,2,264.92,0.1,476.86,584,5.66,3.9,UPI,Marketplace,9.0,No,Call before delivery
+ORD-00538,2025-04-20,CUS-0096,Business,West,Mumbai,Beverages,Hot Chocolate,3,174.69,0.15,445.46,3227,6.41,3.8,Cash,Mobile App,8.0,No,On-time delivery
+ORD-00539,2025-08-26,CUS-0284,Returning,North,Lucknow,Desserts,Fudge Brownie,6,158.87,0.05,905.56,1327,3.19,4.2,Cash,Website,1.0,No,Gift order
+ORD-00540,2025-01-12,CUS-0159,Business,South,Chennai,Desserts,Tiramisu Cup,5,241.59,0.0,1207.95,129,7.46,4.1,Net Banking,Website,3.0,No,On-time delivery
+ORD-00541,2025-07-06,CUS-0077,Returning,South,Chennai,Bakery,Chocolate Cake,7,601.83,0.1,3791.53,15070,4.82,5.0,Credit Card,Marketplace,2.0,No,   
+ORD-00542,2025-10-31,CUS-0119,Returning,North,Lucknow,Pantry,Arabica Coffee Beans,3,580.66,0.0,1741.98,12331,7.52,3.9,Cash,Mobile App,1.0,No,Repeat customer
+ORD-00543,2025-06-25,CUS-0035,New,East,Ranchi,Desserts,Fudge Brownie,8,153.72,0.0,1229.76,5165,3.45,4.4,Cash,Website,2.0,No,   
+ORD-00544,2025-11-13,CUS-0384,Loyal,East,Bhubaneswar,Pantry,Arabica Coffee Beans,2,514.86,0.15,875.26,7224,8.88,3.4,Cash,Mobile App,6.0,No,On-time delivery
+ORD-00545,2025-01-26,CUS-0272,Business,East,Patna,Beverages,Hot Chocolate,6,155.85,0.2,748.08,10415,2.11,3.5,Debit Card,Website,2.0,No,Repeat customer
+ORD-00546,2025-02-09,CUS-0366,Loyal,North,Jaipur,Desserts,Tiramisu Cup,3,282.5,0.0,847.5,9896,4.37,3.8,Credit Card,Mobile App,7.0,No,On-time delivery
+ORD-00547,2025-04-01,CUS-0231,Returning,West,Pune,Beverages,Masala Chai,5,64.58,0.05,306.75,9377,7.81,2.7,Debit Card,Store,7.0,No,Repeat customer
+ORD-00548,2025-01-18,CUS-0242,Business,East,Patna,Bakery,Chocolate Cake,1,646.84,0.1,582.16,11503,4.0,3.0,Debit Card,Mobile App,4.0,No,No special request
+ORD-00549,2025-12-05,CUS-0065,Business,North,Delhi,Desserts,Fudge Brownie,4,143.69,0.2,459.81,3615,6.83,4.6,Cash,Store,7.0,No,Gift order
+ORD-00550,2025-04-26,CUS-0099,Business,North,Jaipur,Beverages,Masala Chai,8,69.42,0.2,444.29,905,6.96,4.0,Debit Card,Store,9.0,No,Repeat customer
+ORD-00551,2025-03-09,CUS-0395,Loyal,North,Delhi,Pantry,Almond Butter,4,384.51,0.2,1230.43,17233,9.55,4.6,Credit Card,Marketplace,1.0,No,Gift order
+ORD-00552,2025-07-04,CUS-0188,New,North,Lucknow,Desserts,Tiramisu Cup,6,241.41,0.0,1448.46,16104,3.27,3.8,Credit Card,Marketplace,6.0,No,   
+ORD-00553,2025-05-23,CUS-0219,New,East,Patna,Bakery,Butter Croissant,1,155.95,0.2,124.76,1108,6.06,2.7,UPI,Website,3.0,No,On-time delivery
+ORD-00554,2025-05-09,CUS-0061,New,East,Ranchi,Pantry,Granola Pack,7,237.64,0.05,1580.31,5050,6.06,4.5,Cash,Marketplace,8.0,No,Repeat customer
+ORD-00555,2025-11-15,CUS-0175,Returning,West,Surat,Beverages,Hot Chocolate,3,164.45,0.0,493.35,6786,5.01,3.2,Debit Card,Marketplace,5.0,No,   
+ORD-00556,2025-07-12,CUS-0110,Returning,West,Nashik,Pantry,Wildflower Honey,8,331.88,0.0,2655.04,6806,6.68,5.0,Credit Card,Mobile App,9.0,No,   
+ORD-00557,2025-11-27,CUS-0376,New,East,Ranchi,Bakery,Chocolate Cake,1,680.1,0.0,680.1,15233,9.14,3.7,Debit Card,Marketplace,7.0,No,Repeat customer
+ORD-00558,2025-09-06,CUS-0246,Loyal,South,Bengaluru,Bakery,Sourdough Loaf,5,311.64,0.15,1324.47,6557,8.43,4.3,Net Banking,Marketplace,9.0,No,   
+ORD-00559,2025-04-25,CUS-0324,Returning,South,Kochi,Pantry,Wildflower Honey,4,303.11,0.1,1091.2,7326,4.14,4.3,Cash,Mobile App,8.0,No,On-time delivery
+ORD-00560,2025-03-02,CUS-0318,New,North,Lucknow,Bakery,Sourdough Loaf,2,309.48,0.15,526.12,5427,7.69,2.8,Cash,Website,6.0,No,   
+ORD-00561,2025-12-10,CUS-0104,Business,South,Chennai,Beverages,Masala Chai,8,65.01,0.1,468.07,14705,9.39,3.9,UPI,Website,3.0,No,No special request
+ORD-00562,2025-11-24,CUS-0042,New,South,Kochi,Beverages,Hot Chocolate,5,149.77,0.0,748.85,4030,5.24,4.8,Net Banking,Mobile App,3.0,No,   
+ORD-00563,2025-09-05,CUS-0157,New,North,Delhi,Desserts,Cheesecake Slice,6,233.28,0.0,1399.68,15804,4.61,5.0,Credit Card,Mobile App,7.0,No,   
+ORD-00564,2025-12-18,CUS-0020,Returning,West,Nashik,Bakery,Chocolate Cake,6,598.32,0.15,3051.43,3350,6.2,4.2,Cash,Store,2.0,Yes,Gift order
+ORD-00565,2025-05-02,CUS-0366,Business,South,Kochi,Beverages,Hot Chocolate,6,155.26,0.05,884.98,13576,4.56,2.9,Net Banking,Marketplace,3.0,No,   
+ORD-00566,2025-12-06,CUS-0355,Returning,West,Pune,Bakery,Blueberry Muffin,8,123.31,0.0,986.48,3525,7.17,3.3,Credit Card,Website,9.0,No,Repeat customer
+ORD-00567,2025-06-29,CUS-0102,New,North,Chandigarh,Beverages,Masala Chai,1,78.12,0.2,62.5,9377,8.47,4.3,Cash,Store,4.0,No,No special request
+ORD-00568,2025-10-23,CUS-0342,Returning,West,Pune,Bakery,Sourdough Loaf,2,279.18,0.0,558.36,3193,8.5,4.4,,Website,2.0,No,Repeat customer
+ORD-00569,2025-02-02,CUS-0166,Loyal,North,Jaipur,Beverages,Fresh Lime Soda,3,114.1,0.15,290.95,2114,6.56,3.7,Debit Card,Mobile App,1.0,Yes,   
+ORD-00570,2025-04-04,CUS-0176,Returning,East,Bhubaneswar,Desserts,Tiramisu Cup,4,245.86,0.15,835.92,12425,8.69,3.6,Cash,Website,5.0,No,Repeat customer
+ORD-00571,2025-07-27,CUS-0154,Business,West,Nashik,Pantry,Almond Butter,5,428.53,0.1,1928.38,9165,1.16,3.7,Credit Card,Mobile App,8.0,No,Call before delivery
+ORD-00572,2025-01-28,CUS-0146,Returning,North,Delhi,Bakery,Blueberry Muffin,8,115.83,0.2,741.31,6531,5.37,4.5,Credit Card,Store,1.0,No,On-time delivery
+ORD-00573,2025-01-20,CUS-0389,Business,West,Pune,Desserts,Tiramisu Cup,6,285.08,0.1,1539.43,667,1.28,2.8,UPI,Website,6.0,No,   
+ORD-00574,2025-06-17,CUS-0159,Returning,East,Bhubaneswar,Bakery,Sourdough Loaf,6,271.33,0.05,1546.58,6624,4.36,4.8,UPI,Website,5.0,Yes,On-time delivery
+ORD-00575,2025-06-18,CUS-0348,Loyal,East,Patna,Beverages,Hot Chocolate,5,148.48,0.2,593.92,13103,9.33,4.3,Debit Card,Website,1.0,Yes,No special request
+ORD-00576,2025-02-02,CUS-0136,Loyal,West,Pune,Bakery,Butter Croissant,8,137.8,0.0,1102.4,9764,8.25,4.2,Debit Card,Marketplace,4.0,Yes,No special request
+ORD-00577,2025-11-01,CUS-0378,Business,South,Hyderabad,Desserts,Lemon Tart,2,227.47,0.0,454.94,3033,5.84,5.0,Net Banking,Website,7.0,No,Gift order
+ORD-00578,2025-08-14,CUS-0110,Loyal,West,Surat,Pantry,Almond Butter,1,394.3,0.15,335.15,1195,1.88,4.5,UPI,Marketplace,8.0,No,   
+ORD-00579,2025-07-20,CUS-0149,Business,East,Ranchi,Desserts,Fudge Brownie,1,160.85,0.1,144.76,9416,5.77,4.6,UPI,Store,9.0,No,Call before delivery
+ORD-00580,2025-10-04,CUS-0174,Business,South,Kochi,Beverages,Hot Chocolate,6,150.09,0.0,900.54,6114,1.32,4.1,Debit Card,Mobile App,7.0,No,Call before delivery
+ORD-00581,2025-10-23,CUS-0311,Loyal,North,Delhi,Bakery,Sourdough Loaf,1,279.44,0.1,251.5,1058,2.11,4.2,Credit Card,Store,8.0,No,Repeat customer
+ORD-00582,2025-10-11,CUS-0012,New,North,Delhi,Beverages,Fresh Lime Soda,6,106.21,0.0,637.26,8731,3.82,4.2,UPI,Website,1.0,No,Call before delivery
+ORD-00583,2025-01-19,CUS-0365,Business,South,Chennai,Desserts,Lemon Tart,6,222.5,0.0,1335.0,6856,6.01,3.4,Net Banking,Mobile App,4.0,No,Repeat customer
+ORD-00584,2025-12-31,CUS-0301,Business,South,Bengaluru,Pantry,Arabica Coffee Beans,1,490.98,0.1,441.88,13551,1.77,4.8,Cash,Store,9.0,No,Repeat customer
+ORD-00585,2025-03-28,CUS-0132,New,West,Pune,Beverages,Cold Coffee,7,,0.2,1081.19,15716,3.75,3.8,Credit Card,Store,5.0,No,No special request
+ORD-00586,2025-04-24,CUS-0413,New,South,Bengaluru,Pantry,Arabica Coffee Beans,4,579.94,0.05,2203.77,16497,6.71,4.4,Net Banking,Marketplace,3.0,No,Call before delivery
+ORD-00587,2025-09-05,CUS-0058,Returning,North,Chandigarh,Pantry,Arabica Coffee Beans,3,551.49,0.1,1489.02,10520,1.43,5.0,Debit Card,Store,2.0,No,Repeat customer
+ORD-00588,2025-08-06,CUS-0139,New,North,Chandigarh,Bakery,Butter Croissant,4,144.52,0.0,578.08,3973,5.91,4.1,UPI,Store,6.0,Yes,Gift order
+ORD-00589,2025-05-26,CUS-0173,Loyal,West,Nashik,Desserts,Lemon Tart,1,212.41,0.05,201.79,3455,9.53,3.9,UPI,Store,5.0,No,Gift order
+ORD-00590,2025-05-07,CUS-0019,Loyal,North,Lucknow,Desserts,Fudge Brownie,6,146.03,0.15,744.75,11370,7.56,4.0,Credit Card,Website,4.0,No,Repeat customer
+ORD-00591,2025-10-13,CUS-0185,Loyal,South,Bengaluru,Pantry,Almond Butter,6,385.64,0.0,2313.84,1026,3.53,2.7,Cash,Website,2.0,No,Repeat customer
+ORD-00592,2025-06-17,CUS-0115,Loyal,East,Kolkata,Beverages,Hot Chocolate,7,148.59,0.15,884.11,5158,2.62,3.4,UPI,Mobile App,1.0,No,Repeat customer
+ORD-00593,2025-02-21,CUS-0136,Business,West,Pune,Bakery,Butter Croissant,3,156.76,0.05,446.77,17027,7.6,3.8,Debit Card,Store,7.0,No,Gift order
+ORD-00594,2025-08-04,CUS-0111,Business,North,Chandigarh,Beverages,Hot Chocolate,2,171.72,0.0,343.44,12741,4.44,3.0,UPI,Marketplace,3.0,No,   
+ORD-00595,2025-06-06,CUS-0060,Business,West,Pune,Pantry,Arabica Coffee Beans,5,520.82,0.15,2213.49,15293,8.24,4.5,Net Banking,Marketplace,4.0,No,   
+ORD-00596,2025-11-24,CUS-0039,Loyal,North,Lucknow,Beverages,Fresh Lime Soda,1,123.11,0.15,104.64,9259,5.56,5.0,Cash,Marketplace,6.0,No,On-time delivery
+ORD-00597,2025-09-26,CUS-0352,Loyal,North,Lucknow,Beverages,Fresh Lime Soda,6,105.43,0.1,569.32,540,6.18,3.8,Debit Card,Mobile App,1.0,No,Repeat customer
+ORD-00598,2025-07-10,CUS-0353,Loyal,North,Delhi,Desserts,Tiramisu Cup,1,260.24,0.15,221.2,15381,9.45,3.8,Net Banking,Mobile App,4.0,No,   
+ORD-00599,2025-01-08,CUS-0418,Loyal,West,Mumbai,Desserts,Cheesecake Slice,4,259.74,0.05,987.01,3923,3.73,3.0,Cash,Marketplace,3.0,No,   
+ORD-00600,2025-12-23,CUS-0240,Returning,East,Ranchi,Beverages,Cold Coffee,1,179.26,0.0,179.26,14414,5.79,,Net Banking,Mobile App,3.0,No,On-time delivery
+ORD-00601,2025-02-24,CUS-0155,Returning,South,Chennai,Beverages,Hot Chocolate,6,175.64,0.0,1053.84,3332,1.24,3.7,Cash,Website,7.0,No,   
+ORD-00602,2025-10-04,CUS-0129,New,North,Delhi,Beverages,Masala Chai,1,67.16,0.0,67.16,8647,2.44,3.5,UPI,Mobile App,5.0,No,Repeat customer
+ORD-00603,2025-03-20,CUS-0069,Loyal,East,Patna,Bakery,Butter Croissant,2,133.15,0.0,266.3,11945,9.62,2.8,Credit Card,Store,1.0,No,Gift order
+ORD-00604,2025-03-06,CUS-0304,Returning,North,Jaipur,Bakery,Chocolate Cake,1,687.97,0.05,653.57,16230,1.68,4.6,Debit Card,Store,5.0,No,   
+ORD-00605,2025-10-23,CUS-0349,Returning,North,Delhi,Desserts,Cheesecake Slice,3,230.97,0.0,692.91,6212,8.85,4.8,Net Banking,Website,6.0,No,No special request
+ORD-00606,2025-06-17,CUS-0044,New,South,Hyderabad,Desserts,Cheesecake Slice,5,234.35,0.05,1113.16,4153,3.93,4.3,Net Banking,Store,2.0,No,Repeat customer
+ORD-00607,2025-07-01,CUS-0248,Returning,East,Bhubaneswar,Desserts,Cheesecake Slice,7,245.79,0.0,1720.53,3457,4.51,3.8,Credit Card,Website,5.0,Yes,   
+ORD-00608,2025-11-02,CUS-0182,Loyal,South,Bengaluru,Pantry,Arabica Coffee Beans,7,566.93,0.0,3968.51,14827,5.11,4.1,Cash,Marketplace,2.0,No,On-time delivery
+ORD-00609,2025-12-04,CUS-0237,Returning,East,Bhubaneswar,Pantry,Granola Pack,2,238.78,0.0,477.56,6238,3.34,4.9,Credit Card,Website,9.0,No,No special request
+ORD-00610,2025-04-04,CUS-0264,Loyal,South,Hyderabad,Bakery,Chocolate Cake,2,637.25,0.2,1019.6,17175,5.89,3.9,Cash,Store,3.0,No,   
+ORD-00611,2025-05-23,CUS-0371,New,South,Hyderabad,Pantry,Almond Butter,1,378.76,0.0,378.76,6227,4.11,4.1,Cash,Website,8.0,No,Gift order
+ORD-00612,2025-03-19,CUS-0079,Returning,East,Bhubaneswar,Bakery,Blueberry Muffin,8,116.1,0.15,789.48,2676,5.69,3.2,Debit Card,Mobile App,2.0,No,   
+ORD-00613,2025-03-28,CUS-0265,Returning,East,Kolkata,Pantry,Arabica Coffee Beans,1,481.0,0.0,481.0,13887,9.32,3.9,UPI,Store,9.0,No,On-time delivery
+ORD-00614,2025-01-13,CUS-0362,Loyal,East,Ranchi,Pantry,Wildflower Honey,6,343.23,0.0,2059.38,9640,8.16,3.6,Debit Card,Marketplace,8.0,No,Call before delivery
+ORD-00615,2025-12-02,CUS-0028,New,East,Bhubaneswar,Bakery,Chocolate Cake,3,613.49,0.2,1472.38,1335,5.28,3.1,UPI,Mobile App,1.0,No,On-time delivery
+ORD-00616,2025-07-10,CUS-0076,,East,Kolkata,Beverages,Fresh Lime Soda,7,106.3,0.15,632.49,10426,5.11,4.7,UPI,Website,5.0,No,   
+ORD-00617,2025-06-04,CUS-0208,Business,East,Kolkata,Beverages,Masala Chai,1,66.88,0.2,53.5,9503,7.45,4.4,UPI,Store,9.0,No,Call before delivery
+ORD-00618,2025-07-14,CUS-0183,New,West,Surat,Bakery,Butter Croissant,5,146.77,0.0,733.85,3034,2.45,4.1,Cash,Store,9.0,No,Repeat customer
+ORD-00619,2025-07-12,CUS-0060,Returning,East,Bhubaneswar,Desserts,Lemon Tart,7,213.41,0.0,1493.87,2392,6.26,3.7,Net Banking,Website,8.0,No,On-time delivery
+ORD-00620,2025-10-02,CUS-0105,Business,West,Mumbai,Bakery,Butter Croissant,5,155.84,0.0,779.2,8835,1.89,3.7,Cash,Marketplace,1.0,No,Call before delivery
+ORD-00621,2025-06-25,CUS-0287,Returning,North,Jaipur,Beverages,Cold Coffee,7,175.17,0.2,980.95,16280,5.91,4.3,Cash,Marketplace,3.0,No,Gift order
+ORD-00622,2025-05-30,CUS-0239,New,North,Delhi,Beverages,Cold Coffee,6,172.2,0.0,1033.2,8894,1.63,5.0,UPI,Mobile App,9.0,No,Gift order
+ORD-00623,2025-05-03,CUS-0276,Returning,North,Jaipur,Beverages,Hot Chocolate,8,171.18,0.0,1369.44,7637,4.97,4.9,Cash,Website,2.0,No,On-time delivery
+ORD-00624,2025-03-14,CUS-0280,Returning,South,Kochi,Pantry,Arabica Coffee Beans,5,550.94,0.05,2616.97,10814,9.09,3.8,Credit Card,Website,5.0,No,Call before delivery
+ORD-00625,2025-11-14,CUS-0399,New,North,Lucknow,Pantry,Almond Butter,3,404.77,0.2,971.45,11174,6.58,4.1,Credit Card,Marketplace,1.0,No,   
+ORD-00626,2025-11-19,CUS-0235,Business,East,Ranchi,Desserts,Tiramisu Cup,8,283.96,0.05,2158.1,10525,1.9,4.7,Credit Card,Marketplace,4.0,No,   
+ORD-00627,2025-12-12,CUS-0391,New,South,Bengaluru,Pantry,Arabica Coffee Beans,1,499.07,0.15,424.21,12834,6.89,3.7,UPI,Mobile App,9.0,No,No special request
+ORD-00628,2025-08-15,CUS-0378,Loyal,East,Ranchi,Bakery,Sourdough Loaf,4,265.98,0.2,851.14,17189,5.81,5.0,Credit Card,Mobile App,3.0,No,Gift order
+ORD-00629,2025-07-13,CUS-0244,Loyal,East,Kolkata,Bakery,Chocolate Cake,8,617.78,0.05,4695.13,9422,7.42,4.6,Debit Card,Website,4.0,No,Call before delivery
+ORD-00630,2025-09-07,CUS-0307,New,North,Jaipur,Desserts,Tiramisu Cup,2,255.36,0.0,510.72,17617,3.21,4.1,Net Banking,Website,1.0,No,On-time delivery
+ORD-00631,2025-02-05,CUS-0019,Returning,South,Bengaluru,Beverages,Cold Coffee,2,191.11,0.2,305.78,12663,1.85,4.0,Net Banking,Mobile App,5.0,No,Gift order
+ORD-00632,2025-06-14,CUS-0394,New,West,Nashik,Bakery,Chocolate Cake,7,622.13,0.05,4137.16,13571,7.55,4.0,Debit Card,Website,7.0,No,Repeat customer
+ORD-00633,2025-10-04,CUS-0202,Loyal,South,Bengaluru,Beverages,Cold Coffee,6,175.08,0.0,1050.48,1696,4.45,3.9,UPI,Marketplace,4.0,No,On-time delivery
+ORD-00634,2025-11-28,CUS-0312,New,West,Nashik,Beverages,Hot Chocolate,8,153.31,0.05,1165.16,4872,4.02,4.5,Debit Card,Marketplace,2.0,No,Call before delivery
+ORD-00635,2025-08-23,CUS-0193,New,South,Kochi,Pantry,Wildflower Honey,7,301.97,0.05,2008.1,8613,9.47,3.9,Credit Card,Marketplace,8.0,Yes,Call before delivery
+ORD-00636,2025-01-01,CUS-0061,Business,East,Bhubaneswar,Desserts,Cheesecake Slice,4,262.33,0.05,996.85,17597,5.63,4.4,Debit Card,Mobile App,7.0,No,No special request
+ORD-00637,2025-12-06,CUS-0146,New,West,Mumbai,Desserts,Lemon Tart,6,194.92,0.0,1169.52,9942,8.67,3.2,Net Banking,Store,9.0,No,Call before delivery
+ORD-00638,2025-05-03,CUS-0204,Business,South,Kochi,Pantry,Wildflower Honey,5,329.72,0.2,1318.88,11453,7.29,4.6,Debit Card,Marketplace,6.0,No,Call before delivery
+ORD-00639,2025-03-05,CUS-0160,New,East,Kolkata,Bakery,Sourdough Loaf,3,294.74,0.15,751.59,8309,7.85,5.0,Cash,Mobile App,6.0,No,   
+ORD-00640,2025-08-30,CUS-0220,New,North,Jaipur,Desserts,Fudge Brownie,5,160.08,0.0,800.4,5277,5.77,4.8,UPI,Website,5.0,No,Call before delivery
+ORD-00641,2025-04-10,CUS-0269,Business,East,Patna,Desserts,Tiramisu Cup,7,290.12,0.2,1624.67,17867,6.13,4.2,UPI,Website,5.0,No,Repeat customer
+ORD-00642,2025-11-26,CUS-0353,New,West,Pune,Beverages,Cold Coffee,1,196.26,0.1,176.63,17462,7.04,3.7,UPI,Website,9.0,No,On-time delivery
+ORD-00643,2025-02-08,CUS-0395,New,South,Chennai,Desserts,Tiramisu Cup,3,276.66,0.0,829.98,8394,7.13,2.5,UPI,Website,7.0,No,Call before delivery
+ORD-00644,2025-04-15,CUS-0133,Loyal,East,Patna,Desserts,Tiramisu Cup,2,289.55,0.0,579.1,2016,7.85,3.9,UPI,Website,6.0,No,No special request
+ORD-00645,2025-06-19,CUS-0411,New,North,Delhi,Bakery,Blueberry Muffin,6,123.37,0.2,592.18,13278,9.6,3.9,Cash,Store,3.0,No,Gift order
+ORD-00646,2025-04-28,CUS-0005,Returning,North,Delhi,Pantry,Granola Pack,8,252.68,0.0,2021.44,11211,5.76,3.4,Net Banking,Website,2.0,No,Repeat customer
+ORD-00647,2025-05-18,CUS-0250,Business,North,Lucknow,Pantry,Granola Pack,5,263.65,0.1,1186.42,13616,9.52,3.0,Cash,Store,6.0,No,Call before delivery
+ORD-00648,2025-03-20,CUS-0190,New,South,Chennai,Bakery,Butter Croissant,3,146.87,0.0,440.61,10928,6.66,3.3,Credit Card,Marketplace,3.0,No,   
+ORD-00649,2025-02-21,CUS-0067,Business,South,Chennai,Bakery,Chocolate Cake,5,644.39,0.1,2899.76,15309,7.16,4.2,Debit Card,Website,7.0,Yes,No special request
+ORD-00650,2025-07-29,CUS-0352,New,West,Nashik,Desserts,Cheesecake Slice,5,237.24,0.15,1008.27,6648,6.79,3.5,Cash,Store,1.0,No,   
+ORD-00651,2025-10-09,CUS-0374,Returning,South,Bengaluru,Desserts,Fudge Brownie,6,146.76,0.15,748.48,11804,8.36,3.4,Cash,Mobile App,7.0,No,   
+ORD-00652,2025-08-31,CUS-0388,Returning,North,Chandigarh,Desserts,Cheesecake Slice,8,259.59,0.05,1972.88,7269,7.14,3.0,Credit Card,Marketplace,2.0,No,On-time delivery
+ORD-00653,2025-05-07,CUS-0279,Loyal,South,Bengaluru,Bakery,Sourdough Loaf,5,281.88,0.05,1338.93,1757,9.49,3.1,UPI,Store,7.0,No,   
+ORD-00654,2025-01-31,CUS-0174,New,South,Bengaluru,Bakery,Blueberry Muffin,2,133.79,0.0,267.58,1747,2.67,3.6,Cash,Website,4.0,No,Repeat customer
+ORD-00655,2025-03-09,CUS-0283,Loyal,West,Pune,Bakery,Sourdough Loaf,5,279.11,0.0,1395.55,9107,6.24,4.5,Net Banking,Store,4.0,No,   
+ORD-00656,2025-06-17,CUS-0021,Returning,South,Hyderabad,Bakery,Blueberry Muffin,8,116.8,0.1,840.96,11044,8.56,4.0,Net Banking,Marketplace,5.0,No,   
+ORD-00657,2025-04-02,CUS-0191,Returning,South,Kochi,Pantry,Granola Pack,6,226.49,0.2,1087.15,13453,1.25,4.2,Debit Card,Website,6.0,No,No special request
+ORD-00658,2025-09-26,CUS-0069,Business,South,Chennai,Desserts,Fudge Brownie,6,147.45,0.1,796.23,807,4.81,4.1,Net Banking,Website,6.0,No,Repeat customer
+ORD-00659,2025-11-28,CUS-0239,Business,North,Chandigarh,Beverages,Masala Chai,8,76.2,0.1,548.64,2930,9.24,3.6,Credit Card,Marketplace,5.0,No,On-time delivery
+ORD-00660,2025-12-02,CUS-0083,New,North,Delhi,Pantry,Granola Pack,2,237.54,0.2,380.06,1835,5.71,5.0,Cash,Store,9.0,No,Gift order
+ORD-00661,2025-02-24,CUS-0055,Loyal,East,Ranchi,Beverages,Masala Chai,6,77.42,0.1,418.07,1055,3.08,3.5,Debit Card,Website,6.0,No,   
+ORD-00662,2025-07-28,CUS-0289,Loyal,West,Nashik,Bakery,Sourdough Loaf,2,274.64,0.0,549.28,11281,3.22,4.4,Net Banking,Marketplace,5.0,No,   
+ORD-00663,2025-11-16,CUS-0323,Loyal,North,Chandigarh,Desserts,Tiramisu Cup,7,257.0,0.0,1799.0,7162,9.16,4.7,Credit Card,Website,4.0,No,   
+ORD-00664,2025-08-18,CUS-0158,Business,North,Lucknow,Beverages,Fresh Lime Soda,3,119.31,0.15,304.24,14546,8.5,5.0,UPI,Store,6.0,No,Repeat customer
+ORD-00665,2025-07-05,CUS-0129,Loyal,North,Lucknow,Beverages,Hot Chocolate,8,170.39,0.1,1226.81,9310,2.63,4.2,UPI,Mobile App,3.0,No,Call before delivery
+ORD-00666,2025-07-03,CUS-0378,Business,West,Surat,Bakery,Butter Croissant,1,140.21,0.0,140.21,12149,3.61,4.7,Cash,Marketplace,6.0,Yes,Gift order
+ORD-00667,2025-12-12,CUS-0275,New,South,Kochi,Pantry,Granola Pack,3,256.42,0.0,769.26,17294,1.75,4.1,Debit Card,Website,8.0,No,   
+ORD-00668,2025-05-03,CUS-0190,Loyal,North,Lucknow,Desserts,Cheesecake Slice,8,252.42,0.15,1716.46,16752,5.24,3.7,Debit Card,Store,3.0,No,No special request
+ORD-00669,2025-10-17,CUS-0102,Loyal,South,Kochi,Beverages,Fresh Lime Soda,6,118.21,0.2,567.41,9071,4.68,4.3,UPI,Website,2.0,No,Repeat customer
+ORD-00670,2025-11-04,CUS-0080,New,West,Nashik,Bakery,Blueberry Muffin,4,129.11,0.2,413.15,2467,5.28,4.2,Cash,Mobile App,2.0,No,Gift order
+ORD-00671,2025-03-11,CUS-0080,Business,North,Chandigarh,Desserts,Fudge Brownie,2,158.0,0.15,268.6,16361,3.51,4.2,Credit Card,Marketplace,8.0,No,Repeat customer
+ORD-00672,2025-01-31,CUS-0088,Business,West,Mumbai,Pantry,Arabica Coffee Beans,3,553.78,0.15,1412.14,11277,6.55,3.3,Cash,Website,8.0,No,Repeat customer
+ORD-00673,2025-01-09,CUS-0028,Business,South,Chennai,Pantry,Arabica Coffee Beans,8,511.56,0.05,3887.86,12273,6.66,3.8,Net Banking,Store,4.0,No,No special request
+ORD-00674,2025-10-21,CUS-0124,New,North,Chandigarh,Pantry,Wildflower Honey,2,303.52,0.0,607.04,2113,5.51,4.3,Cash,Marketplace,1.0,No,   
+ORD-00675,2025-08-28,CUS-0274,New,West,Surat,Desserts,Lemon Tart,5,199.28,0.0,996.4,6495,7.08,3.9,Cash,Marketplace,1.0,No,Gift order
+ORD-00676,2025-12-01,CUS-0136,Loyal,South,Kochi,Pantry,Arabica Coffee Beans,8,550.65,0.2,3524.16,3182,3.32,4.2,Cash,Website,3.0,No,Repeat customer
+ORD-00677,2025-03-10,CUS-0144,Business,North,Lucknow,Desserts,Cheesecake Slice,8,242.98,0.2,1555.07,3682,4.88,4.1,Net Banking,Mobile App,5.0,No,   
+ORD-00678,2025-05-14,CUS-0142,New,North,Delhi,Beverages,Cold Coffee,4,190.75,0.0,763.0,12976,9.15,3.5,Credit Card,Website,2.0,No,No special request
+ORD-00679,2025-04-26,CUS-0260,New,East,Patna,Desserts,Lemon Tart,5,202.74,0.0,1013.7,12996,5.23,3.4,Net Banking,Mobile App,6.0,No,Call before delivery
+ORD-00680,2025-03-11,CUS-0361,Loyal,East,Kolkata,Beverages,Fresh Lime Soda,2,110.33,0.2,176.53,836,9.43,4.5,Debit Card,Marketplace,7.0,No,No special request
+ORD-00681,2025-02-11,CUS-0040,Business,South,Chennai,Desserts,Tiramisu Cup,1,274.56,0.15,233.38,14990,1.6,4.7,Cash,Marketplace,6.0,No,On-time delivery
+ORD-00682,2025-09-05,CUS-0240,New,West,Pune,Desserts,Lemon Tart,3,219.99,0.0,659.97,149,8.69,4.4,Debit Card,Marketplace,3.0,No,On-time delivery
+ORD-00683,2025-12-07,CUS-0389,Returning,East,Kolkata,Desserts,Tiramisu Cup,8,268.99,0.2,1721.54,12110,4.49,3.4,Credit Card,Mobile App,1.0,No,   
+ORD-00684,2025-02-19,CUS-0409,Returning,West,Surat,Bakery,Blueberry Muffin,6,131.49,0.15,670.6,12820,4.56,3.5,Cash,Store,7.0,No,Gift order
+ORD-00685,2025-08-29,CUS-0296,Loyal,South,Bengaluru,Desserts,Fudge Brownie,3,161.34,0.05,459.82,11973,8.28,3.6,UPI,Mobile App,8.0,No,Call before delivery
+ORD-00686,2025-02-07,CUS-0189,New,North,Lucknow,Pantry,Arabica Coffee Beans,4,519.8,0.0,2079.2,6532,6.47,4.1,UPI,Store,5.0,No,   
+ORD-00687,2025-04-02,CUS-0270,New,South,Kochi,Desserts,Cheesecake Slice,8,244.72,0.05,1859.87,10656,1.79,3.5,UPI,Website,9.0,No,On-time delivery
+ORD-00688,2025-01-22,CUS-0367,New,East,Kolkata,Pantry,Arabica Coffee Beans,2,556.18,0.0,1112.36,12426,1.38,3.3,Debit Card,Marketplace,9.0,No,   
+ORD-00689,2025-08-27,CUS-0048,Returning,South,Kochi,Beverages,Cold Coffee,4,165.94,0.0,663.76,10904,5.99,4.7,UPI,Marketplace,5.0,Yes,No special request
+ORD-00690,2025-12-17,CUS-0078,Loyal,West,Nashik,Bakery,Blueberry Muffin,7,133.23,0.2,746.09,10384,2.32,3.9,Net Banking,Store,9.0,No,On-time delivery
+ORD-00691,2025-05-09,CUS-0145,Loyal,South,Bengaluru,Pantry,Arabica Coffee Beans,1,565.89,0.15,481.01,17237,2.06,3.6,Debit Card,Website,1.0,Yes,Gift order
+ORD-00692,2025-03-08,CUS-0262,Loyal,East,Kolkata,Pantry,Almond Butter,5,403.67,0.0,2018.35,14864,3.7,4.4,Cash,Mobile App,2.0,No,   
+ORD-00693,2025-09-20,CUS-0256,Loyal,East,Patna,Pantry,Granola Pack,5,222.2,0.1,999.9,10007,6.23,4.4,Cash,Website,5.0,No,   
+ORD-00694,2025-01-24,CUS-0130,Business,North,Delhi,Pantry,Granola Pack,3,258.76,0.05,737.47,2277,5.56,3.7,Cash,Marketplace,3.0,No,On-time delivery
+ORD-00695,2025-02-16,CUS-0042,Business,West,Mumbai,Beverages,Hot Chocolate,4,156.03,0.2,499.3,183,8.82,3.8,Net Banking,Website,3.0,No,Call before delivery
+ORD-00696,2025-03-23,CUS-0087,Loyal,West,Nashik,Bakery,Butter Croissant,2,153.68,0.15,261.26,11863,6.57,4.2,Net Banking,Mobile App,3.0,No,No special request
+ORD-00697,2025-04-21,CUS-0011,Returning,South,Hyderabad,Desserts,Fudge Brownie,5,151.99,0.0,759.95,13658,4.11,4.1,Debit Card,Website,1.0,No,Gift order
+ORD-00698,2025-07-25,CUS-0298,Business,North,Jaipur,Bakery,Chocolate Cake,3,680.92,0.0,2042.76,13526,5.24,4.6,Credit Card,Marketplace,3.0,No,   
+ORD-00699,2025-09-24,CUS-0033,Returning,West,Pune,Bakery,Sourdough Loaf,2,267.26,0.0,534.52,11598,5.42,4.0,UPI,Store,6.0,No,On-time delivery
+ORD-00700,2025-07-10,CUS-0299,Loyal,South,Chennai,Beverages,Cold Coffee,1,191.57,0.05,181.99,7776,5.8,4.0,UPI,Marketplace,2.0,No,On-time delivery
+ORD-00701,2025-12-05,CUS-0197,Returning,East,Patna,Desserts,Tiramisu Cup,6,248.15,0.05,1414.45,13589,6.55,4.0,Credit Card,Website,5.0,No,   
+ORD-00702,2025-03-05,CUS-0320,Returning,South,Bengaluru,Beverages,Masala Chai,7,66.43,0.05,441.76,1989,2.07,4.5,Credit Card,Marketplace,8.0,No,On-time delivery
+ORD-00703,2025-01-31,CUS-0229,Business,North,Lucknow,Desserts,Lemon Tart,2,220.82,0.0,441.64,17822,3.41,4.5,Credit Card,Store,9.0,No,   
+ORD-00704,2025-02-18,CUS-0270,Business,South,Hyderabad,Beverages,Masala Chai,7,78.05,0.0,546.35,16218,1.66,3.0,Debit Card,Marketplace,9.0,No,   
+ORD-00705,2025-09-21,CUS-0343,Loyal,East,Patna,Bakery,Blueberry Muffin,4,131.4,0.0,525.6,4785,9.47,3.9,Cash,Website,2.0,No,No special request
+ORD-00706,2025-07-19,CUS-0184,Business,West,Nashik,Pantry,Arabica Coffee Beans,6,486.59,0.0,2919.54,5428,3.77,2.8,Credit Card,Store,9.0,No,No special request
+ORD-00707,2025-06-24,CUS-0364,Loyal,North,Jaipur,Pantry,Wildflower Honey,6,349.54,0.2,1677.79,16847,5.78,3.9,Cash,Marketplace,7.0,No,Gift order
+ORD-00708,2025-02-26,CUS-0315,New,North,Lucknow,Beverages,Masala Chai,4,78.33,0.1,281.99,1702,4.41,3.6,UPI,Store,1.0,No,No special request
+ORD-00709,2025-01-23,CUS-0146,New,East,Bhubaneswar,Beverages,Hot Chocolate,7,150.76,0.15,897.02,14818,6.62,3.6,Cash,Mobile App,3.0,No,Gift order
+ORD-00710,2025-05-27,CUS-0147,Business,North,Chandigarh,Pantry,Arabica Coffee Beans,5,527.44,0.05,2505.34,4113,3.08,4.4,Credit Card,Store,2.0,No,   
+ORD-00711,2025-05-02,CUS-0415,Loyal,East,Patna,Bakery,Blueberry Muffin,1,114.24,0.2,91.39,947,4.88,3.7,Credit Card,Website,3.0,No,On-time delivery
+ORD-00712,2025-08-24,CUS-0104,Returning,South,Chennai,Bakery,Chocolate Cake,3,662.42,0.2,1589.81,17171,5.66,2.7,Cash,Marketplace,8.0,No,On-time delivery
+ORD-00713,2025-06-25,CUS-0076,New,North,Chandigarh,Desserts,Lemon Tart,5,223.58,0.1,1006.11,13103,3.44,4.7,Net Banking,Mobile App,3.0,No,Repeat customer
+ORD-00714,2025-04-16,CUS-0192,Business,South,Hyderabad,Bakery,Chocolate Cake,7,723.37,0.0,5063.59,1906,5.84,4.0,Credit Card,Store,4.0,Yes,   
+ORD-00715,2025-01-20,CUS-0051,Returning,East,Kolkata,Beverages,Masala Chai,8,66.77,0.0,534.16,7606,7.47,3.9,,Marketplace,3.0,Yes,On-time delivery
+ORD-00716,2025-06-08,CUS-0211,Business,West,Surat,Pantry,Wildflower Honey,3,296.47,0.05,844.94,13610,6.18,3.6,Net Banking,Website,8.0,No,   
+ORD-00717,2025-02-09,CUS-0229,Returning,East,Bhubaneswar,Bakery,Chocolate Cake,7,657.66,0.0,4603.62,17594,2.95,4.4,Net Banking,Store,6.0,No,Gift order
+ORD-00718,2025-05-26,CUS-0400,Returning,West,Mumbai,Pantry,Almond Butter,6,430.44,0.0,2582.64,16303,3.18,4.0,Debit Card,Store,4.0,No,No special request
+ORD-00719,2025-07-11,CUS-0062,Returning,West,Nashik,Bakery,Sourdough Loaf,3,302.19,0.0,906.57,14146,5.63,3.5,Credit Card,Website,6.0,No,No special request
+ORD-00720,2025-08-02,CUS-0126,Returning,South,Hyderabad,Bakery,Sourdough Loaf,2,267.97,0.1,482.35,4067,8.6,3.2,Credit Card,Marketplace,9.0,No,On-time delivery
+ORD-00721,2025-10-22,CUS-0160,New,West,Surat,Bakery,Butter Croissant,7,153.18,0.15,911.42,6390,9.02,4.6,UPI,Marketplace,2.0,No,   
+ORD-00722,2025-04-29,CUS-0420,New,West,Nashik,Beverages,Cold Coffee,4,180.14,0.05,684.53,3900,8.26,4.8,Cash,Marketplace,5.0,No,On-time delivery
+ORD-00723,2025-04-04,CUS-0053,Loyal,North,Lucknow,Desserts,Lemon Tart,3,202.66,0.1,547.18,4435,3.91,3.7,Credit Card,Store,5.0,Yes,On-time delivery
+ORD-00724,2025-12-26,CUS-0156,Loyal,West,Nashik,Desserts,Cheesecake Slice,5,239.16,0.2,956.64,15302,9.32,3.3,UPI,Marketplace,6.0,No,Gift order
+ORD-00725,2025-07-14,CUS-0416,Business,East,Bhubaneswar,Pantry,Arabica Coffee Beans,8,544.16,0.2,3482.62,1254,6.47,3.8,UPI,Mobile App,8.0,No,No special request
+ORD-00726,2025-07-20,CUS-0178,Business,West,Surat,Bakery,Sourdough Loaf,3,309.68,0.0,929.04,12449,5.91,4.2,UPI,Mobile App,7.0,No,On-time delivery
+ORD-00727,2025-05-02,CUS-0112,Business,East,Ranchi,Bakery,Sourdough Loaf,1,286.11,0.2,228.89,13630,1.61,3.5,Debit Card,Website,7.0,No,Repeat customer
+ORD-00728,2025-01-24,CUS-0096,Returning,East,Ranchi,Desserts,Lemon Tart,2,229.96,0.1,413.93,11143,2.02,4.6,Debit Card,Marketplace,2.0,No,Call before delivery
+ORD-00729,2025-12-03,CUS-0269,Returning,East,Bhubaneswar,Pantry,Arabica Coffee Beans,2,509.05,0.0,1018.1,6131,6.35,5.0,Credit Card,Marketplace,1.0,No,On-time delivery
+ORD-00730,2025-06-25,CUS-0208,New,West,Nashik,Bakery,Chocolate Cake,7,611.94,0.1,3855.22,12681,3.81,3.8,Credit Card,Mobile App,9.0,No,No special request
+ORD-00731,2025-09-10,CUS-0045,New,South,Kochi,Bakery,Blueberry Muffin,7,118.57,0.0,829.99,13273,2.32,3.2,Cash,Store,1.0,No,On-time delivery
+ORD-00732,2025-09-26,CUS-0082,New,North,Lucknow,Pantry,Arabica Coffee Beans,5,483.56,0.0,2417.8,5394,3.77,4.0,Credit Card,Store,9.0,Yes,On-time delivery
+ORD-00733,2025-10-04,CUS-0122,Returning,North,Delhi,Beverages,Masala Chai,5,67.75,0.0,338.75,3747,1.82,4.2,Net Banking,Mobile App,9.0,No,Call before delivery
+ORD-00734,2025-11-28,CUS-0408,Returning,West,Surat,Desserts,Tiramisu Cup,7,267.08,0.0,1869.56,11047,5.72,5.0,Net Banking,Marketplace,5.0,No,   
+ORD-00735,2025-10-16,CUS-0202,Loyal,East,Patna,Pantry,Almond Butter,7,406.29,0.05,2701.83,17124,7.65,4.0,Net Banking,Store,5.0,No,Repeat customer
+ORD-00736,2025-10-23,CUS-0058,Loyal,South,Chennai,Bakery,Butter Croissant,2,143.11,0.05,271.91,1883,7.74,4.1,Credit Card,Website,9.0,No,No special request
+ORD-00737,2025-05-08,CUS-0158,Loyal,West,Nashik,Beverages,Hot Chocolate,8,176.5,0.05,1341.4,13532,3.18,4.6,Net Banking,Marketplace,,No,Gift order
+ORD-00738,2025-07-08,CUS-0148,Loyal,West,Pune,Beverages,Fresh Lime Soda,6,103.91,0.2,498.77,13528,9.16,3.8,Net Banking,Mobile App,7.0,No,   
+ORD-00739,2025-10-08,CUS-0340,Business,East,Patna,Bakery,Sourdough Loaf,6,271.11,0.1,1463.99,12671,4.01,3.0,Net Banking,Store,8.0,No,   
+ORD-00740,2025-08-13,CUS-0361,New,West,Nashik,Beverages,Fresh Lime Soda,4,102.99,0.15,350.17,6433,5.86,,Net Banking,Website,5.0,No,   
+ORD-00741,2025-06-01,CUS-0013,Loyal,South,Kochi,Bakery,Chocolate Cake,4,645.75,0.1,2324.7,2153,1.32,5.0,Cash,Website,4.0,No,Repeat customer
+ORD-00742,2025-09-27,CUS-0096,Returning,East,Patna,Pantry,Arabica Coffee Beans,6,528.23,0.0,3169.38,10216,9.29,3.9,Net Banking,Mobile App,3.0,No,Gift order
+ORD-00743,2025-02-17,CUS-0355,Business,West,Pune,Desserts,Cheesecake Slice,3,253.12,0.0,759.36,12858,4.48,3.7,Net Banking,Website,1.0,No,Gift order
+ORD-00744,2025-05-11,CUS-0026,Business,West,Mumbai,Bakery,Butter Croissant,2,129.26,0.05,245.59,13281,5.92,3.4,Debit Card,Website,4.0,No,Repeat customer
+ORD-00745,2025-01-27,CUS-0370,Returning,West,Surat,Desserts,Lemon Tart,2,232.27,0.0,464.54,14781,9.77,4.6,Credit Card,Mobile App,6.0,No,No special request
+ORD-00746,2025-02-27,CUS-0022,Loyal,West,Pune,Beverages,Masala Chai,8,76.07,0.2,486.85,16051,9.7,4.0,Cash,Mobile App,4.0,No,   
+ORD-00747,2025-10-19,CUS-0089,New,East,Patna,Desserts,Cheesecake Slice,2,266.58,0.15,453.19,300,1.8,5.0,Cash,Marketplace,7.0,No,On-time delivery
+ORD-00748,2025-07-05,CUS-0034,Returning,West,Mumbai,Beverages,Cold Coffee,4,198.33,0.2,634.66,12934,8.02,4.3,Cash,Website,1.0,No,   
+ORD-00749,2025-09-18,CUS-0207,Business,North,Jaipur,Beverages,Fresh Lime Soda,2,118.83,0.0,237.66,4749,5.91,4.5,Credit Card,Store,6.0,No,Repeat customer
+ORD-00750,2025-03-18,CUS-0343,New,East,Bhubaneswar,Desserts,Fudge Brownie,3,158.13,0.2,379.51,14985,3.53,3.4,Credit Card,Store,3.0,No,Call before delivery
+ORD-00751,2025-05-04,CUS-0389,Returning,North,Lucknow,Bakery,Blueberry Muffin,8,130.54,0.05,992.1,11164,3.56,4.2,Credit Card,Website,3.0,No,   
+ORD-00752,2025-11-09,CUS-0176,Returning,South,Kochi,Bakery,Chocolate Cake,1,654.63,0.0,654.63,12183,9.38,4.4,Cash,Website,9.0,No,On-time delivery
+ORD-00753,2025-10-22,CUS-0209,Loyal,West,Nashik,Bakery,Blueberry Muffin,3,122.13,0.1,329.75,5823,9.35,3.3,UPI,Store,8.0,No,   
+ORD-00754,2025-11-07,CUS-0308,Returning,South,Kochi,Beverages,Fresh Lime Soda,5,109.71,0.05,521.12,2059,3.49,3.8,Debit Card,Mobile App,6.0,No,On-time delivery
+ORD-00755,2025-12-25,CUS-0216,New,North,Chandigarh,Beverages,Hot Chocolate,6,158.7,0.05,904.59,11029,1.17,3.7,Debit Card,Store,5.0,No,   
+ORD-00756,2025-08-11,CUS-0124,New,East,Kolkata,Pantry,Wildflower Honey,6,316.77,0.0,1900.62,8316,8.97,5.0,UPI,Website,8.0,No,Repeat customer
+ORD-00757,2025-04-23,CUS-0086,Returning,East,,Desserts,Tiramisu Cup,6,265.98,0.0,1595.88,16089,6.78,4.9,UPI,Marketplace,4.0,No,On-time delivery
+ORD-00758,2025-05-07,CUS-0373,Loyal,East,Kolkata,Pantry,Wildflower Honey,6,316.78,0.2,1520.54,9294,6.59,4.4,Net Banking,Store,6.0,No,Call before delivery
+ORD-00759,2025-05-28,CUS-0371,New,East,Kolkata,Pantry,Granola Pack,4,256.65,0.0,1026.6,9657,9.33,4.6,Cash,Website,7.0,No,On-time delivery
+ORD-00760,2025-06-08,CUS-0081,Returning,North,Lucknow,Pantry,Arabica Coffee Beans,4,535.37,0.05,2034.41,13475,4.25,3.6,Net Banking,Marketplace,3.0,No,On-time delivery
+ORD-00761,2025-07-18,CUS-0305,New,South,Kochi,Desserts,Fudge Brownie,8,153.22,0.0,1225.76,2072,7.14,4.3,Debit Card,Website,4.0,No,Gift order
+ORD-00762,2025-08-31,CUS-0186,Business,North,Delhi,Pantry,Arabica Coffee Beans,2,536.55,0.2,858.48,5998,4.8,4.2,Net Banking,Store,7.0,No,Gift order
+ORD-00763,2025-08-19,CUS-0233,New,East,Patna,Desserts,Lemon Tart,1,203.81,0.1,183.43,14260,7.53,4.1,Debit Card,Website,7.0,Yes,On-time delivery
+ORD-00764,2025-09-02,CUS-0233,Returning,East,Bhubaneswar,Pantry,Wildflower Honey,4,345.09,0.2,1104.29,12819,7.56,3.0,Net Banking,Marketplace,5.0,Yes,Gift order
+ORD-00765,2025-07-09,CUS-0221,New,East,Patna,Desserts,Cheesecake Slice,8,227.57,0.05,1729.53,980,1.39,5.0,Credit Card,Mobile App,6.0,No,   
+ORD-00766,2025-10-05,CUS-0378,New,South,Hyderabad,Bakery,Sourdough Loaf,7,264.18,0.0,1849.26,15500,4.39,4.2,Net Banking,Website,7.0,No,   
+ORD-00767,2025-06-13,CUS-0309,New,East,Kolkata,Beverages,Hot Chocolate,5,178.99,0.15,760.71,9945,6.91,4.7,Credit Card,Mobile App,7.0,Yes,No special request
+ORD-00768,2025-04-10,CUS-0104,Business,North,Lucknow,Desserts,Fudge Brownie,5,142.5,0.15,605.62,16219,8.33,4.6,Credit Card,Mobile App,8.0,No,Call before delivery
+ORD-00769,2025-10-01,CUS-0047,Business,North,Jaipur,Pantry,Granola Pack,8,251.83,0.2,1611.71,16020,9.35,4.2,Debit Card,Mobile App,3.0,No,Gift order
+ORD-00770,2025-11-18,CUS-0340,Business,North,Delhi,Pantry,Arabica Coffee Beans,7,550.56,0.15,3275.83,5657,5.79,2.6,Credit Card,Marketplace,5.0,Yes,Gift order
+ORD-00771,2025-07-28,CUS-0074,Loyal,West,Nashik,Beverages,Fresh Lime Soda,7,103.73,0.1,653.5,16194,8.95,4.6,Net Banking,Store,3.0,No,On-time delivery
+ORD-00772,2025-07-11,CUS-0391,Returning,North,Chandigarh,Desserts,Cheesecake Slice,7,224.18,0.0,1569.26,8089,3.54,4.1,Debit Card,Marketplace,3.0,No,Gift order
+ORD-00773,2025-04-11,CUS-0094,Returning,West,Nashik,Bakery,Blueberry Muffin,3,,0.15,287.67,11096,3.01,3.9,Net Banking,Mobile App,7.0,No,No special request
+ORD-00774,2025-04-09,CUS-0144,Returning,West,Surat,Desserts,Lemon Tart,1,221.1,0.05,210.04,14226,1.52,3.7,Credit Card,Mobile App,6.0,No,Repeat customer
+ORD-00775,2025-09-14,CUS-0185,Loyal,South,Kochi,Beverages,Hot Chocolate,8,162.19,0.1,1167.77,1611,2.6,4.0,Cash,Marketplace,7.0,No,Repeat customer
+ORD-00776,2025-02-04,CUS-0359,Returning,North,Lucknow,Bakery,Butter Croissant,2,129.66,0.15,220.42,15825,3.48,3.9,UPI,Marketplace,6.0,No,Gift order
+ORD-00777,2025-08-03,CUS-0340,New,East,Patna,Desserts,Tiramisu Cup,6,255.78,0.05,1457.95,10216,3.57,3.2,Cash,Website,9.0,No,   
+ORD-00778,2025-05-27,CUS-0321,Loyal,South,Kochi,Bakery,Chocolate Cake,1,650.43,0.0,650.43,8007,3.8,4.5,Debit Card,Marketplace,9.0,No,Gift order
+ORD-00779,2025-06-13,CUS-0086,New,North,Jaipur,Beverages,Cold Coffee,5,185.87,0.05,882.88,9187,9.07,5.0,Credit Card,Mobile App,4.0,No,Repeat customer
+ORD-00780,2025-06-13,CUS-0089,Loyal,North,Chandigarh,Pantry,Arabica Coffee Beans,5,543.15,0.0,2715.75,12896,2.14,4.1,Debit Card,Store,5.0,Yes,   
+ORD-00781,2025-07-22,CUS-0394,Returning,West,Pune,Pantry,Almond Butter,2,422.06,0.0,844.12,17937,4.61,3.8,Debit Card,Marketplace,5.0,Yes,On-time delivery
+ORD-00782,2025-01-02,CUS-0364,Returning,North,Lucknow,Desserts,Tiramisu Cup,7,262.46,0.15,1561.64,4403,2.75,5.0,UPI,Store,4.0,No,On-time delivery
+ORD-00783,2025-10-29,CUS-0162,Business,East,Patna,Bakery,Chocolate Cake,2,653.17,0.0,1306.34,9287,3.09,4.7,Cash,Store,2.0,No,No special request
+ORD-00784,2025-03-21,CUS-0110,Loyal,East,Kolkata,Bakery,Blueberry Muffin,7,132.8,0.15,790.16,5399,9.54,4.4,Cash,Marketplace,5.0,No,Gift order
+ORD-00785,2025-06-03,CUS-0231,Loyal,East,Patna,Bakery,Sourdough Loaf,8,308.43,0.2,1973.95,201,9.11,4.3,Net Banking,Website,8.0,No,   
+ORD-00786,2025-01-30,CUS-0170,Business,South,Hyderabad,Bakery,Blueberry Muffin,2,124.61,0.05,236.76,10413,4.93,4.2,Cash,Mobile App,4.0,No,Gift order
+ORD-00787,2025-12-17,CUS-0048,Loyal,West,Surat,Desserts,Lemon Tart,2,223.91,0.0,447.82,15003,4.47,4.0,Net Banking,Marketplace,4.0,No,   
+ORD-00788,2025-11-24,CUS-0019,Returning,East,Kolkata,Beverages,Masala Chai,4,72.19,0.0,288.76,5829,1.99,3.9,Debit Card,Store,2.0,No,Repeat customer
+ORD-00789,2025-11-07,CUS-0005,Returning,South,Bengaluru,Desserts,Tiramisu Cup,2,275.41,0.0,550.82,11252,8.53,3.3,Debit Card,Mobile App,1.0,No,Gift order
+ORD-00790,2025-03-26,CUS-0226,Loyal,North,Chandigarh,Bakery,Blueberry Muffin,2,119.48,0.15,203.12,1675,9.31,4.7,Debit Card,Website,2.0,No,Repeat customer
+ORD-00791,2025-10-19,CUS-0332,Business,North,Jaipur,Beverages,Hot Chocolate,2,164.3,0.15,279.31,2622,1.23,4.5,UPI,Mobile App,7.0,No,Call before delivery
+ORD-00792,2025-09-15,CUS-0394,Business,East,Kolkata,Desserts,Tiramisu Cup,5,281.69,0.05,1338.03,14232,6.58,4.4,Credit Card,Website,4.0,No,   
+ORD-00793,2025-05-06,CUS-0031,Returning,North,Delhi,Bakery,Blueberry Muffin,8,118.42,0.2,757.89,4482,9.42,3.3,Debit Card,Marketplace,6.0,No,On-time delivery
+ORD-00794,2025-03-08,CUS-0364,Loyal,South,Bengaluru,Beverages,Hot Chocolate,8,176.86,0.05,1344.14,13837,9.09,4.4,Cash,Store,2.0,No,   
+ORD-00795,2025-11-28,CUS-0270,Returning,North,Jaipur,Beverages,Cold Coffee,5,171.32,0.05,813.77,6184,7.68,4.4,Debit Card,Website,7.0,No,No special request
+ORD-00796,2025-05-19,CUS-0357,Business,North,Jaipur,Desserts,Fudge Brownie,7,145.03,0.1,913.69,4012,8.66,3.6,Credit Card,Marketplace,2.0,No,On-time delivery
+ORD-00797,2025-01-08,CUS-0006,Business,North,Chandigarh,Pantry,Granola Pack,6,261.54,0.0,1569.24,15539,2.29,3.6,UPI,Mobile App,2.0,No,   
+ORD-00798,2025-06-17,CUS-0318,Loyal,East,Patna,Beverages,Cold Coffee,1,197.14,0.15,167.57,8105,6.18,4.7,Credit Card,Mobile App,1.0,No,   
+ORD-00799,2025-04-26,CUS-0104,Business,East,Patna,Bakery,Butter Croissant,8,149.76,0.05,1138.18,13952,4.85,3.8,Net Banking,Mobile App,7.0,No,Repeat customer
+ORD-00800,2025-12-20,CUS-0036,Returning,West,Nashik,Beverages,Fresh Lime Soda,8,119.89,0.0,959.12,8430,5.32,3.3,Debit Card,Store,3.0,No,Gift order
+ORD-00801,2025-06-22,CUS-0268,Business,South,Bengaluru,Beverages,Fresh Lime Soda,5,117.97,0.0,589.85,13811,8.42,3.4,Credit Card,Website,9.0,No,On-time delivery
+ORD-00802,2025-01-16,CUS-0013,New,South,Hyderabad,Pantry,Wildflower Honey,4,306.59,0.0,1226.36,1962,7.65,2.4,Net Banking,Mobile App,4.0,No,Gift order
+ORD-00803,2025-12-02,CUS-0027,Returning,East,Patna,Beverages,Masala Chai,4,68.54,0.05,260.45,7806,6.11,3.5,Credit Card,Mobile App,4.0,No,   
+ORD-00804,2025-11-06,CUS-0129,Loyal,West,Pune,Bakery,Chocolate Cake,3,605.59,0.05,1725.93,16413,3.47,3.8,Cash,Website,7.0,No,   
+ORD-00805,2025-06-08,CUS-0021,New,North,Chandigarh,Desserts,Cheesecake Slice,8,251.29,0.1,1809.29,13234,3.17,4.5,Cash,Store,2.0,No,   
+ORD-00806,2025-11-16,CUS-0102,Loyal,North,Chandigarh,Pantry,Wildflower Honey,5,343.18,0.0,1715.9,7529,8.07,,Credit Card,Website,4.0,No,Call before delivery
+ORD-00807,2025-03-15,CUS-0177,Business,North,Delhi,Bakery,Chocolate Cake,4,700.44,0.1,2521.58,11591,9.4,4.7,Net Banking,Store,3.0,No,Gift order
+ORD-00808,2025-10-22,CUS-0331,New,East,Ranchi,Bakery,Sourdough Loaf,5,294.51,0.05,1398.92,541,6.84,4.4,Debit Card,Website,6.0,No,Call before delivery
+ORD-00809,2025-09-02,CUS-0142,Business,North,Jaipur,Bakery,Butter Croissant,8,131.73,0.05,1001.15,12125,5.51,4.0,Cash,Website,2.0,Yes,   
+ORD-00810,2025-02-05,CUS-0282,Returning,West,Mumbai,Beverages,Hot Chocolate,6,163.88,0.0,983.28,12592,8.91,3.9,Cash,Mobile App,5.0,Yes,Repeat customer
+ORD-00811,2025-04-02,CUS-0298,Returning,West,Mumbai,Bakery,Sourdough Loaf,1,270.66,0.2,216.53,6527,7.74,4.3,Net Banking,Mobile App,8.0,No,Repeat customer
+ORD-00812,2025-04-13,CUS-0253,Business,West,Surat,Bakery,Butter Croissant,6,134.11,0.2,643.73,481,3.74,4.9,Net Banking,Store,8.0,No,Call before delivery
+ORD-00813,2025-04-19,CUS-0126,Business,West,Pune,Bakery,Blueberry Muffin,2,114.09,0.15,193.95,3426,6.48,4.3,Cash,Website,1.0,Yes,On-time delivery
+ORD-00814,2025-09-07,CUS-0048,Business,South,Hyderabad,Pantry,Granola Pack,1,221.54,0.0,221.54,184,7.59,3.7,Debit Card,Mobile App,8.0,No,Gift order
+ORD-00815,2025-11-30,CUS-0083,Loyal,East,Bhubaneswar,Beverages,Fresh Lime Soda,5,118.92,0.1,535.14,10467,6.56,5.0,Debit Card,Marketplace,1.0,No,Repeat customer
+ORD-00816,2025-03-29,CUS-0040,Business,South,Chennai,Pantry,Wildflower Honey,7,325.27,0.15,1935.36,128,3.76,5.0,UPI,Mobile App,4.0,No,Repeat customer
+ORD-00817,2025-10-25,CUS-0123,Loyal,East,Ranchi,Desserts,Fudge Brownie,3,162.72,0.15,414.94,2048,2.16,3.3,Credit Card,Store,6.0,No,   
+ORD-00818,2025-02-16,CUS-0250,Loyal,North,Jaipur,Beverages,Masala Chai,8,65.95,0.2,422.08,4788,8.1,3.5,Net Banking,Store,5.0,No,Repeat customer
+ORD-00819,2025-11-10,CUS-0333,Loyal,West,Nashik,Desserts,Fudge Brownie,6,143.52,0.05,818.06,4066,7.54,4.0,Credit Card,Store,5.0,No,Gift order
+ORD-00820,2025-08-22,CUS-0054,Returning,North,Delhi,Beverages,Cold Coffee,2,169.76,0.15,288.59,8695,3.27,2.7,UPI,Website,8.0,No,Repeat customer
+ORD-00821,2025-12-23,CUS-0378,Loyal,North,Delhi,Pantry,Arabica Coffee Beans,4,531.79,0.2,1701.73,9543,1.44,3.7,Net Banking,Store,1.0,No,   
+ORD-00822,2025-06-21,CUS-0063,Loyal,East,Ranchi,Pantry,Arabica Coffee Beans,7,487.24,0.05,3240.15,15854,8.64,3.9,Cash,Mobile App,2.0,No,Call before delivery
+ORD-00823,2025-06-19,CUS-0073,Business,West,Pune,Beverages,Cold Coffee,7,176.5,0.0,1235.5,11342,5.01,3.6,Debit Card,Mobile App,1.0,No,Repeat customer
+ORD-00824,2025-02-23,CUS-0417,Returning,North,Lucknow,Bakery,Chocolate Cake,6,625.6,0.1,3378.24,6004,3.68,3.0,Debit Card,Store,9.0,No,   
+ORD-00825,2025-02-07,CUS-0276,Returning,South,Kochi,Desserts,Cheesecake Slice,5,225.05,0.05,1068.99,10786,5.92,3.3,Debit Card,Website,2.0,No,   
+ORD-00826,2025-08-08,CUS-0119,Returning,West,Mumbai,Pantry,Almond Butter,8,434.55,0.1,3128.76,12236,3.46,3.6,Debit Card,Website,9.0,No,Gift order
+ORD-00827,2025-11-18,CUS-0151,Business,East,Kolkata,Beverages,Masala Chai,5,67.51,0.15,286.92,4108,9.06,4.8,Net Banking,Website,7.0,No,   
+ORD-00828,2025-04-28,CUS-0406,Business,North,Delhi,Desserts,Fudge Brownie,2,140.98,0.0,281.96,9383,3.79,4.1,Net Banking,Mobile App,3.0,No,No special request
+ORD-00829,2025-11-13,CUS-0151,Business,North,Lucknow,Desserts,Cheesecake Slice,1,251.97,0.2,201.58,10830,7.1,4.7,Credit Card,Marketplace,5.0,No,No special request
+ORD-00830,2025-06-01,CUS-0198,New,East,Kolkata,Beverages,Hot Chocolate,5,158.39,0.0,791.95,1398,6.77,4.7,Credit Card,Store,8.0,No,No special request
+ORD-00831,2025-04-16,CUS-0142,New,East,Kolkata,Pantry,Arabica Coffee Beans,3,492.0,0.2,1180.8,9529,4.12,4.7,,Mobile App,6.0,No,   
+ORD-00832,2025-06-02,CUS-0259,Returning,West,Surat,Desserts,Lemon Tart,5,224.32,0.2,897.28,1187,2.54,4.0,Debit Card,Mobile App,2.0,No,Repeat customer
+ORD-00833,2025-04-06,CUS-0032,Loyal,East,Ranchi,Bakery,Sourdough Loaf,7,299.38,0.1,1886.09,2671,2.47,4.4,Credit Card,Mobile App,5.0,No,   
+ORD-00834,2025-10-19,CUS-0395,Loyal,East,Bhubaneswar,Desserts,Fudge Brownie,2,145.66,0.0,291.32,15644,9.69,3.6,Debit Card,Mobile App,9.0,No,   
+ORD-00835,2025-10-30,CUS-0340,Returning,North,Delhi,Beverages,Hot Chocolate,8,169.53,0.15,1152.8,5501,4.92,4.1,Net Banking,Mobile App,5.0,No,No special request
+ORD-00836,2025-10-30,CUS-0317,Returning,East,Bhubaneswar,Beverages,Cold Coffee,1,189.52,0.15,161.09,6698,6.77,4.3,Net Banking,Mobile App,7.0,No,Repeat customer
+ORD-00837,2025-07-10,CUS-0354,Loyal,South,Hyderabad,Beverages,Masala Chai,1,70.63,0.2,56.5,4952,6.04,4.4,Debit Card,Marketplace,5.0,No,Gift order
+ORD-00838,2025-01-21,CUS-0023,Loyal,North,Jaipur,Pantry,Granola Pack,4,251.62,0.05,956.16,12463,3.68,4.6,UPI,Website,5.0,No,On-time delivery
+ORD-00839,2025-12-31,CUS-0317,New,West,Nashik,Bakery,Butter Croissant,2,143.24,0.2,229.18,1436,3.48,4.3,Credit Card,Website,2.0,No,   
+ORD-00840,2025-09-20,CUS-0147,Returning,East,Patna,Desserts,Fudge Brownie,1,164.38,0.05,156.16,14236,2.57,4.7,Cash,Website,,No,   
+ORD-00841,2025-10-28,CUS-0381,Business,North,Delhi,Pantry,Granola Pack,2,246.03,0.1,442.85,17820,4.67,4.0,Net Banking,Mobile App,5.0,No,On-time delivery
+ORD-00842,2025-09-26,CUS-0254,Returning,South,Bengaluru,Beverages,Cold Coffee,2,169.86,0.0,339.72,13877,9.26,4.0,Net Banking,Store,1.0,No,Gift order
+ORD-00843,2025-07-30,CUS-0016,Returning,East,Patna,Bakery,Blueberry Muffin,2,124.4,0.15,211.48,9214,6.23,4.8,UPI,Marketplace,6.0,No,Repeat customer
+ORD-00844,2025-07-14,CUS-0254,New,North,Delhi,Bakery,Blueberry Muffin,3,120.23,0.05,342.66,14648,6.03,4.5,Credit Card,Mobile App,7.0,Yes,Call before delivery
+ORD-00845,2025-10-26,CUS-0284,Business,East,Bhubaneswar,Desserts,Cheesecake Slice,7,238.25,0.0,1667.75,13818,1.45,5.0,Net Banking,Store,4.0,No,Call before delivery
+ORD-00846,2025-11-27,CUS-0240,Returning,South,Chennai,Beverages,Cold Coffee,6,186.59,0.0,1119.54,8682,4.11,3.4,Debit Card,Mobile App,2.0,No,On-time delivery
+ORD-00847,2025-06-27,CUS-0283,Loyal,North,Jaipur,Desserts,Cheesecake Slice,6,242.94,0.15,1238.99,15370,5.04,4.8,UPI,Website,6.0,Yes,Repeat customer
+ORD-00848,2025-08-17,CUS-0206,Business,South,Chennai,Desserts,Lemon Tart,3,213.28,0.0,639.84,9952,7.38,4.0,Net Banking,Website,4.0,No,Call before delivery
+ORD-00849,2025-03-10,CUS-0189,Returning,East,Patna,Desserts,Tiramisu Cup,1,251.57,0.0,251.57,9830,9.74,2.3,Cash,Mobile App,8.0,No,Repeat customer
+ORD-00850,2025-05-30,CUS-0373,New,South,Kochi,Beverages,Masala Chai,4,74.91,0.15,254.69,1668,7.07,4.3,Debit Card,Website,2.0,No,No special request
+ORD-00851,2025-07-16,CUS-0343,Business,North,Jaipur,Bakery,Blueberry Muffin,1,129.48,0.05,123.01,12595,2.13,3.8,Cash,Mobile App,2.0,No,Repeat customer
+ORD-00852,2025-08-02,CUS-0410,Returning,East,Kolkata,Beverages,Cold Coffee,6,,0.0,1168.38,6090,4.04,4.3,Cash,Mobile App,5.0,No,   
+ORD-00853,2025-01-15,CUS-0131,New,North,Delhi,Beverages,Masala Chai,3,69.19,0.1,186.81,9642,3.93,3.3,UPI,Mobile App,7.0,No,On-time delivery
+ORD-00854,2025-10-01,CUS-0143,New,West,Mumbai,Beverages,Hot Chocolate,5,160.6,0.0,803.0,5447,3.46,5.0,Net Banking,Mobile App,2.0,No,Call before delivery
+ORD-00855,2025-05-03,CUS-0393,Loyal,East,Kolkata,Pantry,Granola Pack,3,226.73,0.0,680.19,14084,1.68,4.5,Debit Card,Website,1.0,No,No special request
+ORD-00856,2025-07-02,CUS-0046,Business,South,Chennai,Desserts,Tiramisu Cup,8,282.12,0.0,2256.96,1654,5.85,3.5,Debit Card,Website,4.0,No,No special request
+ORD-00857,2025-12-12,CUS-0327,Returning,West,Mumbai,Beverages,Hot Chocolate,3,147.56,0.1,398.41,4627,3.42,3.5,Net Banking,Store,4.0,Yes,Repeat customer
+ORD-00858,2025-01-16,CUS-0089,New,East,Patna,Beverages,Hot Chocolate,7,153.5,0.15,913.32,16288,4.43,3.7,Debit Card,Website,3.0,No,Gift order
+ORD-00859,2025-01-07,CUS-0396,Business,North,Lucknow,Pantry,Almond Butter,8,415.48,0.0,3323.84,528,1.54,3.9,Credit Card,Store,7.0,No,On-time delivery
+ORD-00860,2025-05-07,CUS-0388,Loyal,East,Kolkata,Pantry,Arabica Coffee Beans,7,531.21,0.05,3532.55,1052,5.34,4.1,Credit Card,Store,3.0,No,Repeat customer
+ORD-00861,2025-10-05,CUS-0171,Returning,East,Ranchi,Beverages,Masala Chai,2,71.48,0.0,142.96,2499,4.18,3.2,Cash,Marketplace,4.0,No,Call before delivery
+ORD-00862,2025-09-18,CUS-0040,,West,Nashik,Desserts,Cheesecake Slice,8,245.54,0.0,1964.32,15146,7.23,4.3,Credit Card,Store,1.0,No,Gift order
+ORD-00863,2025-08-28,CUS-0310,Business,South,Chennai,Desserts,Lemon Tart,7,203.26,0.05,1351.68,1587,2.52,2.6,Debit Card,Mobile App,8.0,No,No special request
+ORD-00864,2025-08-11,CUS-0389,Loyal,South,Chennai,Pantry,Almond Butter,5,397.99,0.15,1691.46,14316,5.12,4.8,UPI,Website,8.0,No,No special request
+ORD-00865,2025-07-21,CUS-0123,Business,East,Ranchi,Desserts,Cheesecake Slice,6,239.19,0.15,1219.87,8213,2.35,4.6,Net Banking,Mobile App,9.0,No,On-time delivery
+ORD-00866,2025-09-27,CUS-0400,New,South,Hyderabad,Beverages,Cold Coffee,5,186.26,0.0,931.3,14867,4.0,4.8,Net Banking,Mobile App,6.0,No,Gift order
+ORD-00867,2025-10-29,CUS-0322,Business,North,Jaipur,Beverages,Fresh Lime Soda,2,104.35,0.0,208.7,9836,2.14,4.7,UPI,Mobile App,5.0,No,Gift order
+ORD-00868,2025-03-04,CUS-0230,Loyal,East,Bhubaneswar,Beverages,Cold Coffee,5,198.67,0.1,894.01,13985,2.07,4.4,Net Banking,Mobile App,8.0,No,   
+ORD-00869,2025-01-07,CUS-0192,Business,West,Surat,Pantry,Almond Butter,8,413.64,0.0,3309.12,5272,3.59,4.9,Debit Card,Marketplace,6.0,No,Repeat customer
+ORD-00870,2025-10-26,CUS-0335,Business,East,Kolkata,Desserts,Lemon Tart,5,211.62,0.0,1058.1,15814,2.67,3.4,Net Banking,Mobile App,6.0,No,   
+ORD-00871,2025-02-08,CUS-0203,Business,West,Pune,Desserts,Cheesecake Slice,5,234.62,0.1,1055.79,5627,2.7,4.6,Credit Card,Mobile App,8.0,No,   
+ORD-00872,2025-02-03,CUS-0325,Business,South,Kochi,Bakery,Butter Croissant,4,146.14,0.1,526.1,1112,3.1,2.7,UPI,Store,9.0,No,No special request
+ORD-00873,2025-09-07,CUS-0111,Business,South,Chennai,Desserts,Tiramisu Cup,4,284.23,0.0,1136.92,17118,1.55,2.9,Debit Card,Mobile App,5.0,No,   
+ORD-00874,2025-03-11,CUS-0131,Business,East,Kolkata,Desserts,Fudge Brownie,7,153.7,0.0,1075.9,13910,7.87,4.6,Credit Card,Mobile App,6.0,No,Call before delivery
+ORD-00875,2025-01-21,CUS-0304,Business,South,Chennai,Pantry,Arabica Coffee Beans,3,544.9,0.15,1389.49,6673,7.12,4.8,UPI,Store,4.0,No,   
+ORD-00876,2025-10-04,CUS-0060,New,West,Surat,Pantry,Granola Pack,8,264.46,0.0,2115.68,11739,2.08,4.2,Debit Card,Website,9.0,No,   
+ORD-00877,2025-03-27,CUS-0216,Returning,West,Mumbai,Desserts,Cheesecake Slice,4,230.03,0.1,828.11,2998,4.97,4.7,Cash,Marketplace,1.0,No,On-time delivery
+ORD-00878,2025-07-13,CUS-0414,Loyal,East,Kolkata,Beverages,Hot Chocolate,4,152.08,0.05,577.9,15422,9.4,4.8,Debit Card,Mobile App,8.0,Yes,   
+ORD-00879,2025-11-17,CUS-0356,Loyal,South,Hyderabad,Pantry,Wildflower Honey,2,325.78,0.2,521.25,9040,9.39,5.0,Credit Card,Store,4.0,No,Gift order
+ORD-00880,2025-07-22,CUS-0003,Loyal,East,Bhubaneswar,Beverages,Hot Chocolate,1,154.53,0.05,146.8,16103,8.06,3.6,Net Banking,Store,9.0,No,No special request
+ORD-00881,2025-01-11,CUS-0401,New,North,Lucknow,Bakery,Sourdough Loaf,6,303.67,0.15,1548.72,9976,3.55,3.2,UPI,Website,9.0,No,Gift order
+ORD-00882,2025-11-03,CUS-0396,Loyal,North,Delhi,Desserts,Tiramisu Cup,7,253.78,0.1,1598.81,3672,1.69,4.2,Net Banking,Store,3.0,Yes,Call before delivery
+ORD-00883,2025-11-20,CUS-0157,Loyal,South,Bengaluru,Pantry,Granola Pack,1,226.89,0.05,215.55,7721,3.57,4.0,Net Banking,Marketplace,8.0,No,   
+ORD-00884,2025-09-11,CUS-0139,Business,South,Kochi,Pantry,Arabica Coffee Beans,8,522.48,0.05,3970.85,17977,6.77,4.5,Debit Card,Marketplace,7.0,Yes,Repeat customer
+ORD-00885,2025-04-05,CUS-0295,Returning,North,Jaipur,Bakery,Butter Croissant,5,153.72,0.1,691.74,6452,4.47,4.3,Net Banking,Store,3.0,No,Call before delivery
+ORD-00886,2025-10-31,CUS-0093,Loyal,West,Surat,Beverages,Masala Chai,1,65.57,0.0,65.57,3480,6.74,4.5,Debit Card,Website,8.0,No,On-time delivery
+ORD-00887,2025-02-24,CUS-0095,Loyal,East,Patna,Pantry,Almond Butter,5,431.71,0.2,1726.84,10596,3.9,4.0,Credit Card,Website,6.0,No,   
+ORD-00888,2025-02-14,CUS-0117,Loyal,West,,Desserts,Lemon Tart,6,223.36,0.1,1206.14,5696,3.71,5.0,UPI,Website,4.0,No,   
+ORD-00889,2025-08-31,CUS-0046,Business,East,Bhubaneswar,Beverages,Masala Chai,1,77.47,0.0,77.47,13726,7.6,5.0,Credit Card,Website,1.0,No,Gift order
+ORD-00890,2025-11-07,CUS-0342,Business,North,Delhi,Pantry,Almond Butter,5,399.91,0.15,1699.62,7042,2.59,2.8,Cash,Marketplace,8.0,No,   
+ORD-00891,2025-07-01,CUS-0063,Loyal,South,Chennai,Beverages,Cold Coffee,6,166.77,0.1,900.56,164,6.08,5.0,Credit Card,Mobile App,6.0,No,   
+ORD-00892,2025-01-26,CUS-0335,Returning,North,Lucknow,Desserts,Fudge Brownie,7,159.37,0.0,1115.59,16580,2.6,4.1,Net Banking,Store,8.0,No,No special request
+ORD-00893,2025-01-05,CUS-0148,Loyal,North,Chandigarh,Pantry,Wildflower Honey,3,341.08,0.05,972.08,3796,8.29,4.5,Cash,Marketplace,8.0,No,   
+ORD-00894,2025-03-19,CUS-0043,New,East,Patna,Beverages,Fresh Lime Soda,3,120.5,0.0,361.5,6031,6.77,2.7,Debit Card,Website,8.0,No,   
+ORD-00895,2025-09-19,CUS-0164,Returning,West,Surat,Beverages,Cold Coffee,6,,0.0,1169.52,5584,4.66,4.2,Credit Card,Mobile App,4.0,No,Call before delivery
+ORD-00896,2025-02-27,CUS-0378,Business,North,Lucknow,Desserts,Lemon Tart,1,214.94,0.2,171.95,2293,1.52,3.7,Net Banking,Mobile App,9.0,Yes,No special request
+ORD-00897,2025-04-29,CUS-0232,Loyal,East,Bhubaneswar,Bakery,Blueberry Muffin,2,123.69,0.2,197.9,3323,3.98,4.9,Net Banking,Mobile App,5.0,No,No special request
+ORD-00898,2025-05-09,CUS-0134,Loyal,West,Mumbai,Bakery,Sourdough Loaf,8,260.53,0.1,1875.82,9588,3.96,4.2,Cash,Store,2.0,No,   
+ORD-00899,2025-01-13,CUS-0405,Business,South,Kochi,Bakery,Sourdough Loaf,7,258.72,0.15,1539.38,2916,2.99,4.4,Credit Card,Marketplace,1.0,No,   
+ORD-00900,2025-09-02,CUS-0009,New,North,Chandigarh,Beverages,Fresh Lime Soda,2,122.36,0.0,244.72,9755,1.56,5.0,Net Banking,Store,8.0,No,No special request
+ORD-00901,2025-11-10,CUS-0309,Returning,South,Hyderabad,Pantry,Granola Pack,5,259.85,0.0,1299.25,12108,6.44,3.7,UPI,Marketplace,1.0,No,No special request
+ORD-00902,2025-07-17,CUS-0033,Loyal,South,Hyderabad,Beverages,Masala Chai,1,68.8,0.15,58.48,8630,9.3,3.6,Cash,Marketplace,9.0,No,Call before delivery
+ORD-00903,2025-11-09,CUS-0127,New,East,Bhubaneswar,Bakery,Butter Croissant,5,141.92,0.05,674.12,10808,8.13,3.7,Cash,Mobile App,7.0,No,   
+ORD-00904,2025-07-07,CUS-0380,Business,South,Kochi,Desserts,Fudge Brownie,8,145.47,0.2,931.01,8884,3.91,4.2,Net Banking,Store,4.0,No,Call before delivery
+ORD-00905,2025-09-30,CUS-0108,New,East,Patna,Beverages,Masala Chai,7,68.41,0.0,478.87,3105,2.54,5.0,Net Banking,Website,9.0,No,   
+ORD-00906,2025-01-19,CUS-0025,Loyal,West,Mumbai,Bakery,Sourdough Loaf,3,275.1,0.2,660.24,17639,2.31,5.0,Net Banking,Marketplace,4.0,No,Gift order
+ORD-00907,2025-11-14,CUS-0273,Loyal,East,Bhubaneswar,Beverages,Masala Chai,4,73.3,0.15,249.22,6836,5.94,4.6,Net Banking,Mobile App,7.0,No,Gift order
+ORD-00908,2025-04-15,CUS-0248,Returning,West,Mumbai,Desserts,Tiramisu Cup,2,259.78,0.05,493.58,8471,5.07,4.1,Credit Card,Mobile App,5.0,No,   
+ORD-00909,2025-12-25,CUS-0168,Loyal,East,Patna,Pantry,Almond Butter,1,436.08,0.05,414.28,7330,9.57,4.1,Debit Card,Marketplace,6.0,No,Call before delivery
+ORD-00910,2025-09-18,CUS-0094,Returning,East,Kolkata,Beverages,Cold Coffee,5,184.67,0.0,923.35,684,4.68,4.4,Cash,Mobile App,4.0,Yes,Call before delivery
+ORD-00911,2025-05-12,CUS-0360,New,West,Nashik,Pantry,Arabica Coffee Beans,1,490.21,0.0,490.21,13736,9.27,4.3,UPI,Mobile App,8.0,No,   
+ORD-00912,2025-08-16,CUS-0121,Loyal,North,Chandigarh,Pantry,Wildflower Honey,1,315.12,0.15,267.85,16296,8.99,4.9,Cash,Website,1.0,No,   
+ORD-00913,2025-06-09,CUS-0295,Returning,South,Bengaluru,Beverages,Hot Chocolate,7,156.71,0.05,1042.12,10346,4.83,4.5,Cash,Marketplace,1.0,No,On-time delivery
+ORD-00914,2025-08-02,CUS-0090,Returning,South,Hyderabad,Bakery,Sourdough Loaf,7,311.9,0.2,1746.64,5300,8.05,1.9,Debit Card,Store,2.0,No,On-time delivery
+ORD-00915,2025-08-25,CUS-0150,Business,West,Mumbai,Bakery,Sourdough Loaf,6,312.45,0.15,1593.49,5667,6.36,3.7,UPI,Store,3.0,Yes,Call before delivery
+ORD-00916,2025-11-25,CUS-0083,New,West,Mumbai,Pantry,Wildflower Honey,8,316.02,0.2,2022.53,4717,7.35,4.2,UPI,Website,1.0,No,On-time delivery
+ORD-00917,2025-04-15,CUS-0054,Loyal,West,Mumbai,Bakery,Chocolate Cake,8,608.25,0.0,4866.0,1455,1.18,4.6,Cash,Marketplace,,No,Gift order
+ORD-00918,2025-06-11,CUS-0250,Loyal,East,Bhubaneswar,Desserts,Lemon Tart,2,208.64,0.0,417.28,10230,5.06,4.1,Debit Card,Mobile App,9.0,No,On-time delivery
+ORD-00919,2025-06-25,CUS-0305,Returning,North,Delhi,Bakery,Sourdough Loaf,1,276.41,0.05,262.59,12373,9.79,3.8,Cash,Mobile App,8.0,No,   
+ORD-00920,2025-05-07,CUS-0402,Returning,West,Nashik,Beverages,Cold Coffee,4,188.78,0.0,755.12,11256,7.75,2.4,Debit Card,Website,3.0,No,Repeat customer
+ORD-00921,2025-08-15,CUS-0333,Business,West,Surat,Desserts,Fudge Brownie,4,148.23,0.15,503.98,5502,8.33,4.5,UPI,Mobile App,9.0,No,   
+ORD-00922,2025-03-08,CUS-0142,Business,South,Hyderabad,Bakery,Chocolate Cake,1,675.14,0.15,573.87,15902,5.8,3.7,Debit Card,Store,6.0,Yes,Gift order
+ORD-00923,2025-07-27,CUS-0386,Business,North,Delhi,Desserts,Fudge Brownie,8,144.81,0.1,1042.63,7521,5.13,4.4,Cash,Website,7.0,No,   
+ORD-00924,2025-04-11,CUS-0326,New,West,Pune,Beverages,Cold Coffee,5,199.17,0.05,946.06,1756,7.36,4.4,Net Banking,Mobile App,3.0,No,   
+ORD-00925,2025-09-07,CUS-0113,Loyal,North,Jaipur,Beverages,Hot Chocolate,2,154.89,0.0,309.78,12551,4.36,3.7,UPI,Mobile App,3.0,No,Gift order
+ORD-00926,2025-10-10,CUS-0129,New,West,Nashik,Bakery,Chocolate Cake,6,678.48,0.0,4070.88,8074,8.81,4.0,UPI,Store,1.0,No,Repeat customer
+ORD-00927,2025-03-29,CUS-0375,Returning,West,Surat,Bakery,Chocolate Cake,4,672.07,0.05,2553.87,5054,7.24,4.0,Net Banking,Mobile App,4.0,No,Call before delivery
+ORD-00928,2025-11-28,CUS-0295,Loyal,West,Nashik,Beverages,Hot Chocolate,1,154.93,0.05,147.18,16862,7.81,4.1,Net Banking,Store,9.0,No,   
+ORD-00929,2025-04-11,CUS-0228,Loyal,North,Delhi,Beverages,Masala Chai,2,73.92,0.0,147.84,13760,4.58,4.7,Debit Card,Store,4.0,No,No special request
+ORD-00930,2025-11-12,CUS-0055,Business,West,Mumbai,Bakery,Chocolate Cake,6,638.71,0.1,3449.03,2551,6.24,4.5,UPI,Store,2.0,No,Repeat customer
+ORD-00931,2025-04-13,CUS-0023,New,North,Delhi,Bakery,Blueberry Muffin,2,128.92,0.0,257.84,17542,3.32,4.2,UPI,Website,3.0,No,   
+ORD-00932,2025-04-11,CUS-0002,New,West,Mumbai,Bakery,Blueberry Muffin,2,113.18,0.15,192.41,10504,7.23,4.4,Net Banking,Store,7.0,Yes,Gift order
+ORD-00933,2025-07-03,CUS-0404,Loyal,South,Kochi,Bakery,Blueberry Muffin,8,119.46,0.15,812.33,9911,2.37,2.9,Credit Card,Marketplace,5.0,No,   
+ORD-00934,2025-10-07,CUS-0216,Business,West,Nashik,Pantry,Wildflower Honey,8,340.22,0.0,2721.76,2684,1.6,3.7,Net Banking,Store,3.0,No,   
+ORD-00935,2025-02-28,CUS-0089,Loyal,South,Bengaluru,Desserts,Lemon Tart,5,195.74,0.2,782.96,6945,1.86,5.0,Net Banking,Mobile App,5.0,No,On-time delivery
+ORD-00936,2025-05-17,CUS-0048,Loyal,North,Jaipur,Beverages,Hot Chocolate,7,153.36,0.15,912.49,16363,1.25,4.6,UPI,Marketplace,4.0,No,Gift order
+ORD-00937,2025-01-12,CUS-0124,New,North,Chandigarh,Pantry,Arabica Coffee Beans,7,500.92,0.2,2805.15,566,2.05,4.3,Cash,Mobile App,9.0,No,   
+ORD-00938,2025-04-09,CUS-0047,Business,East,Patna,Desserts,Cheesecake Slice,3,228.49,0.05,651.2,169,5.67,3.7,Net Banking,Store,2.0,No,   
+ORD-00939,2025-03-15,CUS-0134,Returning,North,Delhi,Beverages,Masala Chai,4,64.94,0.2,207.81,9092,8.94,4.6,Cash,Marketplace,1.0,No,No special request
+ORD-00940,2025-09-05,CUS-0145,Business,East,Ranchi,Desserts,Fudge Brownie,1,150.93,0.15,128.29,12480,5.63,5.0,UPI,Marketplace,3.0,No,Gift order
+ORD-00941,2025-04-21,CUS-0129,Returning,East,Bhubaneswar,Bakery,Chocolate Cake,1,694.69,0.05,659.96,16593,1.76,4.0,Net Banking,Website,1.0,No,On-time delivery
+ORD-00942,2025-02-23,CUS-0278,Business,West,Surat,Pantry,Arabica Coffee Beans,7,548.96,0.1,3458.45,10745,1.42,2.4,Debit Card,Website,2.0,No,   
+ORD-00943,2025-12-19,CUS-0003,New,North,Jaipur,Pantry,Arabica Coffee Beans,1,553.1,0.05,525.45,15001,2.02,4.4,Credit Card,Mobile App,4.0,No,No special request
+ORD-00944,2025-03-14,CUS-0268,Business,South,Chennai,Bakery,Chocolate Cake,1,724.43,0.15,615.77,14536,8.66,4.4,Credit Card,Website,8.0,No,   
+ORD-00945,2025-11-16,CUS-0064,Business,South,Kochi,Pantry,Granola Pack,4,236.9,0.0,947.6,11031,8.95,2.6,Credit Card,Website,5.0,Yes,Repeat customer
+ORD-00946,2025-03-11,CUS-0261,Loyal,West,Surat,Pantry,Wildflower Honey,7,297.08,0.15,1767.63,6087,6.36,4.1,Credit Card,Store,8.0,No,On-time delivery
+ORD-00947,2025-08-17,CUS-0266,Business,West,Pune,Pantry,Wildflower Honey,7,311.89,0.15,1855.75,4696,1.57,3.6,Net Banking,Mobile App,5.0,No,   
+ORD-00948,2025-09-30,CUS-0254,New,West,Mumbai,Desserts,Tiramisu Cup,6,284.65,0.05,1622.5,839,1.44,4.5,Net Banking,Marketplace,4.0,No,   
+ORD-00949,2025-08-17,CUS-0282,Returning,East,Kolkata,Desserts,Lemon Tart,8,231.44,0.0,1851.52,9138,6.37,3.0,Cash,Website,9.0,No,Call before delivery
+ORD-00950,2025-02-10,CUS-0187,,East,Kolkata,Desserts,Cheesecake Slice,2,246.47,0.0,492.94,11222,6.91,4.0,Debit Card,Website,6.0,No,No special request
+ORD-00951,2025-12-01,CUS-0011,Business,North,Chandigarh,Beverages,Fresh Lime Soda,4,112.28,0.0,449.12,13521,4.82,4.0,UPI,Website,2.0,No,Repeat customer
+ORD-00952,2025-11-01,CUS-0195,Returning,East,Patna,Pantry,Almond Butter,4,365.87,0.2,1170.78,1966,8.47,4.3,Cash,Store,5.0,No,Repeat customer
+ORD-00953,2025-09-05,CUS-0254,Business,North,Chandigarh,Desserts,Fudge Brownie,1,155.38,0.05,147.61,6632,6.01,4.4,Debit Card,Website,7.0,No,Call before delivery
+ORD-00954,2025-07-16,CUS-0087,New,North,Delhi,Desserts,Lemon Tart,8,216.84,0.0,1734.72,4618,4.32,4.8,Cash,Website,8.0,No,On-time delivery
+ORD-00955,2025-02-28,CUS-0263,Business,North,Lucknow,Bakery,Blueberry Muffin,5,111.61,0.15,474.34,7699,4.16,4.2,Cash,Website,9.0,No,Call before delivery
+ORD-00956,2025-11-14,CUS-0287,New,North,Jaipur,Bakery,Blueberry Muffin,3,131.17,0.2,314.81,13240,3.61,3.9,UPI,Marketplace,7.0,No,Call before delivery
+ORD-00957,2025-09-23,CUS-0099,Business,South,Chennai,Beverages,Cold Coffee,5,189.3,0.15,804.52,5390,5.22,4.1,Credit Card,Website,3.0,No,No special request
+ORD-00958,2025-06-09,CUS-0053,New,East,Bhubaneswar,Desserts,Fudge Brownie,5,143.19,0.0,715.95,10314,4.02,4.4,Credit Card,Mobile App,6.0,No,No special request
+ORD-00959,2025-09-16,CUS-0361,Business,North,Chandigarh,Pantry,Wildflower Honey,8,344.77,0.2,2206.53,10012,8.37,5.0,Net Banking,Store,5.0,No,No special request
+ORD-00960,2025-07-28,CUS-0396,Returning,North,Lucknow,Desserts,Lemon Tart,8,231.29,0.15,1572.77,2518,8.81,5.0,Cash,Website,4.0,No,   
+ORD-00961,2025-05-22,CUS-0258,Business,South,Hyderabad,Beverages,Masala Chai,6,70.38,0.05,401.17,9589,8.46,4.7,Debit Card,Mobile App,3.0,No,   
+ORD-00962,2025-10-21,CUS-0253,Loyal,South,Chennai,Pantry,Granola Pack,4,223.96,0.15,761.46,14741,8.76,3.4,Debit Card,Mobile App,7.0,No,Repeat customer
+ORD-00963,2025-07-09,CUS-0315,Business,West,Pune,Bakery,Sourdough Loaf,1,269.59,0.0,269.59,16047,8.48,5.0,Net Banking,Marketplace,1.0,No,On-time delivery
+ORD-00964,2025-02-01,CUS-0207,Business,North,Lucknow,Bakery,Butter Croissant,8,141.25,0.0,1130.0,5526,7.92,4.1,Net Banking,Website,2.0,Yes,Gift order
+ORD-00965,2025-10-16,CUS-0406,Loyal,East,Bhubaneswar,Desserts,Cheesecake Slice,2,232.08,0.0,464.16,16927,5.63,3.4,Debit Card,Mobile App,2.0,No,Call before delivery
+ORD-00966,2025-09-02,CUS-0149,Business,North,Jaipur,Desserts,Lemon Tart,8,220.88,0.15,1501.98,10748,9.46,4.3,UPI,Website,6.0,No,No special request
+ORD-00967,2025-04-16,CUS-0159,Loyal,North,Jaipur,Beverages,Cold Coffee,3,169.3,0.05,482.5,9648,1.86,3.5,UPI,Marketplace,3.0,No,On-time delivery
+ORD-00968,2025-08-09,CUS-0109,Business,East,Ranchi,Beverages,Masala Chai,5,72.1,0.2,288.4,15620,6.15,4.7,Cash,Marketplace,5.0,Yes,No special request
+ORD-00969,2025-02-01,CUS-0272,New,East,Kolkata,Pantry,Wildflower Honey,7,338.09,0.1,2129.97,916,4.44,2.6,UPI,Website,1.0,No,On-time delivery
+ORD-00970,2025-05-29,CUS-0142,Returning,West,Mumbai,Pantry,Arabica Coffee Beans,1,505.44,0.0,505.44,7716,2.05,4.3,UPI,Website,2.0,Yes,No special request
+ORD-00971,2025-02-14,CUS-0354,Business,East,Patna,Bakery,Blueberry Muffin,2,126.42,0.0,252.84,17739,7.26,3.6,Debit Card,Website,9.0,No,Call before delivery
+ORD-00972,2025-07-11,CUS-0230,Returning,South,Kochi,Pantry,Almond Butter,5,399.5,0.0,1997.5,6762,5.42,3.9,Credit Card,Store,3.0,No,Gift order
+ORD-00973,2025-11-22,CUS-0323,Returning,South,Bengaluru,Bakery,Chocolate Cake,8,614.52,0.15,4178.74,11162,7.3,4.0,Net Banking,Website,4.0,Yes,   
+ORD-00974,2025-12-18,CUS-0279,Returning,South,Hyderabad,Desserts,Tiramisu Cup,1,274.74,0.0,274.74,17385,2.85,2.5,Credit Card,Marketplace,3.0,Yes,Call before delivery
+ORD-00975,2025-02-15,CUS-0175,Loyal,North,Lucknow,Desserts,Cheesecake Slice,7,260.26,0.1,1639.64,8327,3.81,3.3,Cash,Website,4.0,No,On-time delivery
+ORD-00976,2025-02-22,CUS-0283,Returning,North,Chandigarh,Pantry,Arabica Coffee Beans,7,553.48,0.05,3680.64,6654,4.16,4.6,Debit Card,Website,3.0,No,No special request
+ORD-00977,2025-07-24,CUS-0116,Loyal,North,Chandigarh,Pantry,Wildflower Honey,8,307.3,0.0,2458.4,6982,3.79,4.8,Net Banking,Marketplace,2.0,No,No special request
+ORD-00978,2025-06-13,CUS-0071,New,South,Chennai,Desserts,Lemon Tart,1,194.48,0.05,184.76,1991,9.57,4.0,Debit Card,Website,7.0,No,   
+ORD-00979,2025-07-17,CUS-0023,Returning,West,Pune,Desserts,Tiramisu Cup,6,274.51,0.0,1647.06,14902,1.78,5.0,Cash,Marketplace,9.0,No,On-time delivery
+ORD-00980,2025-04-30,CUS-0141,Returning,East,Patna,Desserts,Tiramisu Cup,5,271.8,0.05,1291.05,11664,8.69,4.1,Debit Card,Marketplace,9.0,No,Repeat customer
+ORD-00981,2025-02-18,CUS-0339,Returning,West,Surat,Beverages,Cold Coffee,2,181.86,0.0,363.72,4620,9.63,5.0,Cash,Mobile App,4.0,No,On-time delivery
+ORD-00982,2025-05-07,CUS-0099,Returning,North,Chandigarh,Desserts,Cheesecake Slice,6,222.03,0.0,1332.18,3376,4.64,4.0,Debit Card,Store,5.0,No,Repeat customer
+ORD-00983,2025-06-17,CUS-0112,Business,East,Bhubaneswar,Desserts,Tiramisu Cup,5,277.74,0.0,1388.7,6177,1.28,4.7,Net Banking,Store,5.0,No,   
+ORD-00984,2025-05-26,CUS-0163,New,North,Jaipur,Bakery,Blueberry Muffin,2,117.29,0.15,199.39,1205,3.08,4.3,Net Banking,Mobile App,2.0,No,Gift order
+ORD-00985,2025-02-26,CUS-0271,Loyal,East,Bhubaneswar,Bakery,Chocolate Cake,7,633.93,0.0,4437.51,5522,6.47,4.7,Debit Card,Mobile App,9.0,No,   
+ORD-00986,2025-10-20,CUS-0110,Business,West,Surat,Bakery,Sourdough Loaf,4,263.99,0.0,1055.96,15268,9.3,4.1,Net Banking,Marketplace,1.0,No,Gift order
+ORD-00987,2025-03-11,CUS-0310,Returning,North,Jaipur,Pantry,Almond Butter,5,365.27,0.05,1735.03,4923,6.68,3.3,UPI,Mobile App,1.0,No,No special request
+ORD-00988,2025-05-29,CUS-0310,Loyal,West,Nashik,Pantry,Almond Butter,2,389.89,0.2,623.82,3345,1.14,3.5,UPI,Marketplace,9.0,No,On-time delivery
+ORD-00989,2025-02-11,CUS-0239,Returning,West,Surat,Beverages,Cold Coffee,3,180.11,0.1,486.3,1686,3.7,3.6,Net Banking,Website,4.0,Yes,   
+ORD-00990,2025-09-23,CUS-0101,Business,East,Bhubaneswar,Desserts,Lemon Tart,5,218.52,0.2,874.08,6707,2.55,4.2,Cash,Marketplace,3.0,No,   
+ORD-00991,2025-05-16,CUS-0336,New,North,Jaipur,Bakery,Sourdough Loaf,8,307.8,0.1,2216.16,17352,8.88,4.4,Net Banking,Website,3.0,No,   
+ORD-00992,2025-10-31,CUS-0151,Returning,West,Nashik,Beverages,Fresh Lime Soda,8,111.06,0.15,755.21,10716,5.58,4.4,Net Banking,Mobile App,3.0,No,   
+ORD-00993,2025-12-18,CUS-0211,Loyal,East,Kolkata,Pantry,Granola Pack,8,257.84,0.2,1650.18,2868,8.25,4.4,Debit Card,Website,1.0,No,Gift order
+ORD-00994,2025-12-13,CUS-0416,New,South,Hyderabad,Pantry,Wildflower Honey,1,354.14,0.0,354.14,17159,8.9,3.6,Cash,Store,3.0,No,Repeat customer
+ORD-00995,2025-11-10,CUS-0250,Loyal,West,Pune,Bakery,Chocolate Cake,2,673.46,0.0,1346.92,6416,8.35,3.4,Net Banking,Store,5.0,No,On-time delivery
+ORD-00996,2025-04-26,CUS-0108,Business,West,Pune,Bakery,Sourdough Loaf,8,305.82,0.0,2446.56,11675,7.24,4.2,UPI,Marketplace,4.0,No,No special request
+ORD-00997,2025-12-03,CUS-0370,Business,South,Kochi,Pantry,Granola Pack,8,253.67,0.1,1826.42,10047,2.13,5.0,Credit Card,Marketplace,7.0,No,On-time delivery
+ORD-00998,2025-08-01,CUS-0294,Business,East,Ranchi,Bakery,Blueberry Muffin,3,,0.1,311.85,14170,5.67,4.4,UPI,Store,9.0,No,   
+ORD-00999,2025-01-01,CUS-0230,New,West,Surat,Pantry,Wildflower Honey,4,339.82,0.1,1223.35,6935,8.61,5.0,Net Banking,Mobile App,5.0,No,   
+ORD-01000,2025-05-04,CUS-0016,Business,East,Bhubaneswar,Desserts,Fudge Brownie,2,160.39,0.2,256.62,11791,3.71,3.8,Net Banking,Store,2.0,No,No special request
+ORD-00013,2025-03-28,CUS-0057,Business,South,Kochi,Desserts,Tiramisu Cup,1,252.77,0.0,252.77,271,9.18,4.3,Cash,Website,9.0,No,Call before delivery
+ORD-00088,2025-09-12,CUS-0166,Returning,West,Surat,Beverages,Fresh Lime Soda,4,121.42,0.15,412.83,12923,4.68,4.2,Credit Card,Mobile App,9.0,No,No special request
+ORD-00154,2025-04-21,CUS-0301,Returning,South,Chennai,Desserts,Lemon Tart,1,231.21,0.0,231.21,13328,8.11,4.9,Net Banking,Website,6.0,No,Gift order
+ORD-00245,2025-09-01,CUS-0009,Loyal,South,Bengaluru,Beverages,Hot Chocolate,1,149.5,0.0,149.5,17158,9.53,5.0,Cash,Marketplace,7.0,No,   
+ORD-00377,2025-01-10,CUS-0221,New,East,Kolkata,Bakery,Chocolate Cake,4,612.16,0.15,2081.34,10651,4.92,4.8,Debit Card,Mobile App,1.0,No,On-time delivery
+ORD-00502,2025-06-13,CUS-0153,Returning,North,Jaipur,Desserts,Lemon Tart,3,230.17,0.15,586.93,657,3.05,4.4,Net Banking,Marketplace,7.0,No,Gift order
+ORD-00729,2025-12-03,CUS-0269,Returning,East,Bhubaneswar,Pantry,Arabica Coffee Beans,2,509.05,0.0,1018.1,6131,6.35,5.0,Credit Card,Marketplace,1.0,No,On-time delivery
+ORD-00920,2025-05-07,CUS-0402,Returning,West,Nashik,Beverages,Cold Coffee,4,188.78,0.0,755.12,11256,7.75,2.4,Debit Card,Website,3.0,No,Repeat customer
