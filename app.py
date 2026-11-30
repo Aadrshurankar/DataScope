@@ -73,6 +73,15 @@ def open_metric(index):
 st.markdown("""
 <style>
 .stApp { background:#12101A; color:#F3EFF8; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; overflow:hidden !important; height:100vh; color-scheme:dark; }
+/* Keep the select arrow black on the white dropdown fields, including React Aria selects. */
+#root [data-testid="stSelectbox"] [role="combobox"] { position:relative !important; color-scheme:light !important; }
+#root [data-testid="stSelectbox"] [role="combobox"] svg { opacity:0 !important; }
+#root [data-testid="stSelectbox"] [role="combobox"]::after {
+  content:"" !important; position:absolute !important; right:16px !important; top:50% !important;
+  width:8px !important; height:8px !important; border-right:2px solid #000 !important;
+  border-bottom:2px solid #000 !important; transform:translateY(-70%) rotate(45deg) !important;
+  pointer-events:none !important; z-index:10 !important;
+}
 html, body { max-width:100%; overflow-x:hidden !important; }
 #data-preview { scroll-margin-top:18px; }
 header[data-testid="stHeader"] { display:none !important; height:0 !important; min-height:0 !important; }
@@ -657,9 +666,10 @@ else:
     .stApp [data-testid="stNumberInput"] [data-baseweb="input"] > div,
     .stApp [data-testid="stDateInput"] [data-baseweb="input"] > div,
     .stApp [data-testid="stTimeInput"] [data-baseweb="input"] > div { background:#211D2B !important; border:1px solid #514362 !important; }
-    .stApp [data-testid="stTextInput"] input, .stApp [data-testid="stSelectbox"] *,
+    .stApp [data-testid="stTextInput"] input,
     .stApp [data-testid="stNumberInput"] input, .stApp [data-testid="stDateInput"] input,
     .stApp [data-testid="stTimeInput"] input { color:#F3EFF8 !important; }
+    .stApp [data-testid="stSelectbox"] * { color:#000000 !important; }
     .stApp [data-testid="stTextInput"] input::placeholder { color:#A99DB8 !important; opacity:1; }
     [data-testid="stDataFrame"], [data-testid="stMetric"] { background:#211D2B !important; border-color:#51465F !important; }
     [data-testid="stDataFrame"], [data-testid="stDataFrame"] .glideDataEditor {
@@ -672,6 +682,30 @@ else:
     .stApp [data-testid="stSelectbox"] [role="combobox"] { color:#172033 !important; opacity:1 !important; }
     .stApp [data-testid="stSelectbox"] [role="combobox"] *,
     .stApp [data-testid="stSelectbox"] [data-baseweb="select"] span { color:#172033 !important; opacity:1 !important; }
+    .stApp [data-testid="stSelectbox"] [data-baseweb="select"],
+    .stApp [data-testid="stSelectbox"] [role="combobox"],
+    .stApp [data-testid="stSelectbox"] select { color-scheme:light !important; }
+    .stApp [data-testid="stSelectbox"] [data-baseweb="select"] svg,
+    .stApp [data-testid="stSelectbox"] [data-baseweb="select"] svg * { color:#000000 !important; fill:#000000 !important; stroke:#000000 !important; opacity:1 !important; filter:brightness(0) !important; }
+    .stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div { position:relative !important; }
+    .stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div > div:last-child svg { opacity:0 !important; }
+    .stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div::after {
+      content:"" !important; position:absolute !important; right:16px !important; top:50% !important;
+      width:8px !important; height:8px !important; border-right:2px solid #000000 !important;
+      border-bottom:2px solid #000000 !important; transform:translateY(-70%) rotate(45deg) !important;
+      pointer-events:none !important; z-index:3 !important;
+    }
+    /* Current Streamlit selectboxes use a React Aria combobox rather than BaseWeb. */
+    .stApp [data-testid="stSelectbox"] [role="combobox"] {
+      position:relative !important; color-scheme:light !important; }
+    .stApp [data-testid="stSelectbox"] [role="combobox"] svg,
+    .stApp [data-testid="stSelectbox"] [role="combobox"] svg * { opacity:0 !important; }
+    .stApp [data-testid="stSelectbox"] [role="combobox"]::after {
+      content:"" !important; position:absolute !important; right:16px !important; top:50% !important;
+      width:8px !important; height:8px !important; border-right:2px solid #000000 !important;
+      border-bottom:2px solid #000000 !important; transform:translateY(-70%) rotate(45deg) !important;
+      pointer-events:none !important; z-index:5 !important;
+    }
     .stApp .st-key-search_data [data-baseweb="base-input"],
     .stApp .st-key-search_data input { background:#FFFFFF !important; color:#000000 !important; }
     .stApp .st-key-search_data [data-baseweb="base-input"] { border:0 !important; box-shadow:none !important; }
