@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">DataScope — understand your data</title>
+  <desc id="desc">A purple and teal data dashboard illustration with a chart and dataset cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171326"/>
+      <stop offset=".55" stop-color="#252039"/>
+      <stop offset="1" stop-color="#102b32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b794ff"/>
+      <stop offset="1" stop-color="#57e0c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="1000" cy="35" r="190" fill="#7c4dff" opacity=".08"/>
+  <circle cx="1110" cy="260" r="170" fill="#57e0c2" opacity=".08"/>
+  <path d="M0 238c182-80 267 45 436-14 147-51 213-25 319 15v61H0z" fill="#a77bff" opacity=".08"/>
+  <g transform="translate(66 67)">
+    <rect width="166" height="166" rx="34" fill="#34284d" stroke="#8e6bc4" stroke-width="2"/>
+    <rect x="34" y="89" width="20" height="42" rx="6" fill="#a77bff"/>
+    <rect x="71" y="62" width="20" height="69" rx="6" fill="#ba8fff"/>
+    <rect x="108" y="39" width="20" height="92" rx="6" fill="#57e0c2"/>
+    <path d="M29 137h108" stroke="#d9c9fa" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  </g>
+  <text x="278" y="126" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="61" font-weight="750" letter-spacing="-2">Data<tspan fill="url(#accent)">Scope</tspan></text>
+  <text x="281" y="171" fill="#d7cfe8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Make every dataset easier to understand.</text>
+  <g transform="translate(284 204)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">
+    <rect width="104" height="32" rx="16" fill="#42345b"/><text x="52" y="21" text-anchor="middle" fill="#e8dcff">PREVIEW</text>
+    <rect x="116" width="113" height="32" rx="16" fill="#234b4b"/><text x="172" y="21" text-anchor="middle" fill="#bcf7e9">QUALITY</text>
+    <rect x="241" width="102" height="32" rx="16" fill="#42345b"/><text x="292" y="21" text-anchor="middle" fill="#e8dcff">INSIGHTS</text>
+  </g>
+  <g transform="translate(796 55)">
+    <rect width="330" height="190" rx="19" fill="#201d2d" stroke="#655679" stroke-width="2"/>
+    <text x="25" y="37" fill="#e8e2f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="650">Dataset overview</text>
+    <g transform="translate(23 58)">
+      <rect width="82" height="102" rx="12" fill="#302b3e" stroke="#78648f"/>
+      <rect x="96" width="82" height="102" rx="12" fill="#302b3e" stroke="#78648f"/>
+      <rect x="192" width="82" height="102" rx="12" fill="#302b3e" stroke="#78648f"/>
+      <text x="41" y="41" fill="#bfa3ff" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">128</text>
+      <text x="137" y="41" fill="#68e0c2" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">12</text>
+      <text x="233" y="41" fill="#ffbf75" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">03</text>
+      <text x="41" y="72" fill="#c8c0d4" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">ROWS</text>
+      <text x="137" y="72" fill="#c8c0d4" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">COLUMNS</text>
+      <text x="233" y="72" fill="#c8c0d4" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">ISSUES</text>
+    </g>
+  </g>
+</svg>
