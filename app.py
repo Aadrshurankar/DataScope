@@ -1417,7 +1417,12 @@ st.markdown("""
   .st-key-overview_metrics_row [data-testid="stHorizontalBlock"] > [data-testid="column"] {
     width:auto !important; min-width:0 !important; max-width:none !important; flex:none !important;
   }
-  .site-footer { grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+  .stApp div[data-testid="stHorizontalBlock"]:has(.site-footer-section) {
+    display:grid !important; grid-template-columns:repeat(3,minmax(0,1fr)) !important; gap:16px !important;
+  }
+  .stApp div[data-testid="stHorizontalBlock"]:has(.site-footer-section) > [data-testid="column"] {
+    width:auto !important; min-width:0 !important; max-width:none !important; flex:none !important;
+  }
   .site-footer-section { min-width:0; overflow-wrap:anywhere; }
 }
 @media (max-width: 700px) {
@@ -1470,12 +1475,133 @@ st.markdown("""
   .stApp .st-key-download_excel_card [data-testid="stDownloadButton"] button {
     width:100% !important; max-width:100% !important;
   }
-  .site-footer { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:14px !important; }
+  .stApp div[data-testid="stHorizontalBlock"]:has(.site-footer-section) {
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:14px !important;
+  }
+  .stApp div[data-testid="stHorizontalBlock"]:has(.site-footer-section) > [data-testid="column"] {
+    width:auto !important; min-width:0 !important; max-width:none !important; flex:none !important;
+  }
+  .stApp div[data-testid="stHorizontalBlock"]:has(.site-footer-section) > [data-testid="column"] + [data-testid="column"] {
+    border-left:0 !important; padding-left:0 !important;
+  }
 }
 @media (max-width: 380px) {
-  .site-footer { grid-template-columns:minmax(0,1fr) !important; }
+  .stApp div[data-testid="stHorizontalBlock"]:has(.site-footer-section) { grid-template-columns:minmax(0,1fr) !important; }
   .st-key-quick_summary_metrics [data-testid="stMetric"],
   .st-key-quick_number_stats [data-testid="stMetric"] { padding:9px !important; }
+}
+/* Keep the fixed header clear of content and prevent narrow layouts from overflowing. */
+@media (max-width: 900px) {
+  .stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"], .block-container {
+    width:100% !important; max-width:100% !important; min-width:0 !important;
+  }
+  .block-container {
+    top:0 !important; margin-inline:auto !important;
+    padding-left:clamp(14px,3vw,28px) !important;
+    padding-right:clamp(14px,3vw,28px) !important;
+  }
+  [data-testid="stHorizontalBlock"], [data-testid="stHorizontalBlock"] > [data-testid="column"] {
+    min-width:0 !important; max-width:100% !important; box-sizing:border-box !important;
+  }
+  [data-testid="stDataFrame"], .data-table-wrap, .corr-table-wrap {
+    width:100% !important; max-width:100% !important; overflow-x:auto !important;
+  }
+  [data-testid="stPlotlyChart"], .js-plotly-plot, .plot-container {
+    width:100% !important; max-width:100% !important; min-width:0 !important;
+  }
+}
+@media (max-width: 700px) {
+  .stApp, [data-testid="stAppViewContainer"] {
+    height:100dvh !important; min-height:100dvh !important;
+  }
+  [data-testid="stMain"] {
+    margin-top:64px !important; height:calc(100dvh - 64px) !important;
+    overflow-x:hidden !important; overflow-y:auto !important;
+  }
+  .block-container { top:0 !important; padding-top:8px !important; padding-bottom:24px !important; }
+  [data-testid="stHorizontalBlock"] { max-width:100% !important; }
+  .st-key-workspace_tab [role="radio"] { min-height:44px !important; }
+  .stApp [data-testid="stButton"] button,
+  .stApp [data-testid="stDownloadButton"] button { min-height:44px !important; }
+}
+@media (max-width: 420px) {
+  .block-container { padding-left:10px !important; padding-right:10px !important; }
+  .paneltitle { font-size:16px !important; line-height:1.3 !important; }
+  .sub, .site-footer-copy, .download-card-copy { overflow-wrap:anywhere !important; }
+  [data-testid="stFileUploader"] { padding-left:9px !important; padding-right:9px !important; }
+
+  /* Make the five Dataset Overview cards easy to read on narrow phones. */
+  .st-key-overview_metrics_row [data-testid="stHorizontalBlock"] {
+    grid-template-columns:minmax(0,1fr) !important; gap:8px !important;
+  }
+  .st-key-overview_metrics_row [data-testid="stHorizontalBlock"] > [data-testid="column"] {
+    width:100% !important; min-width:0 !important; max-width:100% !important; flex:none !important;
+  }
+  .st-key-overview_metrics_row [data-testid="stButton"] button {
+    width:100% !important; height:82px !important; min-height:82px !important; padding:10px 12px !important;
+  }
+  .st-key-overview_metrics_row [data-testid="stButton"] button p {
+    top:50% !important; left:56px !important; right:96px !important;
+    transform:translateY(-50%) !important; overflow-wrap:anywhere !important;
+  }
+  .st-key-overview_metrics_row [data-testid="stButton"] button::before {
+    top:50% !important; left:12px !important; transform:translateY(-50%) !important;
+  }
+  .st-key-overview_metrics_row [data-testid="stButton"] button::after {
+    left:auto !important; right:14px !important; top:50% !important; bottom:auto !important;
+    width:auto !important; max-width:84px !important; transform:translateY(-50%) !important;
+    text-align:right !important; white-space:nowrap !important; font-size:clamp(16px,4.8vw,20px) !important;
+  }
+  .st-key-overview_metrics_row .metric {
+    min-height:82px !important; padding:10px 12px !important;
+    grid-template-columns:34px minmax(0,1fr) auto !important;
+    grid-template-rows:minmax(0,1fr) !important; column-gap:10px !important;
+  }
+  .st-key-overview_metrics_row .metric .ico { grid-column:1 !important; grid-row:1 !important; align-self:center !important; }
+  .st-key-overview_metrics_row .metric .label { grid-column:2 !important; grid-row:1 !important; font-size:13px !important; }
+  .st-key-overview_metrics_row .metric .num {
+    grid-column:3 !important; grid-row:1 !important; justify-self:end !important; align-self:center !important;
+    margin:0 !important; font-size:clamp(16px,4.8vw,20px) !important; text-align:right !important;
+  }
+
+  /* Keep analysis metric labels and large numbers inside their cards. */
+  .st-key-quick_summary_metrics [data-testid="stMetric"],
+  .st-key-quick_number_stats [data-testid="stMetric"] {
+    width:100% !important; height:100px !important; min-height:100px !important; max-height:none !important;
+    padding:10px 8px !important; overflow:hidden !important;
+  }
+  .st-key-quick_summary_metrics [data-testid="stMetricLabel"],
+  .st-key-quick_number_stats [data-testid="stMetricLabel"],
+  .st-key-quick_summary_metrics [data-testid="stMetric"] label,
+  .st-key-quick_number_stats [data-testid="stMetric"] label {
+    top:14px !important; left:42px !important; right:6px !important; width:auto !important;
+  }
+  .st-key-quick_summary_metrics [data-testid="stMetricLabel"] p,
+  .st-key-quick_number_stats [data-testid="stMetricLabel"] p,
+  .st-key-quick_summary_metrics [data-testid="stMetric"] label p,
+  .st-key-quick_number_stats [data-testid="stMetric"] label p {
+    font-size:12px !important; line-height:1.2 !important; overflow-wrap:anywhere !important;
+  }
+  .st-key-quick_summary_metrics [data-testid="stMetricValue"],
+  .st-key-quick_number_stats [data-testid="stMetricValue"] { bottom:8px !important; }
+  .st-key-quick_summary_metrics [data-testid="stMetricValue"] *,
+  .st-key-quick_number_stats [data-testid="stMetricValue"] * {
+    font-size:clamp(16px,4.8vw,21px) !important; line-height:1.1 !important;
+    overflow-wrap:anywhere !important; word-break:break-word !important;
+  }
+
+  .st-key-missing_values_filter_wrap [data-testid="stButton"] button {
+    height:88px !important; min-height:88px !important;
+    grid-template-columns:30px minmax(0,1fr) auto !important; grid-template-rows:minmax(0,1fr) !important;
+    column-gap:8px !important; padding:10px !important;
+  }
+  .st-key-missing_values_filter_wrap [data-testid="stButton"] button::before {
+    top:50% !important; transform:translateY(-50%) !important;
+  }
+  .st-key-missing_values_filter_wrap [data-testid="stButton"] button::after {
+    grid-column:3 !important; grid-row:1 !important; justify-self:end !important; align-self:center !important;
+    margin:0 2px 0 0 !important; font-size:clamp(16px,4.8vw,20px) !important;
+  }
 }
 </style>
 """, unsafe_allow_html=True)
